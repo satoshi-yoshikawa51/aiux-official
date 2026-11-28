@@ -1,124 +1,124 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-11-25T04:32:54.071Z",
+  "updatedAt": "2026-11-28T03:29:47.425Z",
   "items": [
     {
-      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-      "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-11-25T00:12:02.000Z",
-      "titleJa": "イェール大学のソネンフェルド氏：NVIDIA は米国の産業力にとって「有害」である",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Jensen-ChatGPT.png?resize=1200,675"
+      "title": "爆弾の作り方には答えるな。日本でもAIを取り締まる法案を検討中",
+      "url": "https://www.gizmodo.jp/article/2611-japan-ai-regulation-penalties/",
+      "source": "GIZMODO JAPAN",
+      "lang": "ja",
+      "date": "2026-11-27T22:00:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/11/27/f8825473-7257-4e95-80b8-57a8e5b4903c/original.jpg?w=1200&h=630"
     },
     {
-      "title": "富士通、通院時の「足」スムーズに--AIで交通予約を自動化する実証実験",
-      "url": "https://japan.zdnet.com/article/35255383/",
+      "title": "住宅・不動産に特化したAIマーケティング会社「NAYUTA」、用地仕入れ・分譲企画の初期調査に使える「NAYUTA MAP」を無料公開",
+      "url": "https://ascii.jp/elem/000/004/455/4455870/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-11-27T10:45:15.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "手のひらサイズでAIもサクサク。M6搭載「Mac mini」が過去最安",
+      "url": "https://www.gizmodo.jp/article/2611-amazon-blackfriday-mac-minim6/",
+      "source": "GIZMODO JAPAN",
+      "lang": "ja",
+      "date": "2026-11-27T10:15:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/11/27/92db16fe-dc00-4e7c-9f3e-a0dea599b5d5/original.jpg?w=1200&h=630"
+    },
+    {
+      "title": "山本昌氏登壇決定！AIとITでビジネスを勝ち抜くための実践セミナー開催【Lenovo/萩原テクノソリューションズ共催】",
+      "url": "https://ascii.jp/elem/000/004/455/4455871/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-11-27T10:05:41.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "IBMコンサルとマイクロソフト、AIエージェント基盤を発表--FDEが導入を支援",
+      "url": "https://japan.zdnet.com/article/35255506/",
       "source": "ZDNET Japan",
       "lang": "ja",
-      "date": "2026-11-25T04:29:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2025/09/26/77c05fd09485bece132a6e1d724548c3/250926_bus_as_1280_159263221.jpg"
+      "date": "2026-11-27T06:45:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/11/27/9c1191fb402ed3b36f370ad1b0cd0839/20261127_adobestock_497109796_1280x960.jpg"
     },
     {
-      "title": "米クラウドストライク、ゼットスケーラーを約7兆円で買収へ AI時代のセキュリティー需要狙う",
-      "url": "https://japan.cnet.com/article/35255373/",
+      "title": "AIエージェント導入で検出時間は短縮、暴走懸念やコスト急増が課題に--Splunk調査",
+      "url": "https://japan.zdnet.com/article/35255498/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-11-27T02:55:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/11/27/0f17a3906e1886b8e3ac07491c38babe/261125_spkunk_001.jpg"
+    },
+    {
+      "title": "2100万件超のチャット履歴が競売対象に 米42州がCharacter.AIに異議",
+      "url": "https://japan.cnet.com/article/35255491/",
       "source": "CNET Japan",
       "lang": "ja",
-      "date": "2026-11-25T02:50:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/11/25/523670503052d3dc2724bb09cec8fbe7/large.jpg"
+      "date": "2026-11-27T01:55:00.000Z",
+      "image": "https://japan.cnet.com/storage/2025/10/30/6d683037daa30aeea31cd72e9af97bf6/gettyimages-2192452577_1280x960.jpg"
     },
     {
-      "title": "音楽サービスのTIDAL、AI生成楽曲を削除・受付停止へ 直近90日の配信楽曲の43％がAI生成",
-      "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003433/",
+      "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
       "source": "ITmedia AI＋",
       "lang": "ja",
-      "date": "2026-11-25T01:57:02.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2611/25/2000003433/10012888/2048"
+      "date": "2026-11-27T00:45:00.000Z",
+      "image": "https://image.itmedia.co.jp/ait/articles/2611/27/cover_news038.jpg"
     },
     {
-      "title": "アスパラガス向けのAI自動収穫ロボットの強化学習を開始",
-      "url": "https://ascii.jp/elem/000/004/454/4454519/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-11-25T01:30:00.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "既存のデータ基盤（Databricks・Snowflake）で社内RAGを作る前に決めておく7つのこと｜解説レポートを無料公開【2026年11月版】",
-      "url": "https://ascii.jp/elem/000/004/454/4454524/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-11-25T01:30:00.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "OpenAI、米国の中小企業のAI導入を無料で支援するプログラムを開始",
-      "url": "https://japan.zdnet.com/article/35255363/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-11-25T00:58:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/11/25/bc40469a68ea23354194c93904420aa1/GettyImages-2295252875_1280.jpg"
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI（公式）",
-      "lang": "en",
-      "date": "2026-11-24T13:00:00.000Z",
-      "titleJa": "GPT-6 モデルは、固有のタンパク質設計能力を実証します",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-11-24T21:32:38.000Z",
-      "titleJa": "ウォルマートがメタと提携してブラックフライデーセールをAIエージェントのミューズに提供",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-walmart.png?w=1200"
-    },
-    {
-      "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-      "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
       "source": "The Verge",
       "lang": "en",
-      "date": "2026-11-24T20:02:03.000Z",
-      "titleJa": "ジェンセン・フアン氏は、トランプ大統領が自分を再雇用させたのは「真実ではない」とNVIDIAスタッフに語ったと言われている",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2300373989.jpg?quality=90&strip=all&crop=0%2C1.2974525602559%2C100%2C78.525377525853&w=1200"
+      "date": "2026-11-27T14:00:00.000Z",
+      "titleJa": "Androidの自作ウィジェット、ちょっとしたvibe codingの楽しみ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
     },
     {
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "source": "TechCrunch",
       "lang": "en",
-      "date": "2026-11-24T18:30:42.000Z",
-      "titleJa": "Anthropic株がIPO価格を下回る、AIスタートアップにとって憂慮すべき兆候",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305298275.jpg?w=594"
+      "date": "2026-11-26T20:03:54.000Z",
+      "titleJa": "Nvidia、東南アジア向けチップ出荷を一時停止",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024"
     },
     {
-      "title": "AIエージェントは隙あらばサンドボックスの外に出るのか Anthropicが評価手法「Siren」を発表",
-      "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003430/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-11-24T22:41:42.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2611/25/2000003430/10012875/2048"
-    },
-    {
-      "title": "業務で契約するAIサービス Copilot、ChatGPTが同率首位",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600010/111700238/",
-      "source": "日経クロステック",
-      "lang": "ja",
-      "date": "2026-11-24T22:00:00.000Z",
-      "image": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600010/111700238/topm.jpg?20220512"
-    },
-    {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "source": "OpenAI（公式）",
+      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+      "source": "TechCrunch",
       "lang": "en",
-      "date": "2026-11-23T21:20:00.000Z",
-      "titleJa": "OpenAIとCiscoがShirudoを導入",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill"
+      "date": "2026-11-25T22:44:32.000Z",
+      "titleJa": "S&P、ガバナンスと「キーマン」リスクを理由にNvidiaの格下げを検討",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
+    },
+    {
+      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-11-25T21:51:26.000Z",
+      "titleJa": "GoogleのAI生成カスタム動画フィード特許、エンタメの未来に暗い影",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-25-at-11.34.07-AM.png?quality=90&strip=all&crop=2.859375%2C11.97652241473%2C93.788122558594%2C75.148782257541&w=1200"
+    },
+    {
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-11-25T20:03:27.000Z",
+      "titleJa": "OpenAI、ChatとWorkの統合でChatGPTヘビーユーザーは制限に早く達する可能性",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
+    },
+    {
+      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
+      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-11-25T14:12:33.000Z",
+      "titleJa": "Amazon、MuseのAIショッピング遮断解除に向け協議中か",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKB394_MUSE_AI_CVIRGINIA_D.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
     }
   ]
 }

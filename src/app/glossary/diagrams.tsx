@@ -1941,7 +1941,7 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <AH x1={333} x2={366} y={139} />
         <B x={371} y={116} w={209} h={46} label="予定を見せて待つ" fill={YELLOW} />
         <T x={300} y={196} text="動く場所はクラウド。端末を切っていても続く" size={13} />
-        <T x={300} y={224} text="米国のPro・Max向けの研究プレビュー（2026年10月時点）" size={13} color={INK} />
+        <T x={300} y={224} text="研究プレビュー。2026年11月から日本でも招待制で利用可" size={13} color={INK} />
       </Svg>
     ),
   },
@@ -2160,6 +2160,81 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <B x={30} y={150} w={540} h={52} label="距離を自分で決められているか" sub="能力の問題ではなく、決め方の問題" />
         <B x={30} y={216} w={540} h={46} label="京大が示したのは6項目。点数式ではない" dashed={true} />
         <T x={300} y={284} text="1つでも心当たりがあれば、しばらく離れてみる" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "formal-verification": {
+    caption: "「通った」が意味する範囲",
+    render: () => (
+      <Svg h={322} title="形式検証が確かめる範囲の図解">
+        <T x={300} y={22} text="機械が確かめるのは、真ん中の段だけ" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={54} label="主張を書く" sub="本当に問いたいことを書けているかは、人が確かめる" dashed={true} />
+        <AV x={300} y1={100} y2={126} />
+        <B x={30} y={130} w={540} h={56} label="一歩ずつ規則どおりか" sub="ここをLeanなどの道具が全部検査する" fill={YELLOW} />
+        <AV x={300} y1={190} y2={216} />
+        <B x={30} y={220} w={540} h={54} label="なぜそうなるのか" sub="理解は人の仕事として残る" dashed={true} />
+        <T x={300} y={306} text="「機械の検査が通った」と「決着した」の間には距離がある" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "lethal-autonomous-weapons": {
+    caption: "論点は、人がどこに残るか",
+    render: () => (
+      <Svg h={356} title="自律型致死兵器の論点の図解">
+        <T x={300} y={22} text="3つの段のうち、真ん中に人がいるかどうか" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={50} label="標的を見つける" sub="センサーやAIが担うことが多い" />
+        <AV x={300} y1={96} y2={122} />
+        <B x={30} y={126} w={540} h={56} label="攻撃するかを決める" sub="ここに人の判断が残るかが論点の中心" fill={YELLOW} />
+        <AV x={300} y1={186} y2={212} />
+        <B x={30} y={216} w={540} h={50} label="実行する" sub="一度起きたら取り返しがつかない" />
+        <B x={30} y={278} w={540} h={40} label="2026年11月、拘束力のあるルールには合意できず" dashed={true} />
+        <T x={300} y={346} text="戻せない判断の手前に、人を置けるか" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "claude-ship": {
+    caption: "最後の一押しは、どこに残るか",
+    render: () => (
+      <Svg h={366} title="Claude Shipの3つの役とマージの図解">
+        <T x={300} y={22} text="3つの役のあとに、取り込みの段がある" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={48} label="Code Review" sub="変更を点検して、指摘を書き込む" />
+        <AV x={300} y1={94} y2={116} />
+        <B x={30} y={120} w={540} h={48} label="PR Steward" sub="テストの失敗や衝突を直す。承認はしない" />
+        <AV x={300} y1={172} y2={194} />
+        <B x={30} y={198} w={540} h={52} label="Claude Approvals" sub="人が書いた方針に照らして承認を判断" fill={YELLOW} />
+        <AV x={300} y1={254} y2={276} />
+        <B x={30} y={280} w={540} h={46} label="マージ：人とGitHubの規則に残る" dashed={true} />
+        <T x={300} y={352} text="自動マージを有効にしていれば、人の操作なしで通りうる" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "cve": {
+    caption: "番号は入口。急ぐ順は「悪用されているか」で決める",
+    render: () => (
+      <Svg h={384} title="CVEの図解">
+        <T x={300} y={22} text="見つかってから、直すまでにつく3つの情報" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={50} label="脆弱性が見つかる" sub="AIの助けで、2026年は前年の2倍超に" />
+        <AV x={300} y1={96} y2={118} />
+        <B x={30} y={122} w={540} h={50} label="CVE番号がつく（名前）" sub="CVE-2026-12345 のような世界共通の呼び名" />
+        <AV x={300} y1={176} y2={198} />
+        <B x={30} y={202} w={540} h={50} label="CVSSがつく（深刻度）" sub="0〜10の点数。高い＝悪用されている、ではない" />
+        <AV x={300} y1={256} y2={278} />
+        <B x={30} y={282} w={540} h={56} label="悪用が確認されているか（KEV）" sub="確認されるのはごく一部。ここから先に直す" fill={YELLOW} />
+        <T x={300} y={368} text="数より「自分が使っているか」「悪用されているか」" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "forward-deployed-engineer": {
+    caption: "助言で終わらず、現場で動くところまで",
+    render: () => (
+      <Svg h={330} title="FDEとコンサルタント・社内の開発者の違いの図解">
+        <T x={300} y={22} text="同じ「AI導入」でも、受け持つ範囲が違う" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={56} label="コンサルタント" sub="進め方を示す。作る作業は別の部隊へ" />
+        <B x={30} y={110} w={540} h={56} label="社内の開発者" sub="多くの顧客が使う共通の機能を作る" />
+        <B x={30} y={178} w={540} h={64} label="FDE" sub="1社の現場に入り、作って動かすところまで担う" fill={YELLOW} />
+        <AV x={300} y1={246} y2={270} />
+        <T x={300} y={292} text="現場で見えた課題を、自社の製品に持ち帰る" size={13} />
+        <T x={300} y={316} text="帰ったあとに誰が直すかは、使う側が決めておく" size={13} color={INK} />
       </Svg>
     ),
   },
