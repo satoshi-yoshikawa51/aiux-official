@@ -2224,6 +2224,20 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "forward-deployed-engineer": {
+    caption: "助言で終わらず、現場で動くところまで",
+    render: () => (
+      <Svg h={330} title="FDEとコンサルタント・社内の開発者の違いの図解">
+        <T x={300} y={22} text="同じ「AI導入」でも、受け持つ範囲が違う" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={56} label="コンサルタント" sub="進め方を示す。作る作業は別の部隊へ" />
+        <B x={30} y={110} w={540} h={56} label="社内の開発者" sub="多くの顧客が使う共通の機能を作る" />
+        <B x={30} y={178} w={540} h={64} label="FDE" sub="1社の現場に入り、作って動かすところまで担う" fill={YELLOW} />
+        <AV x={300} y1={246} y2={270} />
+        <T x={300} y={292} text="現場で見えた課題を、自社の製品に持ち帰る" size={13} />
+        <T x={300} y={316} text="帰ったあとに誰が直すかは、使う側が決めておく" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
