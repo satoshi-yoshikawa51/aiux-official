@@ -2238,6 +2238,22 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "character-ai": {
+    caption: "会話は、会社の資産として残っている",
+    render: () => (
+      <Svg h={392} title="AIサービスの会社が破産したときに会話データがたどる道の図解">
+        <T x={300} y={22} text="話しただけのつもりでも、会話は会社に残る" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={50} label="AIに話しかける" sub="雑談・相談・健康やお金の話も" />
+        <AV x={300} y1={96} y2={118} />
+        <B x={30} y={122} w={540} h={50} label="会社のサーバーに残る" sub="履歴として保存される" />
+        <AV x={300} y1={176} y2={198} />
+        <B x={30} y={202} w={540} h={50} label="会社が破産・買収される" sub="データも売却される資産のひとつに" />
+        <AV x={300} y1={256} y2={278} />
+        <B x={30} y={282} w={540} h={56} label="新しい持ち主のルールで扱われる" sub="元の約束が引き継がれるとは限らない" fill={YELLOW} />
+        <T x={300} y={372} text="書く前に「この会社が売られたら」を考える" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
