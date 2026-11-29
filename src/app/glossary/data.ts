@@ -1891,6 +1891,7 @@ const TERMS_BATCH3: GlossaryTerm[] = [
       { label: "連載「AI時代の流行と本質」シリーズ紹介", href: "/manga/honshitsu" },
       { label: "用語：EU AI法（世界初の包括的なAI規制）", href: "/glossary/eu-ai-act" },
       { label: "用語：シャドーAI（会社が把握していないAI利用）", href: "/glossary/shadow-ai" },
+      { label: "比較：AI倫理とAIガバナンスの違い", href: "/vs/ai-ethics-vs-ai-governance" },
     ],
     relatedSlugs: ["shadow-ai", "ai-literacy", "ai-copyright", "eu-ai-act", "frontier-model"],
     faq: [
