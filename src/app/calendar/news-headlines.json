@@ -1,38 +1,59 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-11-28T03:29:47.425Z",
+  "updatedAt": "2026-11-29T02:35:56.731Z",
   "items": [
     {
-      "title": "爆弾の作り方には答えるな。日本でもAIを取り締まる法案を検討中",
-      "url": "https://www.gizmodo.jp/article/2611-japan-ai-regulation-penalties/",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-11-28T20:45:00.000Z",
+      "titleJa": "Anthropic、Claudeが「作業を妨害するよう訓練されている」ことを否定",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-11-28T17:46:47.000Z",
+      "titleJa": "OpenAIの新たな反訴、Appleが「ベンダーに不当な圧力」と主張",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-11-28T18:54:58.000Z",
+      "titleJa": "Samsung、撮影済み写真のアングルを変えられる機能をテスト中",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200"
+    },
+    {
+      "title": "【動画追加】「Nape Pro」はDJもできます。DJ機材専門店・OTAIRECORDに売り込んできた【設定ファイル公開】",
+      "url": "https://www.gizmodo.jp/article/nape-pro-se-dj/",
       "source": "GIZMODO JAPAN",
       "lang": "ja",
-      "date": "2026-11-27T22:00:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/11/27/f8825473-7257-4e95-80b8-57a8e5b4903c/original.jpg?w=1200&h=630"
+      "date": "2026-11-28T13:00:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/11/28/23c04181-aecf-4a55-bf59-2192bcada13c/original.png?w=1200&h=630"
     },
     {
-      "title": "住宅・不動産に特化したAIマーケティング会社「NAYUTA」、用地仕入れ・分譲企画の初期調査に使える「NAYUTA MAP」を無料公開",
-      "url": "https://ascii.jp/elem/000/004/455/4455870/?rss",
-      "source": "ASCII.jp",
+      "title": "OpenAI、Appleを反訴 Appleが未発表端末の機密を入手し、取引先に圧力をかけたと主張",
+      "url": "https://japan.cnet.com/article/35255544/",
+      "source": "CNET Japan",
       "lang": "ja",
-      "date": "2026-11-27T10:45:15.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+      "date": "2026-11-28T12:20:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/06/19/2f69c7e1c9e263f278871bf1f2fe1bbb/chatgpt-openai-logo-gettyimages-2208674774_1280x960.jpg"
     },
     {
-      "title": "手のひらサイズでAIもサクサク。M6搭載「Mac mini」が過去最安",
-      "url": "https://www.gizmodo.jp/article/2611-amazon-blackfriday-mac-minim6/",
-      "source": "GIZMODO JAPAN",
+      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+      "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+      "source": "Zenn",
       "lang": "ja",
-      "date": "2026-11-27T10:15:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/11/27/92db16fe-dc00-4e7c-9f3e-a0dea599b5d5/original.jpg?w=1200&h=630"
-    },
-    {
-      "title": "山本昌氏登壇決定！AIとITでビジネスを勝ち抜くための実践セミナー開催【Lenovo/萩原テクノソリューションズ共催】",
-      "url": "https://ascii.jp/elem/000/004/455/4455871/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-11-27T10:05:41.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+      "kind": "buzz",
+      "count": 102,
+      "date": "2026-11-27T23:24:49.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--72Al507j--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258F%25A4%25E3%2581%2584%2520PHP%2520%252F%2520Laravel%2520%25E3%2581%25AE%25E8%2584%2586%25E5%25BC%25B1%25E6%2580%25A7%25E5%25AF%25BE%25E5%25BF%259C%25E3%2581%25AF%25E3%2580%2581Rector%2520%25E3%2581%25A8%2520AI%2520%25E3%2581%25A7%25E3%2581%25A0%25E3%2581%2584%25E3%2581%259F%25E3%2581%2584%25E7%25B0%25A1%25E5%258D%2598%25E3%2581%25AB%25E7%25B5%2582%25E3%2582%258F%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kenichi%2520Yoshida%2Cx_90%2Cy_121/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
     },
     {
       "title": "IBMコンサルとマイクロソフト、AIエージェント基盤を発表--FDEが導入を支援",
@@ -72,7 +93,7 @@
       "source": "The Verge",
       "lang": "en",
       "date": "2026-11-27T14:00:00.000Z",
-      "titleJa": "Androidの自作ウィジェット、ちょっとしたvibe codingの楽しみ",
+      "titleJa": "AndroidのDIYウィジェットは、ちょっとしたバイブコーディングの楽しみ",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
     },
     {
@@ -85,40 +106,21 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024"
     },
     {
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-11-25T22:44:32.000Z",
-      "titleJa": "S&P、ガバナンスと「キーマン」リスクを理由にNvidiaの格下げを検討",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
+      "title": "Sansan流AI活用、商談準備を月60時間削減も 実践向けプロンプト公開",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03671/111600010/",
+      "source": "日経クロステック",
+      "lang": "ja",
+      "date": "2026-11-26T20:00:00.000Z",
+      "image": "https://xtech.nikkei.com/atcl/nxt/column/18/03671/111600010/fb.jpg?20220512"
     },
     {
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
       "source": "The Verge",
       "lang": "en",
-      "date": "2026-11-25T21:51:26.000Z",
-      "titleJa": "GoogleのAI生成カスタム動画フィード特許、エンタメの未来に暗い影",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-25-at-11.34.07-AM.png?quality=90&strip=all&crop=2.859375%2C11.97652241473%2C93.788122558594%2C75.148782257541&w=1200"
-    },
-    {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-11-25T20:03:27.000Z",
-      "titleJa": "OpenAI、ChatとWorkの統合でChatGPTヘビーユーザーは制限に早く達する可能性",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
-    },
-    {
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-11-25T14:12:33.000Z",
-      "titleJa": "Amazon、MuseのAIショッピング遮断解除に向け協議中か",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKB394_MUSE_AI_CVIRGINIA_D.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
+      "date": "2026-11-26T09:54:40.000Z",
+      "titleJa": "42州の司法長官、Character.AIによるユーザーのチャット販売を阻止へ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     }
   ]
 }
