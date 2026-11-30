@@ -2254,6 +2254,22 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "x402": {
+    caption: "「402 支払いが必要」を合図に、その場で払う",
+    render: () => (
+      <Svg h={392} title="x402でAIエージェントがAPIの代金を払う流れの図解">
+        <T x={300} y={22} text="人を挟まずに、1回ずつ少額で払う" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={50} label="エージェントが有料のAPIに頼む" sub="データ・記事・別のAIの機能など" />
+        <AV x={300} y1={96} y2={118} />
+        <B x={30} y={122} w={540} h={50} label="サーバーが「402 支払いが必要」と返す" sub="金額と支払い先もいっしょに" />
+        <AV x={300} y1={176} y2={198} />
+        <B x={30} y={202} w={540} h={50} label="エージェントが払って、もう一度頼む" sub="主にステーブルコインで支払う" />
+        <AV x={300} y1={256} y2={278} />
+        <B x={30} y={282} w={540} h={56} label="サーバーが確かめて、中身を返す" sub="会員登録やAPIキーはいらない" fill={YELLOW} />
+        <T x={300} y={372} text="人が確認しないぶん、上限と許可の範囲を先に決める" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
