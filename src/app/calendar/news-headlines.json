@@ -1,14 +1,96 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-11-29T02:35:56.731Z",
+  "updatedAt": "2026-11-30T02:55:38.203Z",
   "items": [
+    {
+      "title": "「XDRからオンプレミス回帰へ」--Trellix幹部が語る新戦略とエージェンティックSOC",
+      "url": "https://japan.zdnet.com/article/35255579/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-11-30T02:24:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/11/30/8c6165927ac314ce1d7249a3dd0010fb/261111_trellix_001.jpg"
+    },
+    {
+      "title": "インドのバイブコーディング企業Rocketがサービス終了へ CEO重病で資金調達が頓挫",
+      "url": "https://japan.cnet.com/article/35255582/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-11-30T02:02:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/11/30/7f4f9c57acdfa5c87f097ea9b8d9d56b/e866a58d-2457-4ecd-b569-b0b80cd394da_1280x960.jpg"
+    },
+    {
+      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-11-30T02:00:49.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2611/30/2000003548/10013220/2048"
+    },
+    {
+      "title": "冷却液の流れを見せる透明設計！ ASRock、デュアルポンプ搭載水冷「Taichi AQUA 360 LCD」発表",
+      "url": "https://ascii.jp/elem/000/004/456/4456012/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-11-30T01:15:00.000Z",
+      "image": "https://ascii.jp/img/2026/11/30/4558572/xl/a4b4650c198b68ad.png"
+    },
+    {
+      "title": "衛星画像や地図データを日本語で解析する「Helios Platform」を正式リリース、登録者数が100人を突破",
+      "url": "https://ascii.jp/elem/000/004/456/4456018/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-11-30T00:50:00.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "出版社が自社ブランドで運営できる多言語マンガアプリ「MetAI Manga」提供開始",
+      "url": "https://ascii.jp/elem/000/004/456/4456020/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-11-30T00:20:00.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402 MCP」α版においてJPYC on Polygonによる決済機能の提供を開始",
+      "url": "https://ascii.jp/elem/000/004/456/4456025/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-11-30T00:01:24.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-11-29T22:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/mn/articles/2611/30/cover_news003.jpg"
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-11-29T21:54:57.000Z",
+      "titleJa": "スマートコンタクトレンズからスマート絆創膏まで、テクノロジーは人体へと近づいている",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-11-29T21:43:48.000Z",
+      "titleJa": "Jensen Huang、今週米議会で証言へ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200"
+    },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-11-28T20:45:00.000Z",
-      "titleJa": "Anthropic、Claudeが「作業を妨害するよう訓練されている」ことを否定",
+      "titleJa": "Anthropic、Claudeが「作業を妨害するよう訓練されている」との指摘を否定",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
     },
     {
@@ -26,66 +108,8 @@
       "source": "The Verge",
       "lang": "en",
       "date": "2026-11-28T18:54:58.000Z",
-      "titleJa": "Samsung、撮影済み写真のアングルを変えられる機能をテスト中",
+      "titleJa": "Samsung、撮影済みの写真の角度を変えられる機能をテスト中",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200"
-    },
-    {
-      "title": "【動画追加】「Nape Pro」はDJもできます。DJ機材専門店・OTAIRECORDに売り込んできた【設定ファイル公開】",
-      "url": "https://www.gizmodo.jp/article/nape-pro-se-dj/",
-      "source": "GIZMODO JAPAN",
-      "lang": "ja",
-      "date": "2026-11-28T13:00:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/11/28/23c04181-aecf-4a55-bf59-2192bcada13c/original.png?w=1200&h=630"
-    },
-    {
-      "title": "OpenAI、Appleを反訴 Appleが未発表端末の機密を入手し、取引先に圧力をかけたと主張",
-      "url": "https://japan.cnet.com/article/35255544/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-11-28T12:20:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/06/19/2f69c7e1c9e263f278871bf1f2fe1bbb/chatgpt-openai-logo-gettyimages-2208674774_1280x960.jpg"
-    },
-    {
-      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
-      "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "source": "Zenn",
-      "lang": "ja",
-      "kind": "buzz",
-      "count": 102,
-      "date": "2026-11-27T23:24:49.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--72Al507j--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258F%25A4%25E3%2581%2584%2520PHP%2520%252F%2520Laravel%2520%25E3%2581%25AE%25E8%2584%2586%25E5%25BC%25B1%25E6%2580%25A7%25E5%25AF%25BE%25E5%25BF%259C%25E3%2581%25AF%25E3%2580%2581Rector%2520%25E3%2581%25A8%2520AI%2520%25E3%2581%25A7%25E3%2581%25A0%25E3%2581%2584%25E3%2581%259F%25E3%2581%2584%25E7%25B0%25A1%25E5%258D%2598%25E3%2581%25AB%25E7%25B5%2582%25E3%2582%258F%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kenichi%2520Yoshida%2Cx_90%2Cy_121/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "title": "IBMコンサルとマイクロソフト、AIエージェント基盤を発表--FDEが導入を支援",
-      "url": "https://japan.zdnet.com/article/35255506/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-11-27T06:45:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/11/27/9c1191fb402ed3b36f370ad1b0cd0839/20261127_adobestock_497109796_1280x960.jpg"
-    },
-    {
-      "title": "AIエージェント導入で検出時間は短縮、暴走懸念やコスト急増が課題に--Splunk調査",
-      "url": "https://japan.zdnet.com/article/35255498/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-11-27T02:55:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/11/27/0f17a3906e1886b8e3ac07491c38babe/261125_spkunk_001.jpg"
-    },
-    {
-      "title": "2100万件超のチャット履歴が競売対象に 米42州がCharacter.AIに異議",
-      "url": "https://japan.cnet.com/article/35255491/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-11-27T01:55:00.000Z",
-      "image": "https://japan.cnet.com/storage/2025/10/30/6d683037daa30aeea31cd72e9af97bf6/gettyimages-2192452577_1280x960.jpg"
-    },
-    {
-      "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-11-27T00:45:00.000Z",
-      "image": "https://image.itmedia.co.jp/ait/articles/2611/27/cover_news038.jpg"
     },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -95,32 +119,6 @@
       "date": "2026-11-27T14:00:00.000Z",
       "titleJa": "AndroidのDIYウィジェットは、ちょっとしたバイブコーディングの楽しみ",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-11-26T20:03:54.000Z",
-      "titleJa": "Nvidia、東南アジア向けチップ出荷を一時停止",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024"
-    },
-    {
-      "title": "Sansan流AI活用、商談準備を月60時間削減も 実践向けプロンプト公開",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03671/111600010/",
-      "source": "日経クロステック",
-      "lang": "ja",
-      "date": "2026-11-26T20:00:00.000Z",
-      "image": "https://xtech.nikkei.com/atcl/nxt/column/18/03671/111600010/fb.jpg?20220512"
-    },
-    {
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-11-26T09:54:40.000Z",
-      "titleJa": "42州の司法長官、Character.AIによるユーザーのチャット販売を阻止へ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     }
   ]
 }
