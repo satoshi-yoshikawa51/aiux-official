@@ -1,126 +1,124 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-01T10:09:14.035Z",
+  "updatedAt": "2026-12-02T16:59:52.790Z",
   "items": [
     {
-      "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
-      "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI（公式）",
+      "lang": "en",
+      "date": "2026-12-02T00:00:00.000Z",
+      "titleJa": "ChatGPTのDots、より多くのユーザーへ開放",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-02T16:55:23.000Z",
+      "titleJa": "Nvidia CEO Jensen Huangの公聴会、一言で言えば「ヤバい」",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294936867.jpg?resize=1200,800"
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-02T14:35:00.000Z",
+      "titleJa": "OpenAI、DotsエージェントをChatGPT Plusに提供開始",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675"
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-02T14:30:00.000Z",
+      "titleJa": "OpenAI、Dotsの料金を月80ドル引き下げ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-02T14:00:00.000Z",
+      "titleJa": "AWS、Anthropic Claudeを初めてオンプレミスで提供へ",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+    },
+    {
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
       "source": "Publickey",
       "lang": "ja",
-      "date": "2026-12-01T06:09:38.000Z",
-      "image": "https://www.publickey1.jp/2026/projectc2ann01.png"
+      "date": "2026-12-02T15:53:35.000Z",
+      "image": "https://www.publickey1.jp/2026/awscontinuum4agents-lpv.png"
     },
     {
-      "title": "サムスン、初の人型ロボットを「CES 2027」で発表か 折りたたみスマホの技術を応用",
-      "url": "https://japan.cnet.com/article/35255647/",
+      "title": "株式会社YORISOI、転職エージェントの求職者集客9手法を比較。月30万・50万・100万円の面談着座試算を公開",
+      "url": "https://ascii.jp/elem/000/004/457/4457397/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-02T09:24:42.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "日本のAI企業Sakana AI、ChatGPT風スマホアプリ無料公開--中国発のAIモデルなど活用",
+      "url": "https://japan.cnet.com/article/35255727/",
       "source": "CNET Japan",
       "lang": "ja",
-      "date": "2026-12-01T05:30:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/01/9aa0bde0a60d89fb5a0c0220b58d329d/GettyImages-2160820879_1280x960.jpg"
+      "date": "2026-12-02T09:02:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/02/09f6f5ea167600b014f6244098c46e01/large.jpg"
     },
     {
-      "title": "元アップル技術者らのCPU新興NUVACORE、約320億円を調達へ Armも出資",
-      "url": "https://japan.cnet.com/article/35255640/",
-      "source": "CNET Japan",
+      "title": "セミナー・研修・教育を扱う法人向けに、キャラクターごと自社のものにできるAIアニメ動画制作を提供開始",
+      "url": "https://ascii.jp/elem/000/004/457/4457399/?rss",
+      "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-01T03:02:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/01/78b84c24f1a498932b076fe7301b68d4/c524ab5c-2ec0-4a5e-a8cc-03b1339c53cb_1280x960.jpg"
+      "date": "2026-12-02T09:01:28.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
     },
     {
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-11-30T23:06:28.000Z",
-      "titleJa": "Anthropic、自社AIは現行の暗号化標準を破っていないと表明",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
-    },
-    {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-11-30T21:17:40.000Z",
-      "titleJa": "OpenAI、AI開発のペース抑制でAnthropicに同調──ただし詳細は示さず",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024"
-    },
-    {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-11-30T20:09:28.000Z",
-      "titleJa": "OpenAIの最新モデルが歴史の謎を解明──それは未来への警告だ",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780"
-    },
-    {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-11-30T19:14:07.000Z",
-      "titleJa": "OpenAI、営業秘密の窃取をめぐりAppleを反訴",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
-    },
-    {
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "date": "2026-11-30T17:22:08.000Z",
-      "titleJa": "Anthropic、安全性と「自己改善」への懸念からAIモデルの訓練を延期",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg"
-    },
-    {
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-11-30T16:15:45.000Z",
-      "titleJa": "Nvidia、新たな人材採用と追跡要件でチップ管理を強化",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800"
-    },
-    {
-      "title": "ClaudeのAnthropic、次期AIモデルの学習開始は早くても2027年1月に 安全対策を優先",
-      "url": "https://japan.cnet.com/article/35255617/",
-      "source": "CNET Japan",
+      "title": "【売れ行き好調】20万円を切ったM5搭載MacBook AirはWindows派も買っていい",
+      "url": "https://ascii.jp/elem/000/004/457/4457372/?rss",
+      "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-11-30T22:50:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/01/bb7541ae45fc533a9c7a860c516c89f3/large.jpg"
+      "date": "2026-12-02T09:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/02/4560084/xl/9dfacfb25f86b59c.jpg?20200122"
     },
     {
-      "title": "Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
-      "source": "ITmedia",
+      "title": "ゴムマリの専門業務AI-BPO、『見積査定（価格妥当性の分析）』を提供開始",
+      "url": "https://ascii.jp/elem/000/004/457/4457400/?rss",
+      "source": "ASCII.jp",
       "lang": "ja",
-      "kind": "buzz",
-      "count": 132,
-      "date": "2026-11-30T22:30:54.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/01/2000003579/10013306/2048"
+      "date": "2026-12-02T09:00:00.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
     },
     {
-      "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開 人間は「人にしかできない作業を全力で」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-11-30T12:07:52.000Z",
-      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2611/30/2000003575/10013288/2048"
-    },
-    {
-      "title": "LPI-Japan、Linux技術者認定「LinuCレベル1/2」でAI時代に即した基礎知識を導入",
-      "url": "https://japan.zdnet.com/article/35255608/",
+      "title": "シスコと東京大学、「持続可能で強固なAIインフラの実現」に向けて提携",
+      "url": "https://japan.zdnet.com/article/35255726/",
       "source": "ZDNET Japan",
       "lang": "ja",
-      "date": "2026-11-30T07:57:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2025/09/30/e3d5360845f24894b778caaf811bdbc7/250930_engineer_as_1280_726498075.jpg"
+      "date": "2026-12-02T08:17:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/02/e2658dca069ec24085400e91a21646b0/cisco_tokyo-u_l.jpg"
     },
     {
-      "title": "「XDRからオンプレミス回帰へ」--Trellix幹部が語る新戦略とエージェンティックSOC",
-      "url": "https://japan.zdnet.com/article/35255579/",
+      "title": "全社員のFDE化を目指す--DXCテクノロジーがAIビジネス戦略を説明",
+      "url": "https://japan.zdnet.com/article/35255724/",
       "source": "ZDNET Japan",
       "lang": "ja",
-      "date": "2026-11-30T02:24:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/11/30/8c6165927ac314ce1d7249a3dd0010fb/261111_trellix_001.jpg"
+      "date": "2026-12-02T08:13:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/02/8a19724cc3f657cd944839a7ad4f9f21/dxctech_l.jpg"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI（公式）",
+      "lang": "en",
+      "date": "2026-12-01T16:30:00.000Z",
+      "titleJa": "OpenAIとAWS、re:Inventでパートナーシップを拡大",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill"
     }
   ]
 }
