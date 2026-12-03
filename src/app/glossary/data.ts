@@ -1131,6 +1131,7 @@ const TERMS_BATCH2: GlossaryTerm[] = [
     ],
     links: [
       { label: "連載「AI時代の流行と本質」シリーズ紹介", href: "/manga/honshitsu" },
+      { label: "比較：オープンウェイトとローカルLLMの違い", href: "/vs/open-weight-vs-local-llm" },
     ],
     relatedSlugs: ["llm", "fine-tuning", "qwen", "edge-ai", "slm"],
     sections: [
