@@ -1,7 +1,80 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-03T21:08:56.156Z",
+  "updatedAt": "2026-12-04T10:47:45.484Z",
   "items": [
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-04T00:35:52.000Z",
+      "titleJa": "Nvidia CEOジェンスン・フアン氏、米上院で信頼性に打撃",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
+    },
+    {
+      "title": "HDDの記録密度、約2倍にできる可能性 AIで磁性材料の製造条件を特定 NIMS発表",
+      "url": "https://japan.cnet.com/article/35255859/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-04T09:55:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/04/7c3741be7232cff49625220480d06289/large.jpg"
+    },
+    {
+      "title": "AIは、覚えていないブランドを検索しない――広報PR担当者向け無料オンラインセミナー「AI時代の広報PR戦略-戦略・スキーム編-」を12月18日に開催",
+      "url": "https://ascii.jp/elem/000/004/458/4458173/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-04T09:04:54.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "NEC、「Claude Code」を使ったモダナイゼーションサービスを開始",
+      "url": "https://japan.zdnet.com/article/35255850/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-04T05:49:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2025/04/18/202e8ef6bef5f6d8200603dfaf8dc44a/250418_ai_agent_as_1280_1257156629.jpg"
+    },
+    {
+      "title": "AI株の急落で「勝ち組」に急浮上した6銘柄。バークシャーは過去最高値を更新",
+      "url": "https://www.gizmodo.jp/article/2611-ai-tech-stocks-rout-walmart-berkshire-buffett-defensive-investing-consumer-ety/",
+      "source": "GIZMODO JAPAN",
+      "lang": "ja",
+      "date": "2026-12-04T05:35:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/11/24/758c8c07-58d5-4604-98ac-73fd5f8d5b12/original.jpg?w=1200&h=630"
+    },
+    {
+      "title": "東大との次世代AIインフラ連携は全産業に波及--シスコ幹部が重視する「同時並行」の戦略",
+      "url": "https://japan.zdnet.com/article/35255840/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-04T05:21:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/04/86a28d3502b93ee666f3e91f16bdeb0f/t/1280/960/d/261204_cisco_001.jpg"
+    },
+    {
+      "title": "Dataiku、AlteryxやSASの環境を移行する「Migrate＋」をリリース",
+      "url": "https://japan.zdnet.com/article/35255846/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-04T05:17:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2025/02/20/3f1df6775d071eff66d8be55587b07f1/250220_enterprise_as_1280_721823729.jpeg"
+    },
+    {
+      "title": "始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-04T04:30:00.000Z",
+      "image": "https://image.itmedia.co.jp/business/articles/2612/04/cover_news074.jpg"
+    },
+    {
+      "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-04T02:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+    },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -17,7 +90,7 @@
       "source": "Google AI（公式）",
       "lang": "en",
       "date": "2026-12-03T14:00:00.000Z",
-      "titleJa": "Geminiで見るホリデーのトレンド3選と試したいプロンプト",
+      "titleJa": "Geminiで見るホリデートレンド3選と試したいプロンプト",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.width-1300.png"
     },
     {
@@ -37,79 +110,6 @@
       "date": "2026-12-03T20:22:46.000Z",
       "titleJa": "OpenAI、気候汚染をめぐり人権侵害の申し立てを受ける",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-03T19:52:11.000Z",
-      "titleJa": "Nvidiaのジェンスン・フアンCEO、チップ密輸はサプライチェーンの「漏れ」が原因と指摘",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
-    },
-    {
-      "title": "AWSがオープンウエートのAIモデル「Ergo」発表、GPT-6 Cyberも利用可能に",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120300004/",
-      "source": "日経クロステック",
-      "lang": "ja",
-      "date": "2026-12-03T20:00:00.000Z",
-      "image": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120300004/topm.jpg?20220512"
-    },
-    {
-      "title": "動画編集も生成AIもガッツリやりたい！ RTX 5070搭載のマウス製クリエイターPCが8万5000円引き（！）",
-      "url": "https://ascii.jp/elem/000/004/457/4457808/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-03T11:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/03/4560580/xl/a53c7b37f0308cc4.png?20200122"
-    },
-    {
-      "title": "14型有機EL搭載なのにわずか975g！ レノボの薄型軽量AIノートPC、これは毎日持ち歩きたい",
-      "url": "https://ascii.jp/elem/000/004/457/4457811/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-03T11:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/03/4560583/xl/603a0093cb55a722.png?20200122"
-    },
-    {
-      "title": "ゴムマリの専門業務AI-BPO、『マスタデータ管理』を提供開始",
-      "url": "https://ascii.jp/elem/000/004/457/4457798/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-03T09:00:00.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "ラクスル、会員情報が延べ約511万件漏えいか 「Notion AI」のチャット記録も流出",
-      "url": "https://japan.cnet.com/article/35255788/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-03T08:57:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/03/32c88bc8fa39017369f3530bbbca1ac4/large.jpg"
-    },
-    {
-      "title": "AMD、エージェント型AI時代を制する「AI Everywhere」--フルスタック戦略と日本市場での手応え",
-      "url": "https://japan.zdnet.com/article/35255784/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-12-03T08:36:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/12/03/125efc2c9181d8698e8462b6bfd0de72/261201_amd_l.jpg"
-    },
-    {
-      "title": "ヒョンデ傘下のMotional、ラスベガスで無人タクシーを運行開始 Uberで配車",
-      "url": "https://japan.cnet.com/article/35255779/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-03T07:00:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/03/053d3013169f2515656dec35ba3427c7/Motional_1280x960.jpg"
-    },
-    {
-      "title": "「Claude」が自社データセンターで動くように Anthropicが初のオンプレミス提供 AWSとタッグ",
-      "url": "https://japan.cnet.com/article/35255772/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-03T06:07:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/03/3fef2da470ba0738edbc8e65e190b0e1/large.jpg"
     },
     {
       "title": "Bringing dots to more people in ChatGPT",
