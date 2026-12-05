@@ -1,15 +1,49 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-04T10:47:45.484Z",
+  "updatedAt": "2026-12-05T03:01:32.071Z",
   "items": [
     {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "source": "TechCrunch",
       "lang": "en",
-      "date": "2026-12-04T00:35:52.000Z",
-      "titleJa": "Nvidia CEOジェンスン・フアン氏、米上院で信頼性に打撃",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
+      "date": "2026-12-05T01:29:08.000Z",
+      "titleJa": "Huang氏への調査が継続中、NvidiaがSEC提出書類で自社経営陣の不備を指摘",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-05T00:14:47.000Z",
+      "titleJa": "OpenAIの年換算売上高、500億ドル前後にとどまると報道",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-04T22:07:35.000Z",
+      "titleJa": "チップ需要が旺盛、TSMCがアリゾナ工場に1000億ドルを追加投資",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788"
+    },
+    {
+      "title": "株式会社Straxis、AI検索時代に対応したコーポレートサイトへ全面リニューアル。AI検索最適化と「AIに聞く」機能を導入",
+      "url": "https://ascii.jp/elem/000/004/458/4458229/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-04T16:11:26.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "動画編集もAI画像生成も妥協したくない！ RTX 5070＆32GBメモリー搭載のマウス製PCが8万5000円引き",
+      "url": "https://ascii.jp/elem/000/004/458/4458166/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-04T11:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/03/4560580/xl/a53c7b37f0308cc4.png?20200122"
     },
     {
       "title": "HDDの記録密度、約2倍にできる可能性 AIで磁性材料の製造条件を特定 NIMS発表",
@@ -20,28 +54,12 @@
       "image": "https://japan.cnet.com/storage/2026/12/04/7c3741be7232cff49625220480d06289/large.jpg"
     },
     {
-      "title": "AIは、覚えていないブランドを検索しない――広報PR担当者向け無料オンラインセミナー「AI時代の広報PR戦略-戦略・スキーム編-」を12月18日に開催",
-      "url": "https://ascii.jp/elem/000/004/458/4458173/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-04T09:04:54.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
       "title": "NEC、「Claude Code」を使ったモダナイゼーションサービスを開始",
       "url": "https://japan.zdnet.com/article/35255850/",
       "source": "ZDNET Japan",
       "lang": "ja",
       "date": "2026-12-04T05:49:00.000Z",
       "image": "https://japan.zdnet.com/storage/2025/04/18/202e8ef6bef5f6d8200603dfaf8dc44a/250418_ai_agent_as_1280_1257156629.jpg"
-    },
-    {
-      "title": "AI株の急落で「勝ち組」に急浮上した6銘柄。バークシャーは過去最高値を更新",
-      "url": "https://www.gizmodo.jp/article/2611-ai-tech-stocks-rout-walmart-berkshire-buffett-defensive-investing-consumer-ety/",
-      "source": "GIZMODO JAPAN",
-      "lang": "ja",
-      "date": "2026-12-04T05:35:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/11/24/758c8c07-58d5-4604-98ac-73fd5f8d5b12/original.jpg?w=1200&h=630"
     },
     {
       "title": "東大との次世代AIインフラ連携は全産業に波及--シスコ幹部が重視する「同時並行」の戦略",
@@ -81,7 +99,7 @@
       "source": "Google AI（公式）",
       "lang": "en",
       "date": "2026-12-03T18:00:00.000Z",
-      "titleJa": "Gemini APIに会話中の指示機能が登場",
+      "titleJa": "Gemini APIに会話途中の指示機能が登場",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png"
     },
     {
@@ -99,26 +117,8 @@
       "source": "OpenAI（公式）",
       "lang": "en",
       "date": "2026-12-03T14:00:00.000Z",
-      "titleJa": "IntuitとOpenAI、複雑なワークフローを保護する「NightFalcon」を開発",
+      "titleJa": "IntuitとOpenAI、複雑なワークフローを保護する「NightFalcon」を構築",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-03T20:22:46.000Z",
-      "titleJa": "OpenAI、気候汚染をめぐり人権侵害の申し立てを受ける",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI（公式）",
-      "lang": "en",
-      "date": "2026-12-02T00:00:00.000Z",
-      "titleJa": "ChatGPTの「dots」をより多くのユーザーへ",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
     }
   ]
 }
