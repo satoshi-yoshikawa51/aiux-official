@@ -605,6 +605,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "用語：AIクローラー（robots.txtでAIを断るやり方）", href: "/glossary/ai-crawler" },
       { label: "用語：ChatGPT Wallet（実際に動き始めた支払いの仕組み）", href: "/glossary/chatgpt-wallet" },
       { label: "比較：ChatGPT Walletとエージェンティックコマースの違い", href: "/vs/chatgpt-wallet-vs-agentic-commerce" },
+      { label: "比較：エージェンティックコマースとx402の違い", href: "/vs/agentic-commerce-vs-x402" },
     ],
     relatedSlugs: ["ai-agent", "prompt-injection", "llmo", "recommendation", "guardrail", "function-calling", "ai-crawler", "mcp", "chatgpt-wallet", "dots"],
     faq: [
@@ -3988,6 +3989,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "体験ゲーム：AIエージェントに任せてみた（任せた結果がどう転ぶかを6つの結末で）", href: "/agent" },
       { label: "用語：エージェンティックコマース（AIが人に代わって買う）", href: "/glossary/agentic-commerce" },
       { label: "用語：ChatGPT Wallet（AIに支払いを任せる財布）", href: "/glossary/chatgpt-wallet" },
+      { label: "比較：エージェンティックコマースとx402の違い", href: "/vs/agentic-commerce-vs-x402" },
     ],
     relatedSlugs: ["agentic-commerce", "chatgpt-wallet", "ai-agent", "api", "mcp"],
     faq: [
