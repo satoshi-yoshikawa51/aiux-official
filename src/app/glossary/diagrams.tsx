@@ -1627,7 +1627,7 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <AH x1={395} x2={435} y={183} />
         <B x={440} y={154} w={140} h={58} label={"承認が要る\nものだけ聞く"} fill={YELLOW} />
         <T x={300} y={248} text="任せる前に「戻せるか」で線を引くのが要になる" size={13.5} color={INK} />
-        <T x={300} y={276} text="2026年9月時点の対象はPro・Business Premium・Enterprise" size={13} />
+        <T x={300} y={276} text="2026年12月からPlusでも利用可（日本を含む）" size={13} />
       </Svg>
     ),
   },
