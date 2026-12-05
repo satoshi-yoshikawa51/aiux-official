@@ -455,6 +455,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "連載「AI時代の流行と本質」シリーズ紹介", href: "/manga/honshitsu" },
       { label: "用語：ローカルLLM（手元で動かすときの現実的な話）", href: "/glossary/local-llm" },
       { label: "用語：Mistral AI（1兆パラメータ級の重みが公開された例）", href: "/glossary/mistral" },
+      { label: "比較：オープンウェイトとローカルLLMの違い", href: "/vs/open-weight-vs-local-llm" },
     ],
     relatedSlugs: ["local-llm", "llama", "deepseek", "kimi", "hugging-face", "on-premise", "moe", "domestic-llm", "mistral"],
     faq: [
