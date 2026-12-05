@@ -2270,6 +2270,23 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "post-quantum-cryptography": {
+    caption: "置き換えに年単位かかるから、早めに始める",
+    render: () => (
+      <Svg h={392} title="いまの暗号から耐量子暗号へ移行する理由の図解">
+        <T x={300} y={22} text="いまの暗号を、解かれにくい方式へ入れ替える" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={50} label="いまの暗号（RSA・楕円曲線など）" sub="鍵のやり取りや署名を守っている" />
+        <AV x={300} y1={96} y2={118} />
+        <B x={30} y={122} w={260} h={64} label="量子コンピューター" sub="実現すれば一部が解かれうる" />
+        <B x={310} y={122} w={260} h={64} label="AIによる発見" sub="一部に弱点の報告（方式は非公表）" />
+        <AV x={300} y1={190} y2={212} />
+        <B x={30} y={216} w={540} h={50} label="先に盗んで、後で解く" sub="長く秘密にしたい情報ほど早めの対策が要る" dashed={true} />
+        <AV x={300} y1={270} y2={292} />
+        <B x={30} y={296} w={540} h={50} label="耐量子暗号へ置き換える" sub="NISTが2024年に最初の標準を公表" fill={YELLOW} />
+        <T x={300} y={374} text="入れ替えには年単位。まずは使っている暗号の棚卸しから" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
