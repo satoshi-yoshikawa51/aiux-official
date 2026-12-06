@@ -434,6 +434,7 @@ const TERMS_BATCH1: GlossaryTerm[] = [
     ],
     links: [
       { label: "【Figma × Claude】MCPでつなぐワイヤーフレーム自動生成フロー", href: "https://note.com/aiux_unite/n/naac3d48a3258" },
+      { label: "比較：MCPとAPIの違い", href: "/vs/mcp-vs-api" },
     ],
     relatedSlugs: ["ai-agent", "claude-code"],
     sections: [
