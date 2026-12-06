@@ -761,6 +761,7 @@ const TERMS_BATCH2: GlossaryTerm[] = [
     ],
     links: [
       { label: "手書きイラストを3Dゲームに！Claudeで作った一部始終", href: "https://note.com/aiux_unite/n/ndd10e1acf1b1" },
+      { label: "比較：マルチモーダルAIとマルチエージェントの違い", href: "/vs/multimodal-ai-vs-multi-agent" },
     ],
     relatedSlugs: ["generative-ai", "image-generation-ai", "llm"],
     sections: [
@@ -1997,6 +1998,7 @@ const TERMS_BATCH3: GlossaryTerm[] = [
     ],
     links: [
       { label: "Claude Codeの「Agent Teams」をゼロから実践してみた", href: "https://note.com/aiux_unite/n/ndfbcb2825479" },
+      { label: "比較：マルチモーダルAIとマルチエージェントの違い", href: "/vs/multimodal-ai-vs-multi-agent" },
     ],
     secret: {
       href: "/shacho",
