@@ -428,10 +428,10 @@ export default function UketsukeChat() {
                 /* —— 入口の分岐：質問か、仕事の相談か —— */
                 <>
                   <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 900, fontSize: "clamp(24px,4vw,34px)", lineHeight: 1.4, margin: "0 0 10px" }}>
-                    どちらですか？
+                    こんにちは、AI受付です。
                   </h1>
                   <p style={{ fontSize: 14.5, lineHeight: 2, color: "var(--text-body)", margin: "0 0 22px" }}>
-                    COMIXAI AI受付です。気軽な質問も、仕事のご相談も、ここでどうぞ。
+                    気軽な質問も、仕事のご相談も、ここでどうぞ。近いほうを選んでください。
                   </p>
                   <div style={{ display: "grid", gap: 12, textAlign: "left" }}>
                     <button type="button" onClick={() => chooseKind("question")} style={{ all: "unset", cursor: "pointer" }}>
