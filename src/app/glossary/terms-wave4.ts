@@ -2363,8 +2363,10 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
     term: "人間証明",
     yomi: "にんげんしょうめい",
     en: "Proof of Human",
-    seoHead: "人間証明とは？AIではないと確かめる仕組み",
-    extraKeywords: ["人間証明 とは", "Proof of Human", "人間バッジ", "World ID", "ディープフェイク 会議 対策"],
+    /* 検索者は「人間証明書」と呼ぶ（月1,000表示超・2026-12の月次レポートより）。
+       タイトルは検索の言葉に合わせ、本文の用語名は「人間証明」のまま */
+    seoHead: "人間証明書とは？AIではないと確かめる仕組み",
+    extraKeywords: ["人間証明書", "人間証明書 とは", "人間証明書がない", "人間証明 とは", "Proof of Human", "人間バッジ", "World ID", "ディープフェイク 会議 対策"],
     category: "しくみ・技術",
     short:
       "画面の向こうにいるのが本物の人間かを、あらかじめ確かめておく仕組み。偽物を見破る方向に限界が見えてきたため、会う前に確認してバッジで示す方式が出てきた。ないからといって偽物とは限らない。",
@@ -2892,7 +2894,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
     yomi: "さいきてきじこかいぜん",
     en: "Recursive self-improvement / RSI",
     seoHead: "再帰的自己改善（RSI）とは？AIがAIを作る段階",
-    extraKeywords: ["再帰的自己改善 とは", "RSI AI とは", "自己改善AI", "AIがAIを作る", "知能爆発 とは"],
+    extraKeywords: ["再帰的自己改善 とは", "RSI AI とは", "RSI シンギュラリティ", "自己改善AI", "AIがAIを作る", "知能爆発 とは"],
     category: "基礎知識",
     short:
       "AIが次の世代のAIの開発を担い、できたAIがさらに速く次を作る——という循環のこと。人の手がほとんど入らなくなる点が問題にされ、2026年11月にAnthropicが「自社の基準に近いかもしれない」と公式の届出書に書いて話題になった。",
