@@ -28,8 +28,17 @@ interface Summary {
 const GREETING =
   "こんにちは！COMIXAI AI受付です。講演・寄稿・制作・取材などのご相談の一次受付を担当しています。まずは、どんなご用件か教えてください。";
 
+const QUESTION_GREETING =
+  "質問モードです。AIのこと、匿名でなんでも聞いてください。まず私がその場で答えます。そのまま吉川に届けることもできます。";
+
 const CATEGORY_CHIPS = ["講演のご相談", "記事・寄稿の依頼", "制作のご相談", "取材・メディア", "コラボの提案", "その他"];
 const TIMING_CHIPS = ["できるだけ早く", "1ヶ月以内をめどに", "2〜3ヶ月以内をめどに", "時期は未定"];
+const QUESTION_CHIPS = ["AI、何から始めればいい？", "ChatGPTとClaude、どっちがいい？", "仕事で使うとき何に気をつける？"];
+
+/* 入口の分岐：気軽な「質問」と、返信が前提の「仕事の相談・問い合わせ」。
+   1つの重いフォームに混ざっていたせいで両方とも来なくなっていたので、
+   冒頭で分けて、それぞれに最適化する（2026-12） */
+type Kind = "question" | "inquiry";
 
 /* チップ表示テキスト → 要約カテゴリ */
 function chipToCategory(chip: string): string {
@@ -47,8 +56,15 @@ const COL = "min(760px, 94vw)"; // チャットカラム幅
 type ScriptStep = "category" | "detail" | "timing" | "extra" | "done";
 
 export default function UketsukeChat() {
-  const [messages, setMessages] = React.useState<Msg[]>([{ role: "assistant", text: GREETING }]);
+  const [kind, setKind] = React.useState<Kind | null>(null);
+  const kindRef = React.useRef(kind);
+  kindRef.current = kind;
+  const [messages, setMessages] = React.useState<Msg[]>([]);
   const [input, setInput] = React.useState("");
+
+  /* 質問モード：直近の質問と回答（「吉川に届ける」カードの材料） */
+  const [lastAsk, setLastAsk] = React.useState<{ q: string; a: string | null; links: { title: string; url: string }[] } | null>(null);
+  const [fwdState, setFwdState] = React.useState<"idle" | "sending" | "done" | "error">("idle");
   const [sending, setSending] = React.useState(false);
   const [mode, setMode] = React.useState<"ai" | "scripted">("ai");
   const [script, setScript] = React.useState<{ step: ScriptStep; category: string; detail: string; timing: string }>({
@@ -101,7 +117,77 @@ export default function UketsukeChat() {
   function markStarted() {
     if (startedRef.current) return;
     startedRef.current = true;
-    track("uketsuke_start", { mode: modeRef.current });
+    track("uketsuke_start", { mode: modeRef.current, kind: kindRef.current ?? "unknown" });
+  }
+
+  function chooseKind(k: Kind) {
+    setKind(k);
+    track("uketsuke_mode", { kind: k });
+    setMessages([{ role: "assistant", text: k === "inquiry" ? GREETING : QUESTION_GREETING }]);
+  }
+
+  /* —— 質問モード：AI司書（/api/search）に即答させる —— */
+  async function questionRespond(q: string) {
+    setSending(true);
+    setLastAsk(null);
+    setFwdState("idle");
+    try {
+      const res = await fetch("/api/search", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ q }),
+      });
+      const data = await res.json().catch(() => ({}));
+      const answer = typeof data.answer === "string" && data.answer.trim() ? data.answer.trim() : null;
+      const links = Array.isArray(data.results)
+        ? (data.results as { title?: unknown; url?: unknown }[])
+            .slice(0, 3)
+            .map((r) => ({ title: String(r.title ?? ""), url: String(r.url ?? "") }))
+            .filter((l) => l.title && l.url)
+        : [];
+      push({
+        role: "assistant",
+        text:
+          answer ??
+          "うまく即答できませんでした…。下の「吉川に届ける」から送ってもらえれば、本人が確認します。",
+      });
+      setLastAsk({ q, a: answer, links });
+    } catch {
+      push({ role: "assistant", text: "通信エラーで答えられませんでした。下の「吉川に届ける」からそのまま送れます。" });
+      setLastAsk({ q, a: null, links: [] });
+    } finally {
+      setSending(false);
+    }
+  }
+
+  /* 質問をFormspreeで転送。匿名のまま送れる（メールは返事がほしい人だけ） */
+  async function onForward(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    if (!lastAsk || fwdState === "sending") return;
+    const email = String(new FormData(e.currentTarget).get("email") || "").trim();
+    const data = new FormData();
+    data.set("_subject", "【質問ボックス】AI受付");
+    data.set("name", "匿名の読者");
+    if (email) data.set("email", email);
+    data.set(
+      "message",
+      `■ 質問（AI受付・質問モード）\n${lastAsk.q}` + (lastAsk.a ? `\n\n—— AIがその場で返した回答 ——\n${lastAsk.a}` : "\n\n（AIは即答できなかった質問です）"),
+    );
+    setFwdState("sending");
+    try {
+      const res = await fetch(FORMSPREE_ENDPOINT, { method: "POST", body: data, headers: { Accept: "application/json" } });
+      if (res.ok) {
+        /* 質問本文はGAに送らない。メール有無だけ見る（返信希望率） */
+        track("uketsuke_forward", { answered: lastAsk.a ? "yes" : "no", with_email: email ? "yes" : "no" });
+        setFwdState("done");
+      } else {
+        track("uketsuke_error", { mode: "question", reason: "rejected" });
+        setFwdState("error");
+      }
+    } catch {
+      track("uketsuke_error", { mode: "question", reason: "network" });
+      setFwdState("error");
+    }
   }
   const summarizedRef = React.useRef(false);
   React.useEffect(() => {
@@ -190,13 +276,15 @@ export default function UketsukeChat() {
 
   function send(text: string) {
     const t = text.trim();
-    if (!t || sending || phase !== "chat") return;
+    if (!t || sending || phase !== "chat" || !kindRef.current) return;
     markStarted();
     setInput("");
     const userMsg: Msg = { role: "user", text: t };
     const history = [...messages, userMsg];
     push(userMsg);
-    if (modeRef.current === "scripted") {
+    if (kindRef.current === "question") {
+      void questionRespond(t);
+    } else if (modeRef.current === "scripted") {
       scriptedRespond(t);
     } else {
       void aiRespond(history);
@@ -206,6 +294,7 @@ export default function UketsukeChat() {
   /* いま表示すべきクイック返信チップ */
   function currentChips(): string[] {
     if (phase !== "chat" || sending) return [];
+    if (kind === "question") return started ? [] : QUESTION_CHIPS;
     if (mode === "scripted") {
       if (script.step === "category") return CATEGORY_CHIPS;
       if (script.step === "timing") return TIMING_CHIPS;
@@ -335,15 +424,79 @@ export default function UketsukeChat() {
                     : '<img src="/uketsuke/char-anim.webp" alt="" style="width:100%;height:100%;object-fit:contain;display:block;">',
                 }}
               />
-              <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 900, fontSize: "clamp(24px,4vw,34px)", lineHeight: 1.4, margin: "0 0 10px" }}>
-                ご用件をどうぞ。
-              </h1>
-              <p style={{ fontSize: 14.5, lineHeight: 2, color: "var(--text-body)", margin: "0 0 26px" }}>
-                COMIXAI AI受付です。講演・寄稿・制作・取材などのご相談をチャットでヒアリングして、そのまま吉川本人にお届けします。
-              </p>
-              <div style={{ display: "flex", gap: 10, flexWrap: "wrap", justifyContent: "center" }}>
-                {CATEGORY_CHIPS.map((c) => chipBtn(c, true))}
-              </div>
+              {kind === null ? (
+                /* —— 入口の分岐：質問か、仕事の相談か —— */
+                <>
+                  <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 900, fontSize: "clamp(24px,4vw,34px)", lineHeight: 1.4, margin: "0 0 10px" }}>
+                    どちらですか？
+                  </h1>
+                  <p style={{ fontSize: 14.5, lineHeight: 2, color: "var(--text-body)", margin: "0 0 22px" }}>
+                    COMIXAI AI受付です。気軽な質問も、仕事のご相談も、ここでどうぞ。
+                  </p>
+                  <div style={{ display: "grid", gap: 12, textAlign: "left" }}>
+                    <button type="button" onClick={() => chooseKind("question")} style={{ all: "unset", cursor: "pointer" }}>
+                      <Card variant="pop" padding={18} hover>
+                        <div style={{ fontFamily: "var(--font-heading)", fontWeight: 900, fontSize: 16, marginBottom: 4 }}>
+                          <i className="ph-bold ph-chat-teardrop-text" style={{ color: "var(--red-500)", marginRight: 8 }} />
+                          質問する（匿名OK）
+                        </div>
+                        <p style={{ margin: 0, fontSize: 13, lineHeight: 1.9, color: "var(--text-body)" }}>
+                          AIのこと、なんでも一言でどうぞ。まずAIがその場で答えます。いい質問は用語集やXで吉川が回答することも。名前・メールは不要です。
+                        </p>
+                      </Card>
+                    </button>
+                    <button type="button" onClick={() => chooseKind("inquiry")} style={{ all: "unset", cursor: "pointer" }}>
+                      <Card variant="pop" padding={18} hover>
+                        <div style={{ fontFamily: "var(--font-heading)", fontWeight: 900, fontSize: 16, marginBottom: 4 }}>
+                          <i className="ph-bold ph-briefcase" style={{ color: "var(--red-500)", marginRight: 8 }} />
+                          仕事の相談・問い合わせ
+                        </div>
+                        <p style={{ margin: 0, fontSize: 13, lineHeight: 1.9, color: "var(--text-body)" }}>
+                          講演・執筆・マンガ制作・AI導入相談など。内容はAIが整理して吉川本人に直接届き、メールでご返信します。
+                        </p>
+                      </Card>
+                    </button>
+                  </div>
+                </>
+              ) : kind === "question" ? (
+                <>
+                  <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 900, fontSize: "clamp(24px,4vw,34px)", lineHeight: 1.4, margin: "0 0 10px" }}>
+                    匿名でどうぞ。
+                  </h1>
+                  <p style={{ fontSize: 14.5, lineHeight: 2, color: "var(--text-body)", margin: "0 0 26px" }}>
+                    AIのこと、なんでも一言で聞いてください。まずAIがその場で答えて、そのまま吉川に届けることもできます。
+                  </p>
+                  <div style={{ display: "flex", gap: 10, flexWrap: "wrap", justifyContent: "center" }}>
+                    {QUESTION_CHIPS.map((c) => chipBtn(c, true))}
+                  </div>
+                  <p style={{ margin: "22px 0 0", fontSize: 12.5, color: "var(--text-muted)" }}>
+                    仕事のご相談は{" "}
+                    <button type="button" onClick={() => chooseKind("inquiry")} style={{ all: "unset", cursor: "pointer", color: "var(--red-600)", fontWeight: 700 }}>
+                      仕事の相談・問い合わせ
+                    </button>{" "}
+                    へ
+                  </p>
+                </>
+              ) : (
+                <>
+                  <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 900, fontSize: "clamp(24px,4vw,34px)", lineHeight: 1.4, margin: "0 0 10px" }}>
+                    ご用件をどうぞ。
+                  </h1>
+                  <p style={{ fontSize: 14.5, lineHeight: 2, color: "var(--text-body)", margin: "0 0 26px" }}>
+                    講演・寄稿・制作・取材などのご相談をチャットでヒアリングして、そのまま吉川本人にお届けします。
+                  </p>
+                  <div style={{ display: "flex", gap: 10, flexWrap: "wrap", justifyContent: "center" }}>
+                    {CATEGORY_CHIPS.map((c) => chipBtn(c, true))}
+                  </div>
+                  <p style={{ margin: "22px 0 0", fontSize: 12.5, color: "var(--text-muted)" }}>
+                    気軽な質問だけなら{" "}
+                    <button type="button" onClick={() => chooseKind("question")} style={{ all: "unset", cursor: "pointer", color: "var(--red-600)", fontWeight: 700 }}>
+                      質問する（匿名OK）
+                    </button>{" "}
+                    へ
+                  </p>
+                </>
+              )}
             </div>
           </div>
         ) : (
@@ -383,6 +536,67 @@ export default function UketsukeChat() {
                   考え中…
                 </div>
               </div>
+            )}
+
+            {/* 質問モード：関連ページ＋「吉川に届ける」カード */}
+            {kind === "question" && lastAsk && !sending && (
+              <Card variant="soft" padding={18} style={{ marginTop: 4 }}>
+                {lastAsk.links.length > 0 && (
+                  <div style={{ marginBottom: 14 }}>
+                    <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: 13, color: "var(--text-muted)", marginBottom: 6 }}>
+                      <i className="ph-bold ph-book-open" style={{ marginRight: 5 }} />
+                      あわせて読むなら
+                    </div>
+                    <div style={{ display: "grid", gap: 4 }}>
+                      {lastAsk.links.map((l) => (
+                        <a key={l.url} href={l.url} data-ga="card_click" data-ga-place="uketsuke-question" data-ga-path={l.url} style={{ fontSize: 13.5, fontWeight: 700, color: "var(--red-600)", textDecoration: "none" }}>
+                          → {l.title}
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                )}
+                {fwdState === "done" ? (
+                  <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.9, color: "var(--text-body)", fontWeight: 700 }}>
+                    <i className="ph-bold ph-paper-plane-tilt" style={{ color: "var(--red-500)", marginRight: 6 }} />
+                    吉川に届きました！いい質問は用語集やXで回答します。続けて別の質問もどうぞ。
+                  </p>
+                ) : (
+                  <>
+                    <p style={{ margin: "0 0 10px", fontSize: 13.5, lineHeight: 1.9, color: "var(--text-body)" }}>
+                      この質問、<b>吉川にもそのまま届けられます</b>（匿名のまま・公開で回答することがあります）。
+                    </p>
+                    <form onSubmit={onForward} style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
+                      <input
+                        type="email"
+                        name="email"
+                        placeholder="返事がほしい場合だけメールを（任意）"
+                        aria-label="メールアドレス（任意）"
+                        style={{
+                          flex: "1 1 220px",
+                          minWidth: 0,
+                          fontFamily: "var(--font-body)",
+                          fontSize: 14,
+                          color: "var(--text-strong)",
+                          background: "var(--paper-0)",
+                          border: "1.5px solid var(--ink-900)",
+                          borderRadius: "var(--radius-full)",
+                          padding: "9px 14px",
+                          boxSizing: "border-box",
+                        }}
+                      />
+                      <Button type="submit" variant="primary" size="md" disabled={fwdState === "sending"} iconRight={<i className="ph-bold ph-paper-plane-tilt" />}>
+                        {fwdState === "sending" ? "送信中…" : "吉川に届ける"}
+                      </Button>
+                    </form>
+                    {fwdState === "error" && (
+                      <p style={{ margin: "8px 0 0", fontSize: 12.5, color: "var(--red-600)", fontWeight: 700 }}>
+                        <i className="ph-bold ph-warning" /> 送信に失敗しました。時間をおいてもう一度どうぞ。
+                      </p>
+                    )}
+                  </>
+                )}
+              </Card>
             )}
 
             {/* 確認カード */}
@@ -457,9 +671,11 @@ export default function UketsukeChat() {
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder={phase === "chat" ? "AIに話しかける…" : "上のカードから送信できます"}
+              placeholder={
+                kind === null ? "まず上でどちらか選んでください" : phase === "chat" ? (kind === "question" ? "質問を一言でどうぞ…" : "AIに話しかける…") : "上のカードから送信できます"
+              }
               maxLength={800}
-              disabled={phase !== "chat"}
+              disabled={phase !== "chat" || kind === null}
               aria-label="メッセージ"
               style={{
                 flex: 1,
@@ -472,19 +688,21 @@ export default function UketsukeChat() {
                 borderRadius: "var(--radius-full)",
                 padding: "12px 18px",
                 boxSizing: "border-box",
-                opacity: phase === "chat" ? 1 : 0.55,
+                opacity: phase === "chat" && kind !== null ? 1 : 0.55,
               }}
             />
             {/* ▍「送信」と書かない
                 紙飛行機＋送信だと、この時点で問い合わせが吉川に届くように
                 見えて押しにくい。実際に届くのは最後の確認カードの
                 「この内容で送信する」だけなので、ここは会話のボタンにする */}
-            <Button type="submit" variant="primary" size="md" disabled={phase !== "chat" || sending || !input.trim()} iconRight={<i className="ph-bold ph-chat-circle-dots" />}>
-              AIに話す
+            <Button type="submit" variant="primary" size="md" disabled={phase !== "chat" || kind === null || sending || !input.trim()} iconRight={<i className="ph-bold ph-chat-circle-dots" />}>
+              {kind === "question" ? "AIに聞く" : "AIに話す"}
             </Button>
           </form>
           <p style={{ margin: "8px 2px 0", fontFamily: "var(--font-mono)", fontSize: 10.5, lineHeight: 1.7, color: "var(--text-muted)" }}>
-            AIによる一次受付です。この会話はまだ送信されません——内容がまとまったら、最後の確認画面で見てから送れます。
+            {kind === "question"
+              ? "匿名のままでOK。質問は「吉川に届ける」を押すまで送信されません。公開で回答することがあります。"
+              : "AIによる一次受付です。この会話はまだ送信されません——内容がまとまったら、最後の確認画面で見てから送れます。"}
             <a href="/#contact" style={{ color: "var(--red-600)" }}>通常フォーム</a>／
             <a href="/works/uketsuke" style={{ color: "var(--red-600)" }}>この作品について</a>
           </p>
