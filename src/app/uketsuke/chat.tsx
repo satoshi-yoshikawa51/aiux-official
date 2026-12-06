@@ -65,6 +65,8 @@ export default function UketsukeChat() {
   /* 質問モード：直近の質問と回答（「吉川に届ける」カードの材料） */
   const [lastAsk, setLastAsk] = React.useState<{ q: string; a: string | null; links: { title: string; url: string }[] } | null>(null);
   const [fwdState, setFwdState] = React.useState<"idle" | "sending" | "done" | "error">("idle");
+  const [fwdOpen, setFwdOpen] = React.useState(false);
+  const inputRef = React.useRef<HTMLInputElement>(null);
   const [sending, setSending] = React.useState(false);
   const [mode, setMode] = React.useState<"ai" | "scripted">("ai");
   const [script, setScript] = React.useState<{ step: ScriptStep; category: string; detail: string; timing: string }>({
@@ -126,19 +128,25 @@ export default function UketsukeChat() {
     setMessages([{ role: "assistant", text: k === "inquiry" ? GREETING : QUESTION_GREETING }]);
   }
 
-  /* —— 質問モード：AI司書（/api/search）に即答させる —— */
+  /* —— 質問モード：AI司書（/api/search）に即答させる。
+     直近のやりとりをhistoryで渡すので「もっと詳しく」等の追い質問も通じる。
+     回答中の【1】等の資料番号は、検索ページと違って資料一覧を出さないため
+     ここでは意味を持たない——表示前に取り除く —— */
+  const qHistoryRef = React.useRef<{ q: string; a: string }[]>([]);
   async function questionRespond(q: string) {
     setSending(true);
     setLastAsk(null);
     setFwdState("idle");
+    setFwdOpen(false);
     try {
       const res = await fetch("/api/search", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ q }),
+        body: JSON.stringify({ q, history: qHistoryRef.current }),
       });
       const data = await res.json().catch(() => ({}));
-      const answer = typeof data.answer === "string" && data.answer.trim() ? data.answer.trim() : null;
+      const raw = typeof data.answer === "string" ? data.answer : "";
+      const answer = raw.replace(/【\d+】/g, "").replace(/[ \t]+([。、])/g, "$1").trim() || null;
       const links = Array.isArray(data.results)
         ? (data.results as { title?: unknown; url?: unknown }[])
             .slice(0, 3)
@@ -149,11 +157,12 @@ export default function UketsukeChat() {
         role: "assistant",
         text:
           answer ??
-          "うまく即答できませんでした…。下の「吉川に届ける」から送ってもらえれば、本人が確認します。",
+          "うまく即答できませんでした…。そのまま続けて聞いてもらうか、下の「吉川に直接聞く」からどうぞ。",
       });
+      if (answer) qHistoryRef.current = [...qHistoryRef.current.slice(-2), { q, a: answer }];
       setLastAsk({ q, a: answer, links });
     } catch {
-      push({ role: "assistant", text: "通信エラーで答えられませんでした。下の「吉川に届ける」からそのまま送れます。" });
+      push({ role: "assistant", text: "通信エラーで答えられませんでした。下の「吉川に直接聞く」からそのまま送れます。" });
       setLastAsk({ q, a: null, links: [] });
     } finally {
       setSending(false);
@@ -169,9 +178,15 @@ export default function UketsukeChat() {
     data.set("_subject", "【質問ボックス】AI受付");
     data.set("name", "匿名の読者");
     if (email) data.set("email", email);
+    const transcript = messages
+      .filter((m) => !m.localOnly)
+      .map((m) => `[${m.role === "user" ? "質問者" : "AI司書"}] ${m.text}`)
+      .join("\n");
     data.set(
       "message",
-      `■ 質問（AI受付・質問モード）\n${lastAsk.q}` + (lastAsk.a ? `\n\n—— AIがその場で返した回答 ——\n${lastAsk.a}` : "\n\n（AIは即答できなかった質問です）"),
+      `■ 匿名質問（AI受付・質問モード）\n${lastAsk.q}` +
+        (lastAsk.a ? "" : "\n（AIは即答できなかった質問です）") +
+        `\n\n—— やりとりの全文 ——\n${transcript}`,
     );
     setFwdState("sending");
     try {
@@ -561,10 +576,26 @@ export default function UketsukeChat() {
                     <i className="ph-bold ph-paper-plane-tilt" style={{ color: "var(--red-500)", marginRight: 6 }} />
                     吉川に届きました！いい質問は用語集やXで回答します。続けて別の質問もどうぞ。
                   </p>
+                ) : !fwdOpen ? (
+                  /* 次のアクションは2択：AIに続けて聞く／吉川に直接聞く */
+                  <div style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center" }}>
+                    <Button
+                      variant="secondary"
+                      size="md"
+                      onClick={() => inputRef.current?.focus()}
+                      iconRight={<i className="ph-bold ph-chat-circle-dots" />}
+                    >
+                      続けてAIに聞く
+                    </Button>
+                    <Button variant="primary" size="md" onClick={() => setFwdOpen(true)} iconRight={<i className="ph-bold ph-user" />}>
+                      吉川に直接聞く
+                    </Button>
+                    <span style={{ fontSize: 12, color: "var(--text-muted)" }}>（匿名のまま送れます）</span>
+                  </div>
                 ) : (
                   <>
                     <p style={{ margin: "0 0 10px", fontSize: 13.5, lineHeight: 1.9, color: "var(--text-body)" }}>
-                      この質問、<b>吉川にもそのまま届けられます</b>（匿名のまま・公開で回答することがあります）。
+                      ここまでのやりとりごと、<b>吉川に届けます</b>（匿名のまま・いい質問は公開で回答することがあります）。
                     </p>
                     <form onSubmit={onForward} style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
                       <input
@@ -668,6 +699,7 @@ export default function UketsukeChat() {
             style={{ display: "flex", gap: 10 }}
           >
             <input
+              ref={inputRef}
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
