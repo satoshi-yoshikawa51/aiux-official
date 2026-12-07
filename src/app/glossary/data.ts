@@ -55,7 +55,7 @@ export interface GlossaryTerm {
   secret?: { href: string; title: string; desc: string; cta?: string };
 }
 
-export const GLOSSARY_UPDATED = "2026-12-07";
+export const GLOSSARY_UPDATED = "2026-12-08";
 
 /* トップページのチップと一覧の「まずはこの12語」に出す代表用語 */
 export const FEATURED_SLUGS = [
@@ -435,7 +435,7 @@ const TERMS_BATCH1: GlossaryTerm[] = [
     links: [
       { label: "【Figma × Claude】MCPでつなぐワイヤーフレーム自動生成フロー", href: "https://note.com/aiux_unite/n/naac3d48a3258" },
     ],
-    relatedSlugs: ["ai-agent", "claude-code"],
+    relatedSlugs: ["ai-agent", "claude-code", "context-engineering"],
     sections: [
       {
         heading: "MCPの仕組みをわかりやすく",
@@ -458,12 +458,21 @@ const TERMS_BATCH1: GlossaryTerm[] = [
           "注意点はセキュリティです。MCPはAIに実際の権限を渡す仕組みなので、出どころ不明のMCPサーバーをつながない、書き込み権限は必要最小限にする、という基本を守って使いましょう。",
         ],
       },
+      {
+        heading: "次は「エージェントの引っ越し」の標準づくりが始まりました（追記）",
+        body: [
+          "MCPが決めたのは、AIと道具（ツールやデータ）のつなぎ方でした。2026年12月7日（米国時間）、その一段上の話が動きました。NVIDIA、Microsoft、OpenAI、Notionの4社が、AIエージェントが覚えたことや身につけた手順、作業の途中経過を、別の会社のエージェントへ持ち運べるようにするための標準づくりで手を組むと発表したのです。呼びかけたのはNotionで、各社は公開書簡の形で約束を示しました。",
+          "中身は、すでにある規格をまず使い、足りないところを一緒に作る、というものです。既存の規格の筆頭として名前が挙がっているのがMCPで、ほかにエージェントへの指示を書いておくファイルの決まりごとなども含まれています。参加を広く呼びかけている一方、取りまとめ役の組織はまだ決まっていません。MCPを公開したAnthropicやGoogleは、発表の時点では名を連ねていません。",
+          "使う側から見たときの意味は、乗り換えのしやすさです。エージェントに教え込んだ手順や好みが特定の製品の中に閉じていると、別の製品に移るたびに一から教え直しになります。いまエージェントを選ぶなら、「教えた指示や手順を、ファイルとして取り出せるか」を確かめておくと、この先どの標準が残っても困りにくくなります。",
+        ],
+      },
     ],
     faq: [
       { q: "MCPは何の略ですか？", a: "Model Context Protocol（モデル・コンテキスト・プロトコル）の略です。AIモデルに渡すコンテキスト（外部の情報や道具）を標準化する約束事、という意味です。" },
       { q: "APIとは何が違うのですか？", a: "APIはサービスごとにバラバラな接続口で、つなぐには個別の開発が必要です。MCPはそれらをAIから統一的に扱うための共通規格で、「APIをAI向けに標準化した差し込み口」と捉えるとわかりやすいです。" },
+      { q: "MCPはこれからも使われ続けますか？", a: "2026年12月、NVIDIA・Microsoft・OpenAI・Notionが、AIエージェント同士で記憶や手順を持ち運べるようにする標準づくりを発表し、まず使う既存の規格の筆頭としてMCPを挙げました。どの規格が残るかはまだ決まっていませんが、MCPは業界の共通の土台として扱われています（2026年12月時点）。" },
     ],
-    lastUpdated: "2026-07-12",
+    lastUpdated: "2026-12-08",
   },
   {
     slug: "claude-code",
