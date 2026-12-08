@@ -1,38 +1,106 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-07T02:51:37.529Z",
+  "updatedAt": "2026-12-08T07:16:06.122Z",
   "items": [
     {
-      "title": "最新のM5搭載MacBook AirにM6搭載Mac miniも！ まだ買える！ 超お買い得製品【オールMac編】",
-      "url": "https://ascii.jp/elem/000/004/458/4458324/?rss",
+      "title": "トドオナダ、「AIに覚えられるプレスリリースの書き方」を4ステップで学ぶ無料オンラインセミナーを12月22日（火）に開催",
+      "url": "https://ascii.jp/elem/000/004/458/4458997/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-07T01:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/07/4561602/xl/25de1dbfaf477be8.jpg?20200122"
-    },
-    {
-      "title": "約1.3LでローカルLLMを運用！ MSI、最大128GBメモリー搭載AI PC「EdgeMesa N AI+」発売へ",
-      "url": "https://ascii.jp/elem/000/004/458/4458336/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-07T01:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/07/4561648/xl/1fefbcc2115c47c3.jpg?20200122"
-    },
-    {
-      "title": "ボーカル制作の工程を、パソコン1台で。MetAI、音声データを外部に送らない完全ローカルのAIボーカルスタジオ「MetAI Music Studio」を提供開始 音楽制作会社・スタジオ・音楽教室向け",
-      "url": "https://ascii.jp/elem/000/004/458/4458357/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-07T00:20:00.000Z",
+      "date": "2026-12-08T03:57:09.000Z",
       "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
     },
     {
-      "title": "【AI副業詐欺】返金無料相談会を12月7日から実施 よくある手口を4つの類型に整理して公開",
-      "url": "https://ascii.jp/elem/000/004/458/4458371/?rss",
-      "source": "ASCII.jp",
+      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+      "source": "ITmedia AI＋",
       "lang": "ja",
-      "date": "2026-12-07T00:00:00.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+      "date": "2026-12-08T03:19:32.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/08/2000003819/10014019/2048"
+    },
+    {
+      "title": "ジェフ・ベゾス氏のBlue Origin、初の外部調達で約1.5兆円 アマゾン、NVIDIA、OpenAIも出資",
+      "url": "https://japan.cnet.com/article/35255997/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-08T03:15:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/04/21/1cca97fdd35bd70262ae3a8542b1318d/blue-origin-new-glenn-gettyimages-2245978343_1280x960.jpg"
+    },
+    {
+      "title": "Anthropic数学者、Claudeを使い「ABC予想」を証明したと主張 証明は未公開",
+      "url": "https://japan.cnet.com/article/35255996/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-08T02:59:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/08/b6a46968d744c609fc42c8b56215b58f/large.jpg"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI（公式）",
+      "lang": "en",
+      "date": "2026-12-07T18:00:00.000Z",
+      "titleJa": "GoogleとKaggleの新プログラム「AI Evaluation Intensive」に参加しよう",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchmarks_Hero.width-1300.png"
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-07T21:23:35.000Z",
+      "titleJa": "Nvidiaと北京当局の密約、中国AIラボの追い上げを後押し",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800"
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-07T18:26:12.000Z",
+      "titleJa": "NvidiaとMicrosoft、OpenAIが連携、AIエージェント同士を接続へ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "政府、「人が業務を担うこと」を前提とした規制の見直しを表明 27年3月末までに方針",
+      "url": "https://japan.cnet.com/article/35255976/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-07T23:20:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/08/a1b05df941bd44bed95f1bef45eccc51/guide_ogp.jpeg"
+    },
+    {
+      "title": "昔からのシステムが“足かせ“に マクロミル「システム刷新」、途中で“方針大転換“もうまくいったワケ",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news052.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-07T22:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/business/articles/2612/08/cover_news052.jpg"
+    },
+    {
+      "title": "ガーナチョコレート担当「業務に追われる日々」 目視やExcel作業→AI導入でどう変えた？ 成果は「社員50人分」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news051.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-07T22:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/business/articles/2612/08/cover_news051.jpg"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-07T20:00:00.000Z",
+      "titleJa": "Suno、新ラベルで「AI生成音楽」の定義を塗り替えへ",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600"
+    },
+    {
+      "title": "チャッキーよりも怖い？AIおもちゃに「販売停止」を求める声が相次ぐ",
+      "url": "https://www.gizmodo.jp/article/2612-ai-toy-safety-concerns/",
+      "source": "GIZMODO JAPAN",
+      "lang": "ja",
+      "date": "2026-12-07T13:00:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/11/24/0ab6a39c-f761-4fda-90cf-be25dee9e1e4/original.png?w=1200&h=630"
     },
     {
       "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
@@ -40,49 +108,8 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-06T20:29:22.000Z",
-      "titleJa": "トッド・ブランチ司法長官、「Nvidiaに犯罪行為はない」との見解",
+      "titleJa": "Todd Blanche司法長官、「Nvidiaに犯罪行為はない」との見解",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024"
-    },
-    {
-      "title": "Google Meet、会議の内容を「数分の動画」に自動要約する新機能",
-      "url": "https://japan.cnet.com/article/35255911/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-06T23:17:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/07/bab71e1b93ab0083b43ce85af6ba786f/large.jpg"
-    },
-    {
-      "title": "銀行の厳しい統制下でもAIアプリを4カ月で開発 開発期間50％減、中国銀行の内製開発戦略",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-06T22:00:00.000Z",
-      "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/07/2000003721/10013793/2048"
-    },
-    {
-      "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-06T22:00:00.000Z",
-      "image": "https://image.itmedia.co.jp/business/articles/2612/07/cover_news012.jpg"
-    },
-    {
-      "title": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-06T22:00:00.000Z",
-      "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/07/2000003707/10013739/2048"
-    },
-    {
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-06T19:11:59.000Z",
-      "titleJa": "Apple、AIエージェント向け「App Store」構築の可能性",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -90,35 +117,8 @@
       "source": "OpenAI（公式）",
       "lang": "en",
       "date": "2026-12-05T09:00:00.000Z",
-      "titleJa": "OpenAIとAnthropic、暗号技術の最新の進展に関する共同声明",
+      "titleJa": "OpenAIとAnthropic、暗号技術の最新進展に関する共同声明",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-05T01:29:08.000Z",
-      "titleJa": "Huang氏への調査が続くなか、NvidiaがSEC提出書類で自社経営陣の責任に言及",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-05T00:14:47.000Z",
-      "titleJa": "OpenAIの年換算売上高、500億ドル前後で推移との報道",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI（公式）",
-      "lang": "en",
-      "date": "2026-12-04T16:00:00.000Z",
-      "titleJa": "カリフォルニア州、公務員へのAI利用を拡大",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
     }
   ]
 }
