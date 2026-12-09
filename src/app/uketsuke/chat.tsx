@@ -98,11 +98,13 @@ export default function UketsukeChat() {
 
   const started = messages.some((m) => m.role === "user");
 
-  /* 新しい発言が増えたらログ末尾へスクロール */
+  /* 新しい発言が増えたらログ末尾へスクロール。
+     「吉川に直接聞く」でフォームが開いたときも下に伸びるので、
+     送信ボタンが画面外に隠れないよう同じく末尾へ送る */
   React.useEffect(() => {
     const el = logRef.current;
     if (el) el.scrollTop = el.scrollHeight;
-  }, [messages, sending, phase]);
+  }, [messages, sending, phase, fwdOpen, fwdState]);
 
   function push(msg: Msg) {
     setMessages((prev) => [...prev, msg]);
@@ -597,14 +599,15 @@ export default function UketsukeChat() {
                     <p style={{ margin: "0 0 10px", fontSize: 13.5, lineHeight: 1.9, color: "var(--text-body)" }}>
                       ここまでのやりとりごと、<b>吉川に届けます</b>（匿名のまま・いい質問は公開で回答することがあります）。
                     </p>
-                    <form onSubmit={onForward} style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
+                    {/* スマホ幅で送信ボタンが折返しの行末に埋もれないよう、縦積み＋全幅にする */}
+                    <form onSubmit={onForward} style={{ display: "grid", gap: 8 }}>
                       <input
                         type="email"
                         name="email"
                         placeholder="返事がほしい場合だけメールを（任意）"
                         aria-label="メールアドレス（任意）"
                         style={{
-                          flex: "1 1 220px",
+                          width: "100%",
                           minWidth: 0,
                           fontFamily: "var(--font-body)",
                           fontSize: 14,
