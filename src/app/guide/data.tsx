@@ -280,6 +280,7 @@ export const GUIDES: Guide[] = [
         prompts: [
           { slug: "excel-formula", label: "Excel数式をつくる" },
           { slug: "data-cleanup", label: "データの整形・クレンジング" },
+          { slug: "data-analysis", label: "データ分析・数字の読み解き" },
         ],
       },
       {
@@ -598,6 +599,7 @@ export const GUIDES: Guide[] = [
           { slug: "data-cleanup", label: "名簿・データの整形" },
           { slug: "weekly-report", label: "週報・日報" },
           { slug: "survey", label: "アンケート設計" },
+          { slug: "data-analysis", label: "データ分析・数字の読み解き" },
         ],
       },
     ],
@@ -916,7 +918,7 @@ export const GUIDES: Guide[] = [
   },
 ];
 
-export const GUIDES_UPDATED = "2026-12-03";
+export const GUIDES_UPDATED = "2026-12-10";
 
 export function getGuide(slug: string): Guide | undefined {
   return GUIDES.find((g) => g.slug === slug);
