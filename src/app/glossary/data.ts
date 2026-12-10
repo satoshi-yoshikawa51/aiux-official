@@ -1354,6 +1354,7 @@ const TERMS_BATCH2: GlossaryTerm[] = [
     links: [
       { label: "【完全解説！】Midjourneyで作るアニメーションPV", href: "https://note.com/aiux_unite/n/nc925996d0652" },
       { label: "漫画風の動画を生成する！（RunwayGen-3×Midjourney×DomoAI）", href: "https://note.com/aiux_unite/n/ndc6365524f2a" },
+      { label: "比較：Nano BananaとMidjourneyの違い", href: "/vs/nano-banana-vs-midjourney" },
     ],
     relatedSlugs: ["image-generation-ai", "video-generation-ai", "prompt-engineering"],
     faq: [
