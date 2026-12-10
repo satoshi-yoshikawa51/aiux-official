@@ -3,9 +3,9 @@ import { Nav } from "../site-chrome";
 import UketsukeChat from "./chat";
 
 export const metadata: Metadata = {
-  title: "AI受付｜話すだけでお問い合わせが完成する｜COMIXAI",
+  title: "AI受付｜質問も相談も、話すだけ｜COMIXAI",
   description:
-    "AIがあなたの用件をヒアリングして、お問い合わせ内容を自動で整理。講演・寄稿・制作・取材のご相談は、チャットで話すだけでOK。Claude APIで作った、AIクリエイター吉川聡史への新しい問い合わせ窓口です。",
+    "AIのことを匿名で気軽に質問するのも、講演・寄稿・制作・取材の相談をするのも、チャットで話すだけ。質問にはAIがその場で答え、相談はAIが内容を整理して吉川聡史本人に届きます。Claude APIで作った新しい受付窓口です。",
   keywords: ["AI 問い合わせ", "AIチャット 受付", "Claude API 活用事例", "AI受付", "チャットボット 問い合わせフォーム", "吉川聡史"],
   alternates: { canonical: "/uketsuke" },
   openGraph: {

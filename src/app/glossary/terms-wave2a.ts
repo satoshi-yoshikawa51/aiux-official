@@ -38,7 +38,10 @@ export const TERMS_WAVE2A: GlossaryTerm[] = [
       { q: "APIは無料で使えますか？", a: "主要AI各社のAPIは従量課金制で、少額の無料クレジットが付く場合もあります。個人の試用なら月数百円程度から使える水準です。" },
       { q: "プログラミングができないとAPIは使えませんか？", a: "基本はプログラム向けの窓口ですが、最近はノーコードツール（Dify、n8nなど）経由でAPIを使う方法が広がっており、コードなしでも活用できます。" },
     ],
-    links: [{ label: "体験ゲーム：AI社長（APIで社員AIを働かせる感覚）", href: "/shacho" }],
+    links: [
+      { label: "体験ゲーム：AI社長（APIで社員AIを働かせる感覚）", href: "/shacho" },
+      { label: "比較：MCPとAPIの違い", href: "/vs/mcp-vs-api" },
+    ],
     relatedSlugs: ["token", "function-calling", "no-code", "mcp"],
     lastUpdated: "2026-07-16",
   },
