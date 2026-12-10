@@ -1002,6 +1002,7 @@ const TERMS_BATCH2: GlossaryTerm[] = [
     ],
     links: [
       { label: "ノンエンジニアが挑むChatGPT APIを使ったPythonアプリ構築", href: "https://note.com/aiux_unite/n/n3d980b7ca111" },
+      { label: "比較：トークンとパラメータの違い", href: "/vs/token-vs-parameter" },
     ],
     secret: {
       href: "/tokenizer",
@@ -2141,7 +2142,9 @@ const TERMS_BATCH4: GlossaryTerm[] = [
       "AIの学習とは、この膨大なつまみを少しずつ回して「良い答えが出る位置」を探す作業です。人間の脳のシナプスの強さに例えられることが多く、パラメータ数はモデルの「脳の大きさ」の目安になります。",
       "モデル名の「7B」「70B」はパラメータ数（Bは10億=Billion）。数が多いほど高性能な傾向がありますが、そのぶんGPUのメモリを食い、料金も高くなります。最近は「小さくても賢い」モデルづくりが競争の主戦場で、蒸留や量子化（それぞれの項を参照）といった軽量化技術が注目されています。",
     ],
-    links: [],
+    links: [
+      { label: "比較：トークンとパラメータの違い", href: "/vs/token-vs-parameter" },
+    ],
     relatedSlugs: ["llm", "distillation", "quantization", "moe"],
     faq: [
       { q: "パラメータが多いほど賢いのですか？", a: "傾向としては賢くなりますが、データの質や訓練方法しだいで逆転も起きます。近年は小型で高性能なモデルの進化が著しく、「大きさ＝賢さ」の等式は崩れつつあります。" },
