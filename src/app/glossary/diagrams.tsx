@@ -2287,6 +2287,22 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "nano-banana": {
+    caption: "1枚絵から、動かせる部品へ",
+    render: () => (
+      <Svg h={340} title="Nano Banana 3で画像を層に分けて編集する流れの図解">
+        <T x={300} y={22} text="作った画像を、層に分けて直せるようになった" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={50} label="言葉で指示して画像を作る" sub="これまでは1枚の絵として出てくる" />
+        <AV x={300} y1={96} y2={118} />
+        <B x={30} y={122} w={170} h={56} label="背景" sub="差し替えられる" />
+        <B x={215} y={122} w={170} h={56} label="物体" sub="動かせる・消せる" />
+        <B x={400} y={122} w={170} h={56} label="文字" sub="直せる" />
+        <AV x={300} y1={182} y2={204} />
+        <B x={30} y={208} w={540} h={56} label="背景が透明な部品としても書き出せる" sub="チラシ・スライド・SNSの素材に" fill={YELLOW} />
+        <T x={300} y={318} text="作る道具から、デザインの部品を作る道具へ" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
