@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Nav, Footer, PAGE } from "../../site-chrome";
 import { Badge, Button, Card } from "../../ds";
 import { AcademyCard, Breadcrumb, SectionHead, ShareRow } from "../../site-ui";
+import { QuestionBox } from "../../question-box";
 import { TERMS } from "../../glossary/data";
 import { RECIPES, getRecipe } from "../data";
 import { guidesForRecipe } from "../../guide/data";
@@ -412,6 +413,9 @@ export default async function PromptRecipePage({ params }: Props) {
               マンガ連載で学ぶ
             </Button>
           </a>
+        </div>
+        <div style={{ marginTop: 26 }}>
+          <QuestionBox place={`/prompts/${r.slug}`} />
         </div>
         <div style={{ marginTop: 26 }}>
           <ShareRow path={`/prompts/${r.slug}`} text={`${r.title}のプロンプトレシピ（コピペOK）`} />

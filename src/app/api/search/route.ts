@@ -114,7 +114,7 @@ const SYSTEM_PROMPT = `あなたは「COMIXAI AI司書」。AIクリエイター
 - サイト案内と無関係な依頼（コード作成、長文執筆など）は「サイト内のご案内が担当です」と断る`;
 
 export async function POST(req: Request) {
-  let body: { q?: unknown };
+  let body: { q?: unknown; history?: unknown };
   try {
     body = await req.json();
   } catch {
@@ -125,14 +125,27 @@ export async function POST(req: Request) {
     return Response.json({ error: "bad_request" }, { status: 400 });
   }
 
-  const found = search(q);
+  /* 会話の続き（AI受付の質問モードが使う）。直近3往復まで。
+     検索ページは q だけを送ってくるので、無ければ従来どおり単発 */
+  const history: { q: string; a: string }[] = Array.isArray(body.history)
+    ? (body.history as { q?: unknown; a?: unknown }[])
+        .filter((h) => typeof h.q === "string" && typeof h.a === "string")
+        .slice(-3)
+        .map((h) => ({ q: String(h.q).slice(0, MAX_QUERY), a: String(h.a).slice(0, 1000) }))
+    : [];
+
+  /* 「もっと詳しく」のような短い追い質問は、単体では検索語にならない。
+     直前の質問を足して検索する（Claudeへの質問文自体は q のまま） */
+  const retrievalQuery = q.length < 12 && history.length > 0 ? `${history[history.length - 1].q} ${q}` : q;
+
+  const found = search(retrievalQuery);
   const results = found.map(({ doc }) => ({
     id: doc.id,
     type: doc.type,
     title: doc.title,
     url: doc.url,
     external: !!doc.external,
-    snippet: snippet(doc, q),
+    snippet: snippet(doc, retrievalQuery),
   }));
 
   const apiKey = process.env.ANTHROPIC_API_KEY;
@@ -159,6 +172,10 @@ export async function POST(req: Request) {
         max_tokens: 500,
         system: SYSTEM_PROMPT,
         messages: [
+          ...history.flatMap((h) => [
+            { role: "user" as const, content: `質問: ${h.q}` },
+            { role: "assistant" as const, content: h.a },
+          ]),
           {
             role: "user",
             content: `質問: ${q}\n\n【資料】\n${sources}`,
