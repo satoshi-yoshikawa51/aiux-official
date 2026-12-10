@@ -1,70 +1,108 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-09T06:05:13.617Z",
+  "updatedAt": "2026-12-10T09:56:07.500Z",
   "items": [
     {
-      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-10T00:38:14.000Z",
+      "titleJa": "Nvidia、自社事業のリスクについて多数の新たな警告を開示",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+    },
+    {
+      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
       "source": "ITmedia AI＋",
       "lang": "ja",
-      "date": "2026-12-09T05:33:05.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003851/10014124/2048"
+      "date": "2026-12-10T09:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/10/cover_news043.jpg"
     },
     {
-      "title": "ChatGPTの「dots」に専用メールアドレスを付与可能に OpenAIが新機能",
-      "url": "https://japan.cnet.com/article/35256065/",
+      "title": "YouTube、「自分の顔」を使ったAI動画を探せる新機能 ディープフェイク対策で",
+      "url": "https://japan.cnet.com/article/35256145/",
       "source": "CNET Japan",
       "lang": "ja",
-      "date": "2026-12-09T05:10:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/09/2f404edb24aee53078d8c7329f48b5f8/large.jpg"
+      "date": "2026-12-10T08:37:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/10/20008078ec74a1ed21bf9848a0d4962a/youtube-deepfakes-large.jpg"
     },
     {
-      "title": "マイクロソフトCEO「AIの安全対策待ったなし」 危険なAIの法規制求める",
-      "url": "https://ascii.jp/elem/000/004/459/4459308/?rss",
+      "title": "累計販売100万台を超えた、ゲーミングキーボードの新モデル「Rainy 75 V2」の魅力",
+      "url": "https://ascii.jp/elem/000/004/459/4459338/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-09T04:35:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/09/4562812/xl/5cbf8424410a91f9.png?20200122"
+      "date": "2026-12-10T08:30:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/09/4562952/xl/d2a1a31cca5b57fb.jpg?20200122"
     },
     {
-      "title": "Nothingが文字起こしイヤホン「Ear (note)」発表。ケースがそのままAIレコーダーに",
-      "url": "https://www.gizmodo.jp/article/nothing-ear-note-ai-recorder/",
+      "title": "「Gemini Notebook」がGemini 4に刷新、誤回答が93％減少 Google発表",
+      "url": "https://japan.cnet.com/article/35256146/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-10T06:50:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/10/e9db2e87ad83bb4fe5851db0b25cc29e/large.jpg"
+    },
+    {
+      "title": "カスハラの兆候、AIが検知して店長に通知 レブコムが提供開始",
+      "url": "https://japan.cnet.com/article/35256142/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-10T06:02:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/10/688e2f70dfb6fd5390b2e9875b10bdd7/large.jpg"
+    },
+    {
+      "title": "ニューヨーク・タイムズがSpaceXSIを提訴。記事を無断で学習に使ったとして数十億ドルを請求",
+      "url": "https://www.gizmodo.jp/article/2612-nyt-sues-spacexsi-copyright-infringement/",
       "source": "GIZMODO JAPAN",
       "lang": "ja",
-      "date": "2026-12-09T04:30:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/12/09/49591f09-5f41-4edc-a1ae-a221a307f1c3/original.png?w=1200&h=630"
+      "date": "2026-12-10T05:50:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/12/10/7146e61a-d2b8-4e36-9268-f9271b52d0ec/original.jpg?w=1200&h=630"
     },
     {
-      "title": "すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
-      "source": "ITmedia AI＋",
+      "title": "日常のお供にAI搭載のコンパニオン・ロボ。でも見た目がなぁ…",
+      "url": "https://www.gizmodo.jp/article/2612-realbotix-series-1-humanoid-ai-robot/",
+      "source": "GIZMODO JAPAN",
       "lang": "ja",
-      "date": "2026-12-09T04:00:00.000Z",
-      "image": "https://image.itmedia.co.jp/ait/articles/2612/09/cover_news031.jpg"
+      "date": "2026-12-10T05:00:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/11/30/c4e7f8c4-bb9d-4bc9-a7d1-f23f8a2af72e/original.jpg?w=1200&h=630"
     },
     {
-      "title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-09T03:54:59.000Z",
-      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/09/2000003861/10014153/2048"
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-09T21:48:56.000Z",
+      "titleJa": "Nvidia、Jensen Huang CEOの報酬を1ドルに引き下げ",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
     },
     {
-      "title": "Canva、新AIエージェント「Cora」を公開 無料版でも利用可能に",
-      "url": "https://japan.cnet.com/article/35256063/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-09T03:40:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/09/73245c6bcced343f07993200bf022ced/Canva-Cora-AI_1280x960.jpg"
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "date": "2026-12-09T21:15:28.000Z",
+      "titleJa": "公開されたメッセージが示す、Nvidiaチップ中国密輸へのAlice Huang氏の関与疑惑",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg"
     },
     {
-      "title": "カシオ、AIペット「Moflin」100匹を無償提供 動物を飼えない施設にも癒やしを",
-      "url": "https://ascii.jp/elem/000/004/459/4459275/?rss",
-      "source": "ASCII.jp",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-09T19:00:00.000Z",
+      "titleJa": "Claudeの新「explore」ページ、同僚が作成したArtifactsを見つけられるように",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675"
+    },
+    {
+      "title": "米NotionでAIチャット流出 国内上場20社に波及、キリンは採用情報漏洩 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC087LV0Y6A201C2000000/",
+      "source": "日本経済新聞",
       "lang": "ja",
-      "date": "2026-12-09T03:10:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/09/4562790/xl/f8e40301b3a1dc76.png?20200122"
+      "kind": "buzz",
+      "count": 121,
+      "date": "2026-12-09T22:26:00.000Z",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4006450009122026000000-1.png?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c28515960f24edf0e7af042f549895db"
     },
     {
       "title": "Millennium expands access to OpenAI models and expertise",
@@ -72,44 +110,8 @@
       "source": "OpenAI（公式）",
       "lang": "en",
       "date": "2026-12-08T05:00:00.000Z",
-      "titleJa": "Millennium、OpenAIのモデルと専門知識の活用を拡大",
+      "titleJa": "Millennium、OpenAIのモデルと専門知識へのアクセスを拡大",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-08T21:31:00.000Z",
-      "titleJa": "Anthropic、暗号解読につながり得るサイバーセキュリティ研究でのClaude利用をブロック",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-08T20:08:46.000Z",
-      "titleJa": "興味深い事実：NvidiaはS&P 500でEnronの後釜に入っていた",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200"
-    },
-    {
-      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "date": "2026-12-08T19:53:50.000Z",
-      "titleJa": "Amazon、配送ロボットを再投入 テキサスの顧客向けに配達",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg"
-    },
-    {
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-08T19:40:46.000Z",
-      "titleJa": "米司法省、MegaspeedをNvidiaチップ密輸疑惑に関連付け",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0%2C10.729595992589%2C100%2C78.540808014822&w=1200"
     },
     {
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
