@@ -4130,6 +4130,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "Canvaでバナーの大量一括作成術！（Canva大型アップデート）", href: "https://note.com/aiux_unite/n/n88dcd0e6878f" },
       { label: "用語：画像生成AI（しくみと使い方の基本）", href: "/glossary/image-generation-ai" },
       { label: "用語：生成AIと著作権（作った画像を使う前に）", href: "/glossary/ai-copyright" },
+      { label: "比較：Nano BananaとMidjourneyの違い", href: "/vs/nano-banana-vs-midjourney" },
     ],
     relatedSlugs: ["image-generation-ai", "gemini", "ai-copyright", "deepfake", "multimodal-ai"],
     faq: [
