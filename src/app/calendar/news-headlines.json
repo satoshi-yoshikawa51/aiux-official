@@ -1,126 +1,124 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-10T09:56:07.500Z",
+  "updatedAt": "2026-12-11T11:06:35.170Z",
   "items": [
     {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "source": "TechCrunch",
       "lang": "en",
-      "date": "2026-12-10T00:38:14.000Z",
-      "titleJa": "Nvidia、自社事業のリスクについて多数の新たな警告を開示",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+      "date": "2026-12-11T00:55:42.000Z",
+      "titleJa": "Nvidia株、Huang氏効果による上昇分を完全に失う",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448"
     },
     {
-      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+      "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
       "source": "ITmedia AI＋",
       "lang": "ja",
-      "date": "2026-12-10T09:00:00.000Z",
-      "image": "https://image.itmedia.co.jp/ait/articles/2612/10/cover_news043.jpg"
+      "date": "2026-12-11T10:05:53.000Z",
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003966/10003327/2048"
     },
     {
-      "title": "YouTube、「自分の顔」を使ったAI動画を探せる新機能 ディープフェイク対策で",
-      "url": "https://japan.cnet.com/article/35256145/",
-      "source": "CNET Japan",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "source": "ITmedia AI＋",
       "lang": "ja",
-      "date": "2026-12-10T08:37:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/10/20008078ec74a1ed21bf9848a0d4962a/youtube-deepfakes-large.jpg"
+      "date": "2026-12-11T09:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/11/cover_news039.jpg"
     },
     {
-      "title": "累計販売100万台を超えた、ゲーミングキーボードの新モデル「Rainy 75 V2」の魅力",
-      "url": "https://ascii.jp/elem/000/004/459/4459338/?rss",
-      "source": "ASCII.jp",
+      "title": "日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/",
+      "source": "日経クロステック",
       "lang": "ja",
-      "date": "2026-12-10T08:30:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/09/4562952/xl/d2a1a31cca5b57fb.jpg?20200122"
+      "date": "2026-12-11T06:30:00.000Z",
+      "image": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/Topm.jpg?20220512"
     },
     {
-      "title": "「Gemini Notebook」がGemini 4に刷新、誤回答が93％減少 Google発表",
-      "url": "https://japan.cnet.com/article/35256146/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-10T06:50:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/10/e9db2e87ad83bb4fe5851db0b25cc29e/large.jpg"
-    },
-    {
-      "title": "カスハラの兆候、AIが検知して店長に通知 レブコムが提供開始",
-      "url": "https://japan.cnet.com/article/35256142/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-10T06:02:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/10/688e2f70dfb6fd5390b2e9875b10bdd7/large.jpg"
-    },
-    {
-      "title": "ニューヨーク・タイムズがSpaceXSIを提訴。記事を無断で学習に使ったとして数十億ドルを請求",
-      "url": "https://www.gizmodo.jp/article/2612-nyt-sues-spacexsi-copyright-infringement/",
+      "title": "Apple、AIエージェント開発でApp Storeを活用？ 自社エコシステムを活かしたシームレスな導入",
+      "url": "https://www.gizmodo.jp/article/2612-apple-ai-agent-app-store/",
       "source": "GIZMODO JAPAN",
       "lang": "ja",
-      "date": "2026-12-10T05:50:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/12/10/7146e61a-d2b8-4e36-9268-f9271b52d0ec/original.jpg?w=1200&h=630"
+      "date": "2026-12-11T04:00:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/12/11/97e81f16-0d4d-4c4c-9d4b-ad60d3bb4cb0/original.jpg?w=1200&h=630"
     },
     {
-      "title": "日常のお供にAI搭載のコンパニオン・ロボ。でも見た目がなぁ…",
-      "url": "https://www.gizmodo.jp/article/2612-realbotix-series-1-humanoid-ai-robot/",
+      "title": "揺れるGoogle。検索履歴を残したままAI学習の利用方針を撤回",
+      "url": "https://www.gizmodo.jp/article/google_opt-out_ai-training_search_history/",
       "source": "GIZMODO JAPAN",
       "lang": "ja",
-      "date": "2026-12-10T05:00:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/11/30/c4e7f8c4-bb9d-4bc9-a7d1-f23f8a2af72e/original.jpg?w=1200&h=630"
+      "date": "2026-12-11T03:45:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/12/11/e5ccd83a-32e6-49aa-8f58-9c8822a45f45/original.jpg?w=1200&h=630"
     },
     {
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-11T03:32:56.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003953/10014461/2048"
+    },
+    {
+      "title": "「Claude Duet」が150カ国超で提供開始 待機リストを廃止",
+      "url": "https://japan.cnet.com/article/35256207/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-11T02:56:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/11/8be23a9b766982589f029eb11132707a/claude_duet_1280x960.jpg"
+    },
+    {
+      "title": "グーグル、Chromeの「スキル」に3つの新機能 「Geminiと会話して作成」などが可能に",
+      "url": "https://japan.cnet.com/article/35256192/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-11T01:17:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/11/deefd0b4faabce3998af399462673e6c/Screenshot-2026-12-10-at-12.47.49-PM_1280x960.jpg"
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-10T21:59:56.000Z",
+      "titleJa": "HomeView初の大型アップデート、ChatGPTやClaudeなどのAIアシスタントとチャット可能に",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200"
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
       "source": "TechCrunch",
       "lang": "en",
-      "date": "2026-12-09T21:48:56.000Z",
-      "titleJa": "Nvidia、Jensen Huang CEOの報酬を1ドルに引き下げ",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
+      "date": "2026-12-10T21:20:03.000Z",
+      "titleJa": "Nvidiaチップの横流しを阻止する、Jensen Huang氏の計画とは",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024"
     },
     {
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-10T21:14:59.000Z",
+      "titleJa": "Googleのエンジニアが辞職、「無謀なAI開発のペース」に抗議",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024"
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
       "source": "Ars Technica",
       "lang": "en",
-      "date": "2026-12-09T21:15:28.000Z",
-      "titleJa": "公開されたメッセージが示す、Nvidiaチップ中国密輸へのAlice Huang氏の関与疑惑",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg"
+      "date": "2026-12-10T19:48:22.000Z",
+      "titleJa": "Amazon、2027年にモバイルAIガジェットを投入へ Panay氏「顧客が求めている」",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
     },
     {
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "source": "TechCrunch",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge",
       "lang": "en",
-      "date": "2026-12-09T19:00:00.000Z",
-      "titleJa": "Claudeの新「explore」ページ、同僚が作成したArtifactsを見つけられるように",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675"
-    },
-    {
-      "title": "米NotionでAIチャット流出 国内上場20社に波及、キリンは採用情報漏洩 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC087LV0Y6A201C2000000/",
-      "source": "日本経済新聞",
-      "lang": "ja",
-      "kind": "buzz",
-      "count": 121,
-      "date": "2026-12-09T22:26:00.000Z",
-      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4006450009122026000000-1.png?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c28515960f24edf0e7af042f549895db"
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI（公式）",
-      "lang": "en",
-      "date": "2026-12-08T05:00:00.000Z",
-      "titleJa": "Millennium、OpenAIのモデルと専門知識へのアクセスを拡大",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI（公式）",
-      "lang": "en",
-      "date": "2026-12-07T18:00:00.000Z",
-      "titleJa": "GoogleとKaggleの新プログラム「AI Evaluation Intensive」に参加しよう",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchmarks_Hero.width-1300.png"
+      "date": "2026-12-10T19:29:32.000Z",
+      "titleJa": "Googleの新しいGemini文字起こしモデル、アプリに直接組み込み",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
     }
   ]
 }
