@@ -1941,7 +1941,7 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <AH x1={333} x2={366} y={139} />
         <B x={371} y={116} w={209} h={46} label="予定を見せて待つ" fill={YELLOW} />
         <T x={300} y={196} text="動く場所はクラウド。端末を切っていても続く" size={13} />
-        <T x={300} y={224} text="研究プレビュー。2026年11月から日本でも招待制で利用可" size={13} color={INK} />
+        <T x={300} y={224} text="2026年12月に研究プレビュー終了。日本でも有料プランで利用可" size={13} color={INK} />
       </Svg>
     ),
   },
@@ -2300,6 +2300,21 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <AV x={300} y1={182} y2={204} />
         <B x={30} y={208} w={540} h={56} label="背景が透明な部品としても書き出せる" sub="チラシ・スライド・SNSの素材に" fill={YELLOW} />
         <T x={300} y={318} text="作る道具から、デザインの部品を作る道具へ" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "gemini-agent": {
+    caption: "Workspaceの中で、作業そのものを任せる",
+    render: () => (
+      <Svg h={352} title="Geminiエージェントとminisの役割の図解">
+        <T x={300} y={22} text="聞いて答えるAIから、作業を進めるAIへ" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={50} label="人が目的を伝える" sub="調べて・まとめて・下準備して" />
+        <AV x={300} y1={96} y2={118} />
+        <B x={30} y={122} w={540} h={56} label="Geminiエージェントがクラウドで進める" sub="メール・予定・文書をまたいで。パソコンを閉じても続く" fill={YELLOW} />
+        <AV x={300} y1={182} y2={204} />
+        <B x={30} y={208} w={260} h={56} label="人が確かめて使う" sub="下書き・資料・返信案" />
+        <B x={310} y={208} w={260} h={56} label="minis" sub="決まった仕事を続けて受け持つ" dashed={true} />
+        <T x={300} y={312} text="任せる範囲と、担当の人を先に決めておく" size={13} color={INK} />
       </Svg>
     ),
   },
