@@ -1,15 +1,82 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-11T11:06:35.170Z",
+  "updatedAt": "2026-12-12T11:27:58.286Z",
   "items": [
+    {
+      "title": "AIアニメの演出を「魔導書」で集める新サービス「AIアニメ魔導書店」を公開 ── 4秒の動画・呪文・検証結果をそろえ、立ち読みは無料",
+      "url": "https://ascii.jp/elem/000/004/460/4460424/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-12T06:32:04.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "OpenAIの新モデル「GPT-6.3 Astra」ってどんなAI？ “3倍使える”ってホント？",
+      "url": "https://www.gizmodo.jp/article/2612-gpt-6-3-astra/",
+      "source": "GIZMODO JAPAN",
+      "lang": "ja",
+      "date": "2026-12-12T06:10:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/12/12/8fd6d79a-5f05-4417-8167-abc097d7107d/original.jpg?w=1200&h=630"
+    },
+    {
+      "title": "RTX 5090 Laptop搭載の18型！ DAIV「N8-I9G90BK-A」は重い制作作業に最適",
+      "url": "https://ascii.jp/elem/000/004/460/4460246/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-12T03:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/11/4564107/xl/c200964c49accf74.png?20200122"
+    },
+    {
+      "title": "プラネットセンス、営農支援アプリの決定版「農地センス」を提供開始",
+      "url": "https://ascii.jp/elem/000/004/460/4460414/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-12T03:00:00.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-12T00:26:31.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048"
+    },
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-11T13:00:00.000Z",
+      "titleJa": "MetaのMuse Charmは、ちょっと可愛すぎる",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+    },
     {
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-11T00:55:42.000Z",
-      "titleJa": "Nvidia株、Huang氏効果による上昇分を完全に失う",
+      "titleJa": "Nvidia株、Huang氏効果の上昇分を完全に吐き出す",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448"
+    },
+    {
+      "title": "タイミー、利用者5人の個人情報も漏えい Notion AIの利用記録から",
+      "url": "https://japan.cnet.com/article/35256244/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-11T23:09:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/12/94aa222359ed344d89d90c161c855ef2/large.jpg"
+    },
+    {
+      "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
+      "url": "https://japan.cnet.com/article/35256246/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "kind": "buzz",
+      "count": 154,
+      "date": "2026-12-11T21:19:51.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/12/528bbcefb89593937722e3deb6fe5f34/large.jpg"
     },
     {
       "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
@@ -20,68 +87,12 @@
       "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003966/10003327/2048"
     },
     {
-      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-11T09:00:00.000Z",
-      "image": "https://image.itmedia.co.jp/ait/articles/2612/11/cover_news039.jpg"
-    },
-    {
-      "title": "日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化",
-      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/",
-      "source": "日経クロステック",
-      "lang": "ja",
-      "date": "2026-12-11T06:30:00.000Z",
-      "image": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/Topm.jpg?20220512"
-    },
-    {
-      "title": "Apple、AIエージェント開発でApp Storeを活用？ 自社エコシステムを活かしたシームレスな導入",
-      "url": "https://www.gizmodo.jp/article/2612-apple-ai-agent-app-store/",
-      "source": "GIZMODO JAPAN",
-      "lang": "ja",
-      "date": "2026-12-11T04:00:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/12/11/97e81f16-0d4d-4c4c-9d4b-ad60d3bb4cb0/original.jpg?w=1200&h=630"
-    },
-    {
-      "title": "揺れるGoogle。検索履歴を残したままAI学習の利用方針を撤回",
-      "url": "https://www.gizmodo.jp/article/google_opt-out_ai-training_search_history/",
-      "source": "GIZMODO JAPAN",
-      "lang": "ja",
-      "date": "2026-12-11T03:45:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/12/11/e5ccd83a-32e6-49aa-8f58-9c8822a45f45/original.jpg?w=1200&h=630"
-    },
-    {
-      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-11T03:32:56.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003953/10014461/2048"
-    },
-    {
-      "title": "「Claude Duet」が150カ国超で提供開始 待機リストを廃止",
-      "url": "https://japan.cnet.com/article/35256207/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-11T02:56:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/11/8be23a9b766982589f029eb11132707a/claude_duet_1280x960.jpg"
-    },
-    {
-      "title": "グーグル、Chromeの「スキル」に3つの新機能 「Geminiと会話して作成」などが可能に",
-      "url": "https://japan.cnet.com/article/35256192/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-11T01:17:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/11/deefd0b4faabce3998af399462673e6c/Screenshot-2026-12-10-at-12.47.49-PM_1280x960.jpg"
-    },
-    {
       "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "source": "The Verge",
       "lang": "en",
       "date": "2026-12-10T21:59:56.000Z",
-      "titleJa": "HomeView初の大型アップデート、ChatGPTやClaudeなどのAIアシスタントとチャット可能に",
+      "titleJa": "HomeView、初の大型アップデートでChatGPTやClaudeなどのAIアシスタントと会話可能に",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200"
     },
     {
@@ -90,7 +101,7 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-10T21:20:03.000Z",
-      "titleJa": "Nvidiaチップの横流しを阻止する、Jensen Huang氏の計画とは",
+      "titleJa": "Nvidiaチップの不正流出を止める、Jensen Huang氏の計画とは",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024"
     },
     {
@@ -99,7 +110,7 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-10T21:14:59.000Z",
-      "titleJa": "Googleのエンジニアが辞職、「無謀なAI開発のペース」に抗議",
+      "titleJa": "Googleのエンジニアが辞職、「無謀なAI開発ペース」に抗議",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024"
     },
     {
@@ -110,15 +121,6 @@
       "date": "2026-12-10T19:48:22.000Z",
       "titleJa": "Amazon、2027年にモバイルAIガジェットを投入へ Panay氏「顧客が求めている」",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
-    },
-    {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-10T19:29:32.000Z",
-      "titleJa": "Googleの新しいGemini文字起こしモデル、アプリに直接組み込み",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
     }
   ]
 }
