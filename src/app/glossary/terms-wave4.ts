@@ -1445,6 +1445,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "体験ゲーム：AIエージェントに任せてみた（任せた結果がどう転ぶかを6つの結末で）", href: "/agent" },
       { label: "用語：サンドボックス（人が見ていない時間に動かすための囲い）", href: "/glossary/sandbox" },
       { label: "用語：Muse（Metaの同じ方向の製品）", href: "/glossary/meta-muse" },
+      { label: "比較：Geminiエージェントとdotsの違い", href: "/vs/gemini-agent-vs-dots" },
     ],
     relatedSlugs: ["ai-agent", "meta-muse", "sandbox", "openai", "coding-agent"],
     faq: [
@@ -4191,6 +4192,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "連載「マンガで実践！AI活用」シリーズ紹介", href: "/manga/jissen" },
       { label: "体験ゲーム：AIエージェントに任せてみた（任せた結果がどう転ぶかを6つの結末で）", href: "/agent" },
       { label: "用語：dots（OpenAIの常駐エージェント）", href: "/glossary/dots" },
+      { label: "比較：Geminiエージェントとdotsの違い", href: "/vs/gemini-agent-vs-dots" },
     ],
     relatedSlugs: ["gemini", "ai-agent", "dots", "claude-duet", "meta-muse", "forward-deployed-engineer"],
     faq: [
