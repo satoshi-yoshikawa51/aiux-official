@@ -1,38 +1,57 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-12T11:27:58.286Z",
+  "updatedAt": "2026-12-13T09:16:20.335Z",
   "items": [
     {
-      "title": "AIアニメの演出を「魔導書」で集める新サービス「AIアニメ魔導書店」を公開 ── 4秒の動画・呪文・検証結果をそろえ、立ち読みは無料",
-      "url": "https://ascii.jp/elem/000/004/460/4460424/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-12T06:32:04.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "OpenAIの新モデル「GPT-6.3 Astra」ってどんなAI？ “3倍使える”ってホント？",
-      "url": "https://www.gizmodo.jp/article/2612-gpt-6-3-astra/",
+      "title": "OpenAIが開発中のAIデバイス、「Dots搭載のドーナツ」なの？",
+      "url": "https://www.gizmodo.jp/article/openais-mysterious-physical-product-is-reportedly-dots-based/",
       "source": "GIZMODO JAPAN",
       "lang": "ja",
-      "date": "2026-12-12T06:10:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/12/12/8fd6d79a-5f05-4417-8167-abc097d7107d/original.jpg?w=1200&h=630"
+      "date": "2026-12-13T07:00:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/12/11/98a05199-e0d6-4f7e-8457-49195eb20481/original.jpg?w=1200&h=630"
     },
     {
-      "title": "RTX 5090 Laptop搭載の18型！ DAIV「N8-I9G90BK-A」は重い制作作業に最適",
-      "url": "https://ascii.jp/elem/000/004/460/4460246/?rss",
+      "title": "日本のニュースを、スペイン語と英語で世界へ。MetAI、AIで運営する多言語ニュースメディア「Japon en tu Mano」を公開。自治体・出版社向けに「AI多言語メディア制作」を開始",
+      "url": "https://ascii.jp/elem/000/004/460/4460447/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-12T03:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/11/4564107/xl/c200964c49accf74.png?20200122"
-    },
-    {
-      "title": "プラネットセンス、営農支援アプリの決定版「農地センス」を提供開始",
-      "url": "https://ascii.jp/elem/000/004/460/4460414/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-12T03:00:00.000Z",
+      "date": "2026-12-13T06:30:00.000Z",
       "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-12T18:00:00.000Z",
+      "titleJa": "OpenAIとAnthropicの元安全担当者たち、古巣への規制求め議員に働きかけ",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-12T17:27:55.000Z",
+      "titleJa": "OpenAI、売上成長が大幅に鈍化か",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-12T17:24:57.000Z",
+      "titleJa": "OpenAIが公表した水と電力の新データ、肝心な全体像が抜け落ちている",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-12T22:57:07.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/13/2000003981/10014552/2048"
     },
     {
       "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
@@ -48,7 +67,7 @@
       "source": "The Verge",
       "lang": "en",
       "date": "2026-12-11T13:00:00.000Z",
-      "titleJa": "MetaのMuse Charmは、ちょっと可愛すぎる",
+      "titleJa": "Metaの「Muse Charm」はちょっとあざとい",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
     },
     {
@@ -57,7 +76,7 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-11T00:55:42.000Z",
-      "titleJa": "Nvidia株、Huang氏効果の上昇分を完全に吐き出す",
+      "titleJa": "Nvidia株、Huang氏発言による上昇分を完全に吐き出す",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448"
     },
     {
@@ -73,9 +92,7 @@
       "url": "https://japan.cnet.com/article/35256246/",
       "source": "CNET Japan",
       "lang": "ja",
-      "kind": "buzz",
-      "count": 154,
-      "date": "2026-12-11T21:19:51.000Z",
+      "date": "2026-12-11T21:05:00.000Z",
       "image": "https://japan.cnet.com/storage/2026/12/12/528bbcefb89593937722e3deb6fe5f34/large.jpg"
     },
     {
@@ -87,31 +104,12 @@
       "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003966/10003327/2048"
     },
     {
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-10T21:59:56.000Z",
-      "titleJa": "HomeView、初の大型アップデートでChatGPTやClaudeなどのAIアシスタントと会話可能に",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200"
-    },
-    {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-10T21:20:03.000Z",
-      "titleJa": "Nvidiaチップの不正流出を止める、Jensen Huang氏の計画とは",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024"
-    },
-    {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-10T21:14:59.000Z",
-      "titleJa": "Googleのエンジニアが辞職、「無謀なAI開発ペース」に抗議",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024"
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-11T09:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/11/cover_news039.jpg"
     },
     {
       "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
@@ -119,7 +117,7 @@
       "source": "Ars Technica",
       "lang": "en",
       "date": "2026-12-10T19:48:22.000Z",
-      "titleJa": "Amazon、2027年にモバイルAIガジェットを投入へ Panay氏「顧客が求めている」",
+      "titleJa": "Amazon、2027年にモバイルAIガジェットを投入へ Panay氏「顧客は求めている」",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
     }
   ]
