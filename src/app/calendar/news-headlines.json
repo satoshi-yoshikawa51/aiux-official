@@ -1,22 +1,88 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-13T09:16:20.335Z",
+  "updatedAt": "2026-12-14T09:40:01.888Z",
   "items": [
     {
-      "title": "OpenAIが開発中のAIデバイス、「Dots搭載のドーナツ」なの？",
-      "url": "https://www.gizmodo.jp/article/openais-mysterious-physical-product-is-reportedly-dots-based/",
-      "source": "GIZMODO JAPAN",
+      "title": "OpenAI、数学の難問「ABC予想」を証明したと発表 Lean検証も通過",
+      "url": "https://japan.cnet.com/article/35256320/",
+      "source": "CNET Japan",
       "lang": "ja",
-      "date": "2026-12-13T07:00:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/12/11/98a05199-e0d6-4f7e-8457-49195eb20481/original.jpg?w=1200&h=630"
+      "date": "2026-12-14T08:16:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/14/8ff6bac7ce1c5e02c4d9b21b12393ec2/large.jpg"
     },
     {
-      "title": "日本のニュースを、スペイン語と英語で世界へ。MetAI、AIで運営する多言語ニュースメディア「Japon en tu Mano」を公開。自治体・出版社向けに「AI多言語メディア制作」を開始",
-      "url": "https://ascii.jp/elem/000/004/460/4460447/?rss",
+      "title": "【シーイーシー】AIデータセンターを開設 京阪奈データセンター（仮称）を第1号拠点として事業拡大へ",
+      "url": "https://ascii.jp/elem/000/004/460/4460766/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-13T06:30:00.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+      "date": "2026-12-14T07:40:15.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg?20200122"
+    },
+    {
+      "title": "Claude利用者49万人が望むこと--「値下げ」を上回った要望とは Anthropic調査",
+      "url": "https://japan.cnet.com/article/35256316/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-14T07:30:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/14/2640e8c18968d950b0a3900835d72317/large.jpg"
+    },
+    {
+      "title": "MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず",
+      "url": "https://japan.cnet.com/article/35256317/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-14T06:18:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/14/5b983952a8db2cc8201cd9e19bbd4680/IMG_7032.jpeg"
+    },
+    {
+      "title": "「Instagram」「Muse」などで障害か 不具合の報告相次ぐ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-14T04:56:28.000Z",
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/14/2000004002/10014629/2048"
+    },
+    {
+      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-14T04:14:43.000Z",
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/14/2000003998/10014617/2048"
+    },
+    {
+      "title": "全部盛りです。フルカラー画面、4Kカメラ搭載のAIグラス「Rokid Color」",
+      "url": "https://www.gizmodo.jp/article/2612-rokid-color-ai-glass/",
+      "source": "GIZMODO JAPAN",
+      "lang": "ja",
+      "date": "2026-12-14T03:00:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/12/14/529b0710-4abc-4efb-a750-959af9b7a13e/original.jpg?w=1200&h=630"
+    },
+    {
+      "title": "長崎大学、デルAIワークステーションを導入--医療データをローカル環境で分析へ",
+      "url": "https://japan.zdnet.com/article/35256305/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-14T02:42:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/14/0fc4634ec228f8152ba6258f377abf29/261214_dell_l.jpg"
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-13T21:51:05.000Z",
+      "titleJa": "2027年、Appleがスマートグラスと大量のiPhoneを投入か",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-13T19:33:17.000Z",
+      "titleJa": "Claudeユーザーの最大の要望は「AIの安全性」",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
     },
     {
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -24,17 +90,8 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-12T18:00:00.000Z",
-      "titleJa": "OpenAIとAnthropicの元安全担当者たち、古巣への規制求め議員に働きかけ",
+      "titleJa": "OpenAIとAnthropicの元安全性担当者ら、古巣への規制を求め議員に働きかけ",
       "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-12T17:27:55.000Z",
-      "titleJa": "OpenAI、売上成長が大幅に鈍化か",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
     },
     {
       "title": "OpenAI’s new water and power numbers are missing the big picture",
@@ -42,24 +99,17 @@
       "source": "The Verge",
       "lang": "en",
       "date": "2026-12-12T17:24:57.000Z",
-      "titleJa": "OpenAIが公表した水と電力の新データ、肝心な全体像が抜け落ちている",
+      "titleJa": "OpenAIが公表した水と電力の新данные、肝心な点が抜けている",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-12T22:57:07.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/13/2000003981/10014552/2048"
-    },
-    {
-      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
-      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-12T00:26:31.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048"
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-11T19:00:00.000Z",
+      "titleJa": "OpenAI、GPT-6.3 Astraが動画と音声をネイティブに理解すると発表",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200"
     },
     {
       "title": "Meta’s Muse Charm is a little too cute",
@@ -67,58 +117,8 @@
       "source": "The Verge",
       "lang": "en",
       "date": "2026-12-11T13:00:00.000Z",
-      "titleJa": "Metaの「Muse Charm」はちょっとあざとい",
+      "titleJa": "MetaのMuse Charmは、ちょっと可愛すぎる",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
-    },
-    {
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-11T00:55:42.000Z",
-      "titleJa": "Nvidia株、Huang氏発言による上昇分を完全に吐き出す",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448"
-    },
-    {
-      "title": "タイミー、利用者5人の個人情報も漏えい Notion AIの利用記録から",
-      "url": "https://japan.cnet.com/article/35256244/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-11T23:09:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/12/94aa222359ed344d89d90c161c855ef2/large.jpg"
-    },
-    {
-      "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
-      "url": "https://japan.cnet.com/article/35256246/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-11T21:05:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/12/528bbcefb89593937722e3deb6fe5f34/large.jpg"
-    },
-    {
-      "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-11T10:05:53.000Z",
-      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003966/10003327/2048"
-    },
-    {
-      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-11T09:00:00.000Z",
-      "image": "https://image.itmedia.co.jp/ait/articles/2612/11/cover_news039.jpg"
-    },
-    {
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "date": "2026-12-10T19:48:22.000Z",
-      "titleJa": "Amazon、2027年にモバイルAIガジェットを投入へ Panay氏「顧客は求めている」",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
     }
   ]
 }
