@@ -1,6 +1,6 @@
 {
   "_comment": "外部記事・動画のOGP。scripts/fetch-link-cards.mjs がCIで自動生成する（手で編集しない）。取得元URLは src/app/profile/records.ts から拾う。",
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-14",
   "cards": {
     "https://blog.nijibox.jp/article/ai-shift-claude": {
       "url": "https://blog.nijibox.jp/article/ai-shift-claude",
@@ -148,10 +148,10 @@
     },
     "https://www.wantedly.com/companies/nijibox/post_articles/489416": {
       "url": "https://www.wantedly.com/companies/nijibox/post_articles/489416",
-      "title": "一つひとつの人生経験を生かす。ニジボックスの仲間と共に、より良い未来へ価値を提供していきたい。 | Webディレクター/UXデザイナー",
-      "description": "元々は漫画家として、連載も持っていたという異色の経歴を持つ吉川さん。30歳を手前にキャリアチェンジし、ニジボックスに入社しました。入社後はイラストレーターとしての仕事の幅を大きく飛び越え、アニメ...",
-      "image": "https://www.wantedly.com/post_articles/489416/ogp_image",
-      "siteName": "",
+      "title": "弊社サービスへの不正アクセスに関するお知らせ",
+      "description": "弊社サービスにおいて、第三者による不正アクセスを確認いたしました。被害の拡大を防ぐため、現在、Wantedly を含む弊社の全サービスを一時停止しております。",
+      "image": "",
+      "siteName": "ウォンテッドリー株式会社",
       "date": ""
     },
     "https://note.com/aiux_unite/n/n537a83c2d15c": {

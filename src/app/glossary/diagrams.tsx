@@ -2023,7 +2023,7 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <B x={338} y={44} w={232} h={56} label="劇的に加速した進歩" sub="しかもAIのおかげと言える" fill={YELLOW} />
         <AV x={454} y1={104} y2={134} />
         <B x={120} y={138} w={450} h={52} label="RSPの基準に当てはまる" sub="人が主導権を保つ仕組みを見直す段階" />
-        <B x={30} y={204} w={540} h={52} label="2026年11月時点、超えたモデルはない" sub="「近いかもしれない」と届出書に書かれた段階" dashed={true} />
+        <B x={30} y={204} w={540} h={52} label="2026年12月、社内モデルが超えたと判定" sub="ただし研究の完全な自動化ではない、と同社" dashed={true} />
         <T x={300} y={278} text="物差しを持っているのは、走っている当人です" size={13} color={INK} />
       </Svg>
     ),
