@@ -687,7 +687,8 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <B x={30} y={55} w={150} h={55} label="既存の作品" />
         <AH x1={185} x2={295} y={82} label="学習" />
         <B x={300} y={55} w={130} h={55} label="AI" fill={YELLOW} />
-        <T x={455} y={86} text="日本では広く可 ※例外あり" size={12.5} anchor="start" />
+        <T x={455} y={78} text="日本では広く可" size={12.5} anchor="start" />
+        <T x={455} y={94} text="※例外あり" size={12.5} anchor="start" />
         <T x={30} y={180} text="生成・利用の段階" size={15} color={INK} anchor="start" bold />
         <B x={30} y={195} w={130} h={55} label="生成物" />
         <AH x1={165} x2={275} y={222} label="類似＋依拠なら" />
