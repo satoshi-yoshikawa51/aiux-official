@@ -2981,6 +2981,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "用語：シンギュラリティ（この先に想定される出来事のほう）", href: "/glossary/singularity" },
       { label: "用語：アライメント（人の意図と揃えるための工夫）", href: "/glossary/alignment" },
       { label: "用語：ベンチマーク（成績の伸びを測るテストの読み方）", href: "/glossary/benchmark" },
+      { label: "比較：再帰的自己改善（RSI）とシンギュラリティの違い", href: "/vs/recursive-self-improvement-vs-singularity" },
     ],
     relatedSlugs: ["pacing-the-frontier", "singularity", "agi", "asi", "alignment", "ai-governance", "frontier-model", "self-replicating-ai", "scaling-law", "benchmark"],
     faq: [

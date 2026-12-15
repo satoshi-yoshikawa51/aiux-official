@@ -863,6 +863,7 @@ const TERMS_BATCH2: GlossaryTerm[] = [
     links: [
       { label: "AI時代の「流行」と「本質」：AIの先にあるべきもの", href: "https://note.com/aiux_unite/n/na87618c2923d" },
       { label: "連載「AI時代の流行と本質」シリーズ紹介", href: "/manga/honshitsu" },
+      { label: "比較：再帰的自己改善（RSI）とシンギュラリティの違い", href: "/vs/recursive-self-improvement-vs-singularity" },
     ],
     relatedSlugs: ["agi", "generative-ai"],
     faq: [
