@@ -1,88 +1,115 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-15T15:39:34.443Z",
+  "updatedAt": "2026-12-16T09:37:06.467Z",
   "items": [
     {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-15T15:11:14.000Z",
-      "titleJa": "NvidiaがAIチップの中国向け出荷を一時停止か",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024"
-    },
-    {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-15T12:24:20.000Z",
-      "titleJa": "Claude、iOSとAndroidでウィジェット作成が可能に",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024"
-    },
-    {
-      "title": "iPad AirがAmazonでひっそり値下げ中！ M4搭載の11インチ・128GBモデルが6500円引き",
-      "url": "https://ascii.jp/elem/000/004/460/4460845/?rss",
+      "title": "累計100万台も売れたゲーミングキーボードに、新モデルが登場！ 「Rainy 75 V2」の魅力",
+      "url": "https://ascii.jp/elem/000/004/460/4460310/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-15T12:30:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/15/4565564/xl/53ec6dd9b1bdb705.jpg?20200122"
+      "date": "2026-12-16T09:30:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/09/4562952/xl/d2a1a31cca5b57fb.jpg?20200122"
     },
     {
-      "title": "AIがホテル予約後の値下がりまで監視。企業の価格戦略を変える可能性も",
-      "url": "https://ascii.jp/elem/000/004/461/4461232/?rss",
+      "title": "Pollo AI、東京でのクリスマスクリエイター交流会を終え、日本公式アンバサダーの募集を開始",
+      "url": "https://ascii.jp/elem/000/004/461/4461677/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-15T10:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/15/4565863/xl/e71fe4d0b7d3117d.jpg?20200122"
+      "date": "2026-12-16T08:00:01.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg?20200122"
     },
     {
-      "title": "AIパーソナルトレーナー「エアトレ」、登録不要・無料で触れる「エアトレ.tool 公開デモ」を刷新公開。シフト・予約連動で即カルテ記載、迷ったときはAI「MAI」へ作業代替を体験",
-      "url": "https://ascii.jp/elem/000/004/461/4461265/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-15T09:37:04.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "株式会社HelloCloud、国内最速で「DeepSeek V4.1 Flash 1214」を提供開始",
-      "url": "https://ascii.jp/elem/000/004/461/4461267/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-15T09:31:06.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "レノボ、1220億パラメーター級LLMに対応する超小型AI PC--最大4台のクラスター構成も",
-      "url": "https://japan.zdnet.com/article/35256379/",
+      "title": "ESET、「2027年脅威予測」を発表--AI悪用や地政学リスクなど主要5分野を分析",
+      "url": "https://japan.zdnet.com/article/35256468/",
       "source": "ZDNET Japan",
       "lang": "ja",
-      "date": "2026-12-15T06:48:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/12/15/d59ccad1136a91a49c4e39cb877a8d0a/261215_lenovo_l.jpg"
+      "date": "2026-12-16T07:55:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/07/29/ad58fe90bd9c75fed2144e8ec1ba0a4b/t/1280/960/d/270729_security_as_1280_1793148141.jpeg"
     },
     {
-      "title": "Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+      "title": "Meta、AIエージェント「Muse」にWindows版 日本でも提供開始",
+      "url": "https://japan.cnet.com/article/35256467/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-16T07:30:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/16/caa5e4053e87144c9dc8b7ae8268910f/large.jpg"
+    },
+    {
+      "title": "自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場",
+      "url": "https://japan.cnet.com/article/35256459/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-16T06:45:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/16/96b9e6101ba47a46348662d00d6da181/01-hero-three-quarter-black_1280x960.jpg"
+    },
+    {
+      "title": "クアルコム、自動運転技術のaiMotive買収完了 仮想空間で自動運転の開発を加速",
+      "url": "https://japan.cnet.com/article/35256456/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-16T06:30:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/16/1702d03dbcfed003c6011ec436c999a2/large.jpg"
+    },
+    {
+      "title": "ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表",
+      "url": "https://japan.cnet.com/article/35256445/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-16T03:47:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/16/819658196c08b3ebe2221cc838d38ed3/knowledge-pages_1280x960.jpg"
+    },
+    {
+      "title": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
       "source": "ITmedia AI＋",
       "lang": "ja",
-      "date": "2026-12-15T04:43:58.000Z",
-      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/15/2000004039/10014779/2048"
+      "date": "2026-12-16T00:53:02.000Z",
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/16/2000004066/10014855/2048"
     },
     {
-      "title": "NEC、200体以上のAIエージェント社員を監視する「AIOC」を公開",
-      "url": "https://japan.zdnet.com/article/35256365/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-12-15T03:22:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/12/15/31537656cc470abc31cc5c06c67ac0d4/nec-aioc_l.jpg"
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-15T23:35:00.000Z",
+      "titleJa": "OpenAIの安全性監査を担うGoodfire、評価額21億ドルで2億ドルを調達",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701"
     },
     {
-      "title": "住民がMicrosoftなどを提訴。「ジェット機みたいな」AIデータセンターの騒音で",
-      "url": "https://www.gizmodo.jp/article/microsoft_ai-datacenter_noise_lawsuit/",
-      "source": "GIZMODO JAPAN",
-      "lang": "ja",
-      "date": "2026-12-15T03:00:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/12/07/315c4981-d963-4dbd-8a26-b85f8406dcf5/original.png?w=1200&h=630"
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-15T21:45:14.000Z",
+      "titleJa": "Geminiのコンピュータ操作機能、Macで無料に",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,3.4199101935869,100,93.160179612826"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-15T21:34:10.000Z",
+      "titleJa": "Nvidiaも初のオープンウェイト意思決定モデルでJevに挑戦",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-15T21:09:49.000Z",
+      "titleJa": "The New York Times、GoogleとAIライセンス契約を締結",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200"
+    },
+    {
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "date": "2026-12-15T18:00:31.000Z",
+      "titleJa": "Google、「創造的コントロール」を高めた音楽AI「Lyria 4」を発表",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
     },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -92,33 +119,6 @@
       "date": "2026-12-14T20:00:00.000Z",
       "titleJa": "OpenAIとNORAD、「NORAD Tracks Santa」にさらなるホリデーの魔法を",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-14T20:41:52.000Z",
-      "titleJa": "Perplexity、評価額350億ドルで資金調達 Nvidiaも参加",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024"
-    },
-    {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-14T19:00:00.000Z",
-      "titleJa": "OpenAI、「Skydive」でChatGPTが人間より速くPCを操作すると主張",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
-    },
-    {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-14T18:32:19.000Z",
-      "titleJa": "AppleのiOS 27.3アップデート、Siriの AI機能を拡充",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200"
     }
   ]
 }
