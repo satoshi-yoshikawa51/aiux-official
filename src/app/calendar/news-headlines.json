@@ -1,115 +1,117 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-16T09:37:06.467Z",
+  "updatedAt": "2026-12-17T01:54:30.450Z",
   "items": [
     {
-      "title": "累計100万台も売れたゲーミングキーボードに、新モデルが登場！ 「Rainy 75 V2」の魅力",
-      "url": "https://ascii.jp/elem/000/004/460/4460310/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-16T09:30:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/09/4562952/xl/d2a1a31cca5b57fb.jpg?20200122"
-    },
-    {
-      "title": "Pollo AI、東京でのクリスマスクリエイター交流会を終え、日本公式アンバサダーの募集を開始",
-      "url": "https://ascii.jp/elem/000/004/461/4461677/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-16T08:00:01.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg?20200122"
-    },
-    {
-      "title": "ESET、「2027年脅威予測」を発表--AI悪用や地政学リスクなど主要5分野を分析",
-      "url": "https://japan.zdnet.com/article/35256468/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-12-16T07:55:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/07/29/ad58fe90bd9c75fed2144e8ec1ba0a4b/t/1280/960/d/270729_security_as_1280_1793148141.jpeg"
-    },
-    {
-      "title": "Meta、AIエージェント「Muse」にWindows版 日本でも提供開始",
-      "url": "https://japan.cnet.com/article/35256467/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-16T07:30:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/16/caa5e4053e87144c9dc8b7ae8268910f/large.jpg"
-    },
-    {
-      "title": "自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場",
-      "url": "https://japan.cnet.com/article/35256459/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-16T06:45:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/16/96b9e6101ba47a46348662d00d6da181/01-hero-three-quarter-black_1280x960.jpg"
-    },
-    {
-      "title": "クアルコム、自動運転技術のaiMotive買収完了 仮想空間で自動運転の開発を加速",
-      "url": "https://japan.cnet.com/article/35256456/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-16T06:30:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/16/1702d03dbcfed003c6011ec436c999a2/large.jpg"
-    },
-    {
-      "title": "ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表",
-      "url": "https://japan.cnet.com/article/35256445/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-16T03:47:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/16/819658196c08b3ebe2221cc838d38ed3/knowledge-pages_1280x960.jpg"
-    },
-    {
-      "title": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
       "source": "ITmedia AI＋",
       "lang": "ja",
-      "date": "2026-12-16T00:53:02.000Z",
-      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/16/2000004066/10014855/2048"
+      "date": "2026-12-17T01:20:39.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004107/10015026/2048"
     },
     {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "title": "米4州がAI開発大手を提訴 第三者による安全確認まで開発停止を求める",
+      "url": "https://ascii.jp/elem/000/004/461/4461729/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-17T01:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/17/4566647/xl/d5b04af2b5c42b27.png?20200122"
+    },
+    {
+      "title": "グーグル、セキュリティモデル「Gemini Titanium」を公開--より厳格なアクセス権限",
+      "url": "https://japan.zdnet.com/article/35256500/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-17T00:06:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/17/90117ced16f0bc42388a7f5d9d6be856/image-13_l.jpg"
+    },
+    {
+      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-17T00:05:30.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004104/10015016/2048"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI（公式）",
+      "lang": "en",
+      "date": "2026-12-16T16:00:00.000Z",
+      "titleJa": "Gemini Titaniumで最先端のサイバー防御を前進させる",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "source": "TechCrunch",
       "lang": "en",
-      "date": "2026-12-15T23:35:00.000Z",
-      "titleJa": "OpenAIの安全性監査を担うGoodfire、評価額21億ドルで2億ドルを調達",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701"
+      "date": "2026-12-16T19:13:34.000Z",
+      "titleJa": "エージェントの安全性に特化したサイバーセキュリティ新興企業Cyera、10億ドルを調達",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
     },
     {
-      "title": "Gemini’s computer use is now free on Mac",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-15T21:45:14.000Z",
-      "titleJa": "Geminiのコンピュータ操作機能、Macで無料に",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,3.4199101935869,100,93.160179612826"
-    },
-    {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-15T21:34:10.000Z",
-      "titleJa": "Nvidiaも初のオープンウェイト意思決定モデルでJevに挑戦",
-      "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900"
-    },
-    {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-15T21:09:49.000Z",
-      "titleJa": "The New York Times、GoogleとAIライセンス契約を締結",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200"
-    },
-    {
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
       "source": "Ars Technica",
       "lang": "en",
-      "date": "2026-12-15T18:00:31.000Z",
-      "titleJa": "Google、「創造的コントロール」を高めた音楽AI「Lyria 4」を発表",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
+      "date": "2026-12-16T17:49:10.000Z",
+      "titleJa": "学校でのAI検索をめぐるGoogleの強硬姿勢、10億ドルの代償に",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-16T16:33:19.000Z",
+      "titleJa": "OpenAI、AIエージェントは「もっとシンプルに」すべきと考える",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-16T13:00:00.000Z",
+      "titleJa": "ChatGPTの「Skydive」が描く、AIコンピュータの未来の大胆なビジョン",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+    },
+    {
+      "title": "Google、サイバー防御AI「Gemini Titanium」発表 Chromeの脆弱性まで発見",
+      "url": "https://japan.cnet.com/article/35256485/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-16T22:01:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/17/1d0c14ca8b1860208b00d0aead461581/large.jpg"
+    },
+    {
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-16T21:44:56.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004100/10015001/2048"
+    },
+    {
+      "title": "約1kgの軽量ボディにAI機能を搭載！ Core Ultra 7搭載「ThinkBook 14x」が5万7200円引き",
+      "url": "https://ascii.jp/elem/000/004/461/4461495/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-16T11:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/16/4566091/xl/1a9a44f127d536f5.jpg?20200122"
+    },
+    {
+      "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放 日本も対象に",
+      "url": "https://ascii.jp/elem/000/004/455/4455142/",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "kind": "buzz",
+      "count": 137,
+      "date": "2026-12-16T08:14:33.000Z",
+      "image": "https://ascii.jp/img/2026/12/16/4566018/xl/7e04923f8b716a8a.png?20200122"
     },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
