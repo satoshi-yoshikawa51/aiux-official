@@ -2319,6 +2319,21 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "gemini-titanium": {
+    caption: "強い能力ほど、配る相手を先に絞る",
+    render: () => (
+      <Svg h={300} title="Gemini Titaniumの提供範囲の図解">
+        <T x={300} y={22} text="性能はそのままで、審査の向こう側にだけ届ける" size={13.5} color={INK} />
+        <B x={30} y={44} w={240} h={54} label="Fairwind Program" sub="Googleのセキュリティ向けの枠組み" />
+        <AH x1={275} x2={322} y={71} />
+        <B x={330} y={44} w={240} h={54} label="Fairwind Beacon" sub="より厳しい審査の新しい段階" fill={YELLOW} />
+        <AV x={450} y1={102} y2={130} />
+        <B x={30} y={134} w={540} h={56} label="審査を通った組織だけがGemini Titaniumを使える" sub="重要インフラの事業者・同盟国の政府・認められた研究者" />
+        <B x={30} y={202} w={540} h={46} label="一般への提供の予定は示されていない（2026年12月時点）" dashed={true} />
+        <T x={300} y={284} text="見つける力と攻撃する力は、ほとんど同じ能力" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
