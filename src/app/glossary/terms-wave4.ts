@@ -1,5 +1,5 @@
 /* ============================================================
-   用語集 第4波：2026年9〜11月の話題語（+62語）
+   用語集 第4波：2026年9〜11月の話題語（+63語）
    ニュース見出しへの登場が増えているのに未収載だった語。
    AIバブル・Kimi・ヒューマノイドロボット・Claude Cowork・
    Pacing the Frontier（AI開発ペース調整）・ChatGPT Sketch・
@@ -8,7 +8,7 @@
    Googlebook・破滅ループ・自律型サイバー攻撃・Muse（Metaのエージェント）・
    宇宙データセンター・AIアバター・SI（AIの呼称変更）・話者分離・
    サンドボックス・dots（OpenAIの常駐エージェント）・電子透かし・超解像・
-   輸出規制・最高AI責任者（CAIO）・生成UI・バグバウンティ・報酬ハッキング・AI半導体・Gemini 4 Argon・国産LLM・自己複製AI・Deep Review・常時録音AI・スクレイピング・人間証明・php2shell・源内（ガバメントAI）・Claude Duet・サプライチェーン攻撃・Gemini 4 Carbon・Mistral AI・モデルルーティング・再帰的自己改善（RSI）・証明可能な推論・GPT-6 Cyber・CodeMender・Gemini 4 Hydrogen・ChatGPT Wallet・ゼロデータ保持・Gemini 4 Neon・AI疲れ・AI依存・形式検証・自律型致死兵器・Claude Ship・CVE・FDE・Character.AI・x402・耐量子暗号・Nano Banana・Geminiエージェント。
+   輸出規制・最高AI責任者（CAIO）・生成UI・バグバウンティ・報酬ハッキング・AI半導体・Gemini 4 Argon・国産LLM・自己複製AI・Deep Review・常時録音AI・スクレイピング・人間証明・php2shell・源内（ガバメントAI）・Claude Duet・サプライチェーン攻撃・Gemini 4 Carbon・Mistral AI・モデルルーティング・再帰的自己改善（RSI）・証明可能な推論・GPT-6 Cyber・CodeMender・Gemini 4 Hydrogen・ChatGPT Wallet・ゼロデータ保持・Gemini 4 Neon・AI疲れ・AI依存・形式検証・自律型致死兵器・Claude Ship・CVE・FDE・Character.AI・x402・耐量子暗号・Nano Banana・Geminiエージェント・Gemini Titanium。
    方針は第3波と同じ：ベンダーを持ち上げず、事実ベースで、
    不確かな点は「2026年◯月時点」とぼかして書く。
    ============================================================ */
@@ -4254,5 +4254,60 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       },
     ],
     lastUpdated: "2026-12-12",
+  },
+  {
+    slug: "gemini-titanium",
+    term: "Gemini Titanium",
+    yomi: "じぇみにたいたにうむ",
+    en: "Gemini Titanium",
+    seoHead: "Gemini Titaniumとは？審査を通った守る側だけのGoogleのAI",
+    extraKeywords: ["Gemini Titanium とは", "Gemini Titanium 使い方", "Fairwind Beacon とは", "Google セキュリティ AI", "Gemini サイバー防御"],
+    category: "開発・活用",
+    short:
+      "Googleが2026年12月16日に発表した、サイバー防御のためのモデル。脆弱性の発見から修正、マルウェアの解析までを担う。使えるのは、Googleの審査を通った一部の組織だけで、一般には提供されていない。",
+    body: [
+      "Gemini Titaniumは、GoogleがGeminiの系統で作った、サイバーセキュリティ専用のモデルです。Googleは、守る側の仕事として7つの分野を挙げています。ソフトウェアの欠陥（脆弱性）を見つけること、その欠陥が実際に悪用できるかを確かめること、侵入テスト、修正、マルウェアの中身を読み解くこと、日々のセキュリティ運用、そしてAIそのものの弱点を突いて試すことです。",
+      "この言葉が今注目されているのは、2026年12月16日（米国時間）にGoogleが発表し、使える相手を強く絞ったためです。提供の窓口は、Googleのセキュリティ向けの枠組み「Fairwind Program」の中に新しく設けた、より厳しい審査の段階「Fairwind Beacon」です。対象として、重要インフラを運用する事業者、同盟国の政府、認められたセキュリティの研究や検証の担い手が挙げられています。日本の報道では、ChromeなどのソフトウェアでGoogleが未知の脆弱性を見つけたことも伝えられていますが、これは同社自身の発表に基づくものです。",
+    ],
+    sections: [
+      {
+        heading: "なぜ、作っておいて配らないのか",
+        body: [
+          "脆弱性を見つける力と、それを攻撃に使う力は、ほとんど同じ能力です。守る側のために鍛えたモデルが攻撃する側の手に渡れば、そのまま攻撃の道具になります。だから、性能を落として誰にでも配るのではなく、性能はそのままで、配る相手のほうを審査で絞る——これがGemini Titaniumの立て付けです。",
+          "この配り方はGoogleだけのものではありません。2026年11月には、OpenAIもサイバーセキュリティ専用の「GPT-6 Cyber」を、審査を通った顧客だけに提供すると発表しました。Google自身も、9月のGemini 4 Argonや10月のGemini 4 Carbonで、まずFairwind Programを通じた限定提供から始めています。強いモデルほど、機能ではなく相手を選ぶ。その流れが、専用モデルという形でいっそうはっきりしてきた、と読むことができます。",
+        ],
+      },
+      {
+        heading: "受け止め方",
+        body: [
+          "ふつうの人や多くの企業にとって、Gemini Titaniumは自分で使う道具ではありません。2026年12月時点で、申し込めば誰でも使える形にはなっておらず、一般への提供の予定も示されていません。報道によると、Googleが買収したセキュリティ企業Wizを通じて、顧客の守りに使う形でも届けられるとされています。",
+          "身近なところで効いてくるのは、間接的な形です。ブラウザやOSの欠陥が、こうしたモデルで先に見つかって直されれば、使う側は知らないうちにその恩恵を受けます。一方で、見つかる欠陥の数が増えるほど、直す側の手が足りるかという問題も出てきます。「見つける側は速くなったが、直す側は人のまま」という話は、この用語集のバグバウンティやDeep Reviewの項でも書いてきました。性能の数字は、いずれも同社自身の発表である点も割り引いて読むのが正確です。",
+        ],
+      },
+    ],
+    links: [
+      { label: "Azure OpenAI Service「On your data」で実現するセキュリティを担保した社内DX", href: "https://note.com/aiux_unite/n/nbc43941cd8e6" },
+      { label: "連載「AI時代の流行と本質」シリーズ紹介", href: "/manga/honshitsu" },
+      { label: "体験ゲーム：AI警備員（AIに仕込まれた隠れ指示を見抜く）", href: "/keibi" },
+      { label: "用語：トラステッドアクセス（審査を通した相手にだけ配る方式）", href: "/glossary/trusted-access" },
+      { label: "用語：GPT-6 Cyber（OpenAIの、同じ配り方のモデル）", href: "/glossary/gpt-6-cyber" },
+      { label: "用語：Gemini 4 Carbon（Fairwind Programから始まった先例）", href: "/glossary/gemini-4-carbon" },
+    ],
+    relatedSlugs: ["trusted-access", "gpt-6-cyber", "gemini-4-carbon", "gemini-4-argon", "gemini", "bug-bounty", "deep-review", "autonomous-cyberattack", "cve"],
+    faq: [
+      {
+        q: "Gemini Titaniumとは何ですか？",
+        a: "Googleが2026年12月16日（米国時間）に発表した、サイバー防御のためのモデルです。脆弱性の発見、悪用できるかの検証、侵入テスト、修正、マルウェアの解析、セキュリティ運用、AIの弱点を突いて試すことの7つの分野を担うとされています。",
+      },
+      {
+        q: "Gemini Titaniumは誰でも使えますか？",
+        a: "使えません。Googleの「Fairwind Program」の中に新しく設けた、より厳しい審査の段階「Fairwind Beacon」を通った組織だけが対象です。重要インフラの事業者、同盟国の政府、認められたセキュリティの研究や検証の担い手が挙げられています。2026年12月時点で、一般への提供の予定は示されていません。",
+      },
+      {
+        q: "GPT-6 Cyberと何が違いますか？",
+        a: "作った会社が違いますが、配り方の考え方はよく似ています。どちらもサイバーセキュリティ専用のモデルで、性能を落として広く配るのではなく、審査を通った相手だけに渡す形をとっています。OpenAIのGPT-6 Cyberは2026年11月、GoogleのGemini Titaniumは12月に発表されました。どちらが優れているかは、各社の発表した数字だけでは比べられません。",
+      },
+    ],
+    lastUpdated: "2026-12-18",
   },
 ];
