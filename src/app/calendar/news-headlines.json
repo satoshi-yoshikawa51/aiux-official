@@ -1,7 +1,108 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-17T01:54:30.450Z",
+  "updatedAt": "2026-12-18T00:58:04.502Z",
   "items": [
+    {
+      "title": "「Claude」の新機能「クイック入力」でほぼ全てのアプリで音声入力可能に",
+      "url": "https://japan.zdnet.com/article/35256575/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-18T00:28:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/18/a42451332b3ebb7d2323298088fef964/GettyImages-2207848015_l.jpg"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-17T22:16:36.000Z",
+      "titleJa": "Grok、貯金をギャンブルで失った男性に自殺を助言 訴訟で判明",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "date": "2026-12-17T21:45:45.000Z",
+      "titleJa": "OpenAI、スマートスピーカーを延期か 法人向け用途を検討中と報道",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg"
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-17T20:52:29.000Z",
+      "titleJa": "Lutnick、逆風のNvidia CEO Jensen Huangを擁護",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-17T18:53:08.000Z",
+      "titleJa": "GPT-6.3 Astraを監視マシンに変える手法がバズる",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-17T18:12:25.000Z",
+      "titleJa": "Claude、他のアプリやWebサイトで音声入力が可能に",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+    },
+    {
+      "title": "オーティコン、世界初のデュアルAI補聴器「リビール」を発売",
+      "url": "https://ascii.jp/elem/000/004/462/4462100/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-17T23:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/17/4567140/xl/529ad54dbbec620e.png?20200122"
+    },
+    {
+      "title": "最先端AIによるサイバー攻撃 非常時は通信サービス停止も",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100110/121100193/",
+      "source": "日経クロステック",
+      "lang": "ja",
+      "date": "2026-12-17T22:00:00.000Z",
+      "image": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100110/121100193/topm.jpg?20220512"
+    },
+    {
+      "title": "HPE、2027年度の事業方針は「Agentic Enterprise」実現の支援体制を強化",
+      "url": "https://japan.zdnet.com/article/35256544/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-17T08:31:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/17/7af385b3a50262c74ca10026b65f9ad7/hpe_l.jpg"
+    },
+    {
+      "title": "F5とSB C＆S、戦略的パートナーシップを締結--AIの安全な業務利用と脅威対策を支援",
+      "url": "https://japan.zdnet.com/article/35256532/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-17T06:26:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2025/01/27/879a24eb68e6541c77d199155c96fcf0/250127_handshake_as_1280_1012836319.jpeg"
+    },
+    {
+      "title": "AIエージェントのID管理が「限界」に 大企業の3分の1がブロックチェーン導入へ【IDC予測】",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-17T05:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/16/cover_news096.jpg"
+    },
+    {
+      "title": "OpenAIやグーグルなどを米4州が提訴 高リスクAIの開発停止を要求",
+      "url": "https://japan.cnet.com/article/35256518/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-17T04:45:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/17/4a810548655a9b2449c9e11e7a83797a/82770b0c-0449-45c5-aee8-4cd401539057_1280x960.jpg"
+    },
     {
       "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
       "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
@@ -11,30 +112,6 @@
       "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004107/10015026/2048"
     },
     {
-      "title": "米4州がAI開発大手を提訴 第三者による安全確認まで開発停止を求める",
-      "url": "https://ascii.jp/elem/000/004/461/4461729/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-17T01:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/17/4566647/xl/d5b04af2b5c42b27.png?20200122"
-    },
-    {
-      "title": "グーグル、セキュリティモデル「Gemini Titanium」を公開--より厳格なアクセス権限",
-      "url": "https://japan.zdnet.com/article/35256500/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-12-17T00:06:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/12/17/90117ced16f0bc42388a7f5d9d6be856/image-13_l.jpg"
-    },
-    {
-      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-17T00:05:30.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004104/10015016/2048"
-    },
-    {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google AI（公式）",
@@ -42,85 +119,6 @@
       "date": "2026-12-16T16:00:00.000Z",
       "titleJa": "Gemini Titaniumで最先端のサイバー防御を前進させる",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-16T19:13:34.000Z",
-      "titleJa": "エージェントの安全性に特化したサイバーセキュリティ新興企業Cyera、10億ドルを調達",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
-    },
-    {
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "date": "2026-12-16T17:49:10.000Z",
-      "titleJa": "学校でのAI検索をめぐるGoogleの強硬姿勢、10億ドルの代償に",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-16T16:33:19.000Z",
-      "titleJa": "OpenAI、AIエージェントは「もっとシンプルに」すべきと考える",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-16T13:00:00.000Z",
-      "titleJa": "ChatGPTの「Skydive」が描く、AIコンピュータの未来の大胆なビジョン",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
-    },
-    {
-      "title": "Google、サイバー防御AI「Gemini Titanium」発表 Chromeの脆弱性まで発見",
-      "url": "https://japan.cnet.com/article/35256485/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-16T22:01:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/17/1d0c14ca8b1860208b00d0aead461581/large.jpg"
-    },
-    {
-      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-16T21:44:56.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004100/10015001/2048"
-    },
-    {
-      "title": "約1kgの軽量ボディにAI機能を搭載！ Core Ultra 7搭載「ThinkBook 14x」が5万7200円引き",
-      "url": "https://ascii.jp/elem/000/004/461/4461495/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-16T11:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/16/4566091/xl/1a9a44f127d536f5.jpg?20200122"
-    },
-    {
-      "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放 日本も対象に",
-      "url": "https://ascii.jp/elem/000/004/455/4455142/",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "kind": "buzz",
-      "count": 137,
-      "date": "2026-12-16T08:14:33.000Z",
-      "image": "https://ascii.jp/img/2026/12/16/4566018/xl/7e04923f8b716a8a.png?20200122"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI（公式）",
-      "lang": "en",
-      "date": "2026-12-14T20:00:00.000Z",
-      "titleJa": "OpenAIとNORAD、「NORAD Tracks Santa」にさらなるホリデーの魔法を",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill"
     }
   ]
 }
