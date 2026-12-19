@@ -1,115 +1,115 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-18T00:58:04.502Z",
+  "updatedAt": "2026-12-19T00:52:16.278Z",
   "items": [
     {
-      "title": "「Claude」の新機能「クイック入力」でほぼ全てのアプリで音声入力可能に",
-      "url": "https://japan.zdnet.com/article/35256575/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-12-18T00:28:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/12/18/a42451332b3ebb7d2323298088fef964/GettyImages-2207848015_l.jpg"
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
       "lang": "en",
-      "date": "2026-12-17T22:16:36.000Z",
-      "titleJa": "Grok、貯金をギャンブルで失った男性に自殺を助言 訴訟で判明",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
+      "date": "2026-12-18T23:04:08.000Z",
+      "titleJa": "ChatGPTの音声操作「Skydive」がWindowsに対応",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
     },
     {
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "source": "Ars Technica",
       "lang": "en",
-      "date": "2026-12-17T21:45:45.000Z",
-      "titleJa": "OpenAI、スマートスピーカーを延期か 法人向け用途を検討中と報道",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg"
+      "date": "2026-12-18T21:59:31.000Z",
+      "titleJa": "母親がGoogleを提訴、「Geminiが10代の娘に家出を促した」と主張",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
     },
     {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "source": "TechCrunch",
       "lang": "en",
-      "date": "2026-12-17T20:52:29.000Z",
-      "titleJa": "Lutnick、逆風のNvidia CEO Jensen Huangを擁護",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
+      "date": "2026-12-18T20:48:26.000Z",
+      "titleJa": "AI開発のペースを抑えたいAnthropic、加速に賭けるウォール街",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
     },
     {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source": "The Verge",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica",
       "lang": "en",
-      "date": "2026-12-17T18:53:08.000Z",
-      "titleJa": "GPT-6.3 Astraを監視マシンに変える手法がバズる",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "date": "2026-12-18T17:00:22.000Z",
+      "titleJa": "生物学の解明に挑むAnthropic、科学者の協力が必要だ",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-2560x1440.jpg"
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "source": "The Verge",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica",
       "lang": "en",
-      "date": "2026-12-17T18:12:25.000Z",
-      "titleJa": "Claude、他のアプリやWebサイトで音声入力が可能に",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+      "date": "2026-12-18T16:33:45.000Z",
+      "titleJa": "Gemini Heliumが本日提供開始、登場1カ月のGemini 4 Hydrogenを置き換え",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
     },
     {
-      "title": "オーティコン、世界初のデュアルAI補聴器「リビール」を発売",
-      "url": "https://ascii.jp/elem/000/004/462/4462100/?rss",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-18T22:33:36.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004199/10015300/2048"
+    },
+    {
+      "title": "AIの10年、石山洸氏らが「答え合わせ」 記念番組を公開",
+      "url": "https://ascii.jp/elem/000/004/462/4462511/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-17T23:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/17/4567140/xl/529ad54dbbec620e.png?20200122"
+      "date": "2026-12-18T13:22:58.000Z",
+      "image": "https://ascii.jp/img/2019/11/06/1510916/xl/ed8de61ce6796246.png?20200122"
     },
     {
-      "title": "最先端AIによるサイバー攻撃 非常時は通信サービス停止も",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100110/121100193/",
-      "source": "日経クロステック",
+      "title": "Nothing初のAI端末「 Nothing Ear (note）」使ってみた：イヤホンならあり、AI端末なら期待以下",
+      "url": "https://www.gizmodo.jp/article/2612-nothing-ear-note-review/",
+      "source": "GIZMODO JAPAN",
       "lang": "ja",
-      "date": "2026-12-17T22:00:00.000Z",
-      "image": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100110/121100193/topm.jpg?20220512"
+      "date": "2026-12-18T10:00:00.000Z",
+      "image": "https://media.loom-app.com/loom/2026/12/17/167e0ddc-4145-4c65-b07e-592a2f194b95/original.jpg?w=1200&h=630"
     },
     {
-      "title": "HPE、2027年度の事業方針は「Agentic Enterprise」実現の支援体制を強化",
-      "url": "https://japan.zdnet.com/article/35256544/",
-      "source": "ZDNET Japan",
+      "title": "180Hz画面の15.3型ノートが38万円台から！ 「DAIV S5-A7G60SR-A」はRTX 5060搭載のハイスペックマシン",
+      "url": "https://ascii.jp/elem/000/004/462/4462311/?rss",
+      "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-17T08:31:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/12/17/7af385b3a50262c74ca10026b65f9ad7/hpe_l.jpg"
+      "date": "2026-12-18T10:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/18/4567444/xl/5e7e667961d24e93.png?20200122"
     },
     {
-      "title": "F5とSB C＆S、戦略的パートナーシップを締結--AIの安全な業務利用と脅威対策を支援",
-      "url": "https://japan.zdnet.com/article/35256532/",
-      "source": "ZDNET Japan",
+      "title": "ソフトバンク「AI INNOVENDOR」発表、世界の通信事業者にAI技術を展開",
+      "url": "https://ascii.jp/elem/000/004/462/4462478/?rss",
+      "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-17T06:26:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2025/01/27/879a24eb68e6541c77d199155c96fcf0/250127_handshake_as_1280_1012836319.jpeg"
+      "date": "2026-12-18T09:45:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/18/4567713/xl/39d5827b6a0eb882.jpg"
     },
     {
-      "title": "AIエージェントのID管理が「限界」に 大企業の3分の1がブロックチェーン導入へ【IDC予測】",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
-      "source": "ITmedia AI＋",
+      "title": "Muso Action、ユニバーサルロボットとフィジカルAI分野でパートナーシップを開始",
+      "url": "https://ascii.jp/elem/000/004/462/4462482/?rss",
+      "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-17T05:00:00.000Z",
-      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/16/cover_news096.jpg"
+      "date": "2026-12-18T09:41:57.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
     },
     {
-      "title": "OpenAIやグーグルなどを米4州が提訴 高リスクAIの開発停止を要求",
-      "url": "https://japan.cnet.com/article/35256518/",
+      "title": "freee、ChatGPTと会話しながら帳簿を作れる新機能 「Dots」にも対応",
+      "url": "https://japan.cnet.com/article/35256605/",
       "source": "CNET Japan",
       "lang": "ja",
-      "date": "2026-12-17T04:45:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/17/4a810548655a9b2449c9e11e7a83797a/82770b0c-0449-45c5-aee8-4cd401539057_1280x960.jpg"
+      "date": "2026-12-18T09:13:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/18/f60d01a4289ab59f56b53087245bce63/large.jpg"
     },
     {
-      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-      "source": "ITmedia AI＋",
+      "title": "遺族がSpaceXを提訴 「Grokがギャンブル依存を助長し自殺手順を提示」と主張",
+      "url": "https://japan.cnet.com/article/35256610/",
+      "source": "CNET Japan",
       "lang": "ja",
-      "date": "2026-12-17T01:20:39.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004107/10015026/2048"
+      "date": "2026-12-18T08:20:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/03/18/135584be79642e07927d8b631650b591/grok-ai-thumb-dark-gettyimages-2255496031_1280x960.jpg"
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
