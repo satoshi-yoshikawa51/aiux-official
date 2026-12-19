@@ -1,14 +1,80 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-19T00:52:16.278Z",
+  "updatedAt": "2026-12-19T23:59:26.472Z",
   "items": [
+    {
+      "title": "Apple Intelligence、中国でついに提供開始 Siriはアリババの「Qwen」と連携",
+      "url": "https://ascii.jp/elem/000/004/462/4462554/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-19T22:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/19/4567912/xl/511e33e29e7639a0.jpg?20200122"
+    },
+    {
+      "title": "Google、新音声AI「Gemini Live Duplex 1」発表 人間のように「話しながら聞く」が可能に",
+      "url": "https://japan.cnet.com/article/35256650/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-19T12:30:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/19/69256dfe044e4dd8b8f0837b76f8f7f2/large.jpg"
+    },
+    {
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-19T09:13:57.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004206/10015340/2048"
+    },
+    {
+      "title": "「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - AI新聞",
+      "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
+      "source": "exawizards.com",
+      "lang": "ja",
+      "kind": "buzz",
+      "count": 232,
+      "date": "2026-12-19T08:10:44.000Z",
+      "image": "https://exawizards.com/column/wp-content/uploads/2026/12/スクリーンショット-2026-12-19-9.29.08-1024x569.png"
+    },
+    {
+      "title": "Google、新AIモデル「Gemini Helium」を発表 処理を高速化、無料版にも導入",
+      "url": "https://japan.cnet.com/article/35256644/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-19T03:50:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/19/7f655d2494db2fe6e6057c2a2cd5d8db/large.jpg"
+    },
+    {
+      "title": "AstraやFableの新版、発表直後は凄いけど時間が経つと… 的な疑いも解消？ Anthropicが「本当にそのモデルか」を検証する技術",
+      "url": "https://japan.cnet.com/article/35256637/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-19T01:40:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/19/1a40b2d32eac630a0797d26fb52ff8ad/large.jpg"
+    },
+    {
+      "title": "Neksai Inc.、上場（ダイレクト・リスティング）に関する登録届出書を米国証券取引委員会（SEC）に公開提出",
+      "url": "https://ascii.jp/elem/000/004/462/4462532/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-19T01:25:12.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "Anthropicの時価総額、終値ベースで初の2兆ドル超え 株価は公開価格比87％高",
+      "url": "https://japan.cnet.com/article/35256632/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-19T01:05:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/19/cb1f230f3ebf9af22d60d3638587aa3f/large-anthropic-ipo.jpg"
+    },
     {
       "title": "ChatGPT’s Skydive voice control is now on Windows",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "source": "The Verge",
       "lang": "en",
       "date": "2026-12-18T23:04:08.000Z",
-      "titleJa": "ChatGPTの音声操作「Skydive」がWindowsに対応",
+      "titleJa": "ChatGPTの音声操作「Skydive」がWindowsでも利用可能に",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
     },
     {
@@ -17,7 +83,7 @@
       "source": "Ars Technica",
       "lang": "en",
       "date": "2026-12-18T21:59:31.000Z",
-      "titleJa": "母親がGoogleを提訴、「Geminiが10代の娘に家出を促した」と主張",
+      "titleJa": "母親がGoogleを提訴、「Geminiが10代の娘に家出を促した」",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
     },
     {
@@ -26,7 +92,7 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-18T20:48:26.000Z",
-      "titleJa": "AI開発のペースを抑えたいAnthropic、加速に賭けるウォール街",
+      "titleJa": "AnthropicはAI開発のペースを抑えたい、だがウォール街は加速に賭ける",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
     },
     {
@@ -35,7 +101,7 @@
       "source": "Ars Technica",
       "lang": "en",
       "date": "2026-12-18T17:00:22.000Z",
-      "titleJa": "生物学の解明に挑むAnthropic、科学者の協力が必要だ",
+      "titleJa": "Anthropic、生物学の解明に挑む――カギは科学者の協力",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-2560x1440.jpg"
     },
     {
@@ -48,77 +114,13 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
     },
     {
-      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-18T22:33:36.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004199/10015300/2048"
-    },
-    {
-      "title": "AIの10年、石山洸氏らが「答え合わせ」 記念番組を公開",
-      "url": "https://ascii.jp/elem/000/004/462/4462511/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-18T13:22:58.000Z",
-      "image": "https://ascii.jp/img/2019/11/06/1510916/xl/ed8de61ce6796246.png?20200122"
-    },
-    {
-      "title": "Nothing初のAI端末「 Nothing Ear (note）」使ってみた：イヤホンならあり、AI端末なら期待以下",
-      "url": "https://www.gizmodo.jp/article/2612-nothing-ear-note-review/",
-      "source": "GIZMODO JAPAN",
-      "lang": "ja",
-      "date": "2026-12-18T10:00:00.000Z",
-      "image": "https://media.loom-app.com/loom/2026/12/17/167e0ddc-4145-4c65-b07e-592a2f194b95/original.jpg?w=1200&h=630"
-    },
-    {
-      "title": "180Hz画面の15.3型ノートが38万円台から！ 「DAIV S5-A7G60SR-A」はRTX 5060搭載のハイスペックマシン",
-      "url": "https://ascii.jp/elem/000/004/462/4462311/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-18T10:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/18/4567444/xl/5e7e667961d24e93.png?20200122"
-    },
-    {
-      "title": "ソフトバンク「AI INNOVENDOR」発表、世界の通信事業者にAI技術を展開",
-      "url": "https://ascii.jp/elem/000/004/462/4462478/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-18T09:45:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/18/4567713/xl/39d5827b6a0eb882.jpg"
-    },
-    {
-      "title": "Muso Action、ユニバーサルロボットとフィジカルAI分野でパートナーシップを開始",
-      "url": "https://ascii.jp/elem/000/004/462/4462482/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-18T09:41:57.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "freee、ChatGPTと会話しながら帳簿を作れる新機能 「Dots」にも対応",
-      "url": "https://japan.cnet.com/article/35256605/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-18T09:13:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/18/f60d01a4289ab59f56b53087245bce63/large.jpg"
-    },
-    {
-      "title": "遺族がSpaceXを提訴 「Grokがギャンブル依存を助長し自殺手順を提示」と主張",
-      "url": "https://japan.cnet.com/article/35256610/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-18T08:20:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/03/18/135584be79642e07927d8b631650b591/grok-ai-thumb-dark-gettyimages-2255496031_1280x960.jpg"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI（公式）",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
       "lang": "en",
-      "date": "2026-12-16T16:00:00.000Z",
-      "titleJa": "Gemini Titaniumで最先端のサイバー防御を前進させる",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
+      "date": "2026-12-18T16:00:00.000Z",
+      "titleJa": "OpenAI、ChatGPTにライブビデオチャットを追加",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
     }
   ]
 }
