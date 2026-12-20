@@ -224,6 +224,7 @@ const TERMS_BATCH1: GlossaryTerm[] = [
     ],
     links: [
       { label: "連載「AI時代の流行と本質」シリーズ紹介", href: "/manga/honshitsu" },
+      { label: "比較：ハルシネーションとAIスロップの違い", href: "/vs/hallucination-vs-ai-slop" },
     ],
     secret: {
       href: "/uso",
@@ -1794,6 +1795,7 @@ const TERMS_BATCH3: GlossaryTerm[] = [
     links: [
       { label: "AI時代の「流行」と「本質」：AIの先にあるべきもの", href: "https://note.com/aiux_unite/n/na87618c2923d" },
       { label: "用語：バグバウンティ（スロップで制度が閉じた話）", href: "/glossary/bug-bounty" },
+      { label: "比較：ハルシネーションとAIスロップの違い", href: "/vs/hallucination-vs-ai-slop" },
     ],
     secret: {
       href: "/slop",
