@@ -1,5 +1,5 @@
 /* ============================================================
-   用語集 第4波：2026年9〜11月の話題語（+62語）
+   用語集 第4波：2026年9〜11月の話題語（+64語）
    ニュース見出しへの登場が増えているのに未収載だった語。
    AIバブル・Kimi・ヒューマノイドロボット・Claude Cowork・
    Pacing the Frontier（AI開発ペース調整）・ChatGPT Sketch・
@@ -8,7 +8,7 @@
    Googlebook・破滅ループ・自律型サイバー攻撃・Muse（Metaのエージェント）・
    宇宙データセンター・AIアバター・SI（AIの呼称変更）・話者分離・
    サンドボックス・dots（OpenAIの常駐エージェント）・電子透かし・超解像・
-   輸出規制・最高AI責任者（CAIO）・生成UI・バグバウンティ・報酬ハッキング・AI半導体・Gemini 4 Argon・国産LLM・自己複製AI・Deep Review・常時録音AI・スクレイピング・人間証明・php2shell・源内（ガバメントAI）・Claude Duet・サプライチェーン攻撃・Gemini 4 Carbon・Mistral AI・モデルルーティング・再帰的自己改善（RSI）・証明可能な推論・GPT-6 Cyber・CodeMender・Gemini 4 Hydrogen・ChatGPT Wallet・ゼロデータ保持・Gemini 4 Neon・AI疲れ・AI依存・形式検証・自律型致死兵器・Claude Ship・CVE・FDE・Character.AI・x402・耐量子暗号・Nano Banana・Geminiエージェント。
+   輸出規制・最高AI責任者（CAIO）・生成UI・バグバウンティ・報酬ハッキング・AI半導体・Gemini 4 Argon・国産LLM・自己複製AI・Deep Review・常時録音AI・スクレイピング・人間証明・php2shell・源内（ガバメントAI）・Claude Duet・サプライチェーン攻撃・Gemini 4 Carbon・Mistral AI・モデルルーティング・再帰的自己改善（RSI）・証明可能な推論・GPT-6 Cyber・CodeMender・Gemini 4 Hydrogen・ChatGPT Wallet・ゼロデータ保持・Gemini 4 Neon・AI疲れ・AI依存・形式検証・自律型致死兵器・Claude Ship・CVE・FDE・Character.AI・x402・耐量子暗号・Nano Banana・Geminiエージェント・Gemini Titanium・Gemini Helium。
    方針は第3波と同じ：ベンダーを持ち上げず、事実ベースで、
    不確かな点は「2026年◯月時点」とぼかして書く。
    ============================================================ */
@@ -3232,10 +3232,10 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
     yomi: "じぇみにふぉーはいどろじぇん",
     en: "Gemini 4 Hydrogen",
     seoHead: "Gemini 4 Hydrogenとは？無料でも回ってくる「作業用」のGemini",
-    extraKeywords: ["Gemini 4 Hydrogen とは", "Gemini 4 Hydrogen 無料", "Gemini 4 Hydrogen 料金", "Gemini 4 Hydrogen Carbon 違い", "Gemini 3.8 Flash 後継"],
+    extraKeywords: ["Gemini 4 Hydrogen とは", "Gemini 4 Hydrogen 無料", "Gemini 4 Hydrogen 料金", "Gemini 4 Hydrogen Carbon 違い", "Gemini 3.8 Flash 後継", "Gemini Helium Hydrogen 違い"],
     category: "開発・活用",
     short:
-      "Googleが2026年11月12日に発表した、速さと安さを重視したモデル。前世代「Gemini 3.8 Flash」の後継で、無料の利用者にもGeminiアプリの自動選択を通して回ってくる。",
+      "Googleが2026年11月12日に発表した、速さと安さを重視したモデル。前世代「Gemini 3.8 Flash」の後継で、無料の利用者にもGeminiアプリの自動選択を通して回ってきた。2026年12月18日に後継の「Gemini Helium」が発表された。",
     body: [
       "Gemini 4 Hydrogen（ハイドロジェン）は、Googleが2026年11月12日（米国時間）に発表したモデルです。位置づけは前世代の「Gemini 3.8 Flash」の後継。これまでGoogleは「Pro（高性能）」「Flash（高速）」のように役割で名前を分けていましたが、Gemini 4の世代からは階層名をやめ、ArgonやCarbonのようなコードネームに切り替えています。Hydrogenはその中で、毎日の作業を速く安く回す側の担当です。Googleの説明では、3.8 Flashと比べてタスクを終えるまでが約2.5倍速くなったとしています。",
       "なぜ今これが話題かというと、直前に出たモデルとの向きがちょうど逆だからです。Gemini 4 Argon（9月30日）とGemini 4 Carbon（10月28日）は、長時間かかる開発やサイバー防御のための最上位モデルで、個人向けの入り口では最上位の有料プランに限られました。Hydrogenはその反対で、安く速く、しかも無料の利用者にも届きます。総合指標の数字でも、思考を深くした設定ではArgonを上回ったとされています。「上を伸ばす」話と「下に広げる」話が、2か月の間に並んで起きた——そう読むと、この発表の位置が分かりやすくなります。",
@@ -3244,7 +3244,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       {
         heading: "無料でも使えますが、名前で選べるわけではありません",
         body: [
-          "いちばん知りたいところから書きます。Geminiアプリでは、無料の利用者もHydrogenを使えます。ただし、モデル選択のメニューから名指しで選ぶことはできません。入力した内容に応じてGoogleが自動で割り当てる「Auto」の設定を通して、適したと判断されたときに回ってくる形です。名指しで指定できるのは有料プランの側になります。",
+          "いちばん知りたいところから書きます。2026年11月の発表時点では、Geminiアプリの無料の利用者もHydrogenを使えました（12月18日からは後継のGemini Heliumがこの役を引き継いでいます。下の追記を参照）。ただし、モデル選択のメニューから名指しで選ぶことはできません。入力した内容に応じてGoogleが自動で割り当てる「Auto」の設定を通して、適したと判断されたときに回ってくる形です。名指しで指定できるのは有料プランの側になります。",
           "この違いは、使い勝手にそのまま出ます。無料で軽い調べものをする分には、黙って速いモデルが当たるので得になります。一方で、「毎回このモデルで動かす」という前提の手順を作ることはできません。同じ質問でも、タイミングによって別のモデルに回ることがあるためです。自動の振り分けそのものについては「モデルルーティング」の項に書いたので、仕組みから知りたい方はそちらをご覧ください。",
           "提供範囲は、Googleの案内ではデスクトップ・モバイル・ウェブを含めて順次全世界へ、Google検索ではすべての利用者が対象とされています。日本向けの個別の発表は2026年11月時点で見当たらないため、自分のアプリで表示を確かめるのが確実です。開発者はGemini APIとGoogle AI Studioから、企業はGemini for businessから利用できます。有料のGoogle AI ProとUltraの契約者は、開発環境のAntigravityでも使えると案内されています。",
         ],
@@ -3265,16 +3265,25 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
           "料金は、API経由で入力100万トークンあたり1.5ドル、出力100万トークンあたり7.5ドルと案内されています。最上位のCarbonは導入価格が入力2ドル・出力10ドルで、2026年12月1日からは入力4ドル・出力20ドルに上がる案内です。日常の作業をHydrogenに寄せる意味は、価格の側からも大きいことになります。料金も提供条件も動くものなので、実際に使うときは公式の価格表で確かめてください。",
         ],
       },
+      {
+        heading: "約1か月で、後継のGemini Heliumが出ました（追記）",
+        body: [
+          "2026年12月18日（米国時間）、Googleは「Gemini Helium（ヘリウム）」を発表しました。Hydrogenの上に積み上げたモデルで、同じ「毎日の作業用」の役を引き継ぎます。Hydrogenの発表から約1か月での交代です。名前は「Gemini 4 Helium」ではなく「Gemini Helium」とされています。",
+          "Googleの説明では、既定の思考の深さで、Hydrogenのいちばん高い賢さの水準に並びながら、出力の量を4割以上減らせたとしています。Geminiアプリでは有料の利用者が選べ、無料の利用者には自動選択（Auto）を通して回ってくる形で、ここもHydrogenと同じ仕組みです。開発者向けにはGemini APIやGoogle AI Studioなどで使えます。",
+          "上の節で「モデルの順位は数週間で入れ替わる」と書きましたが、それがGoogleの自社モデルの間でも起きた形です。Hydrogenを名指しで組み込んだ手順や設定がある場合は、Heliumに切り替えたときに結果が変わらないかを一度確かめておくと安心です。",
+        ],
+      },
     ],
     links: [
       { label: "Geminiで爆速TASK分解＆WBS/ガントチャート作成！", href: "https://note.com/aiux_unite/n/n5388622edaea" },
       { label: "連載「AI時代の流行と本質」シリーズ紹介", href: "/manga/honshitsu" },
       { label: "体験ゲーム：AIの脳みそ、仕分けます（速いAIとじっくり考えるAIの使い分け）", href: "/nou" },
+      { label: "用語：Gemini Helium（後継の作業用モデル）", href: "/glossary/gemini-helium" },
       { label: "用語：Gemini 4 Carbon（組ませる相手になる最上位モデル）", href: "/glossary/gemini-4-carbon" },
       { label: "用語：モデルルーティング（自動で振り分ける仕組み）", href: "/glossary/model-routing" },
       { label: "比較：Gemini 4 HydrogenとCarbonの違い", href: "/vs/gemini-4-hydrogen-vs-carbon" },
     ],
-    relatedSlugs: ["gemini", "gemini-4-carbon", "gemini-4-argon", "model-routing", "frontier-model", "reasoning-model"],
+    relatedSlugs: ["gemini-helium", "gemini", "gemini-4-carbon", "gemini-4-argon", "model-routing", "frontier-model", "reasoning-model"],
     faq: [
       {
         q: "Gemini 4 Hydrogenとは何ですか？",
@@ -3282,18 +3291,22 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       },
       {
         q: "無料で使えますか？",
-        a: "Geminiアプリでは無料の利用者も使えますが、モデル選択のメニューから名指しで選ぶことはできません。入力内容に応じてGoogleが自動で割り当てる「Auto」を通して回ってくる形です。名指しで指定できるのは有料プランの側です。Google検索ではすべての利用者が対象とされています。",
+        a: "2026年11月の発表時点では、Geminiアプリの無料の利用者も使えましたが、モデル選択のメニューから名指しで選ぶことはできませんでした。2026年12月18日からは、後継のGemini Heliumがこの役を引き継いでいます。入力内容に応じてGoogleが自動で割り当てる「Auto」を通して回ってくる形です。名指しで指定できるのは有料プランの側です。Google検索ではすべての利用者が対象とされています。",
       },
       {
         q: "Gemini 4 CarbonやArgonとどう使い分けますか？",
         a: "CarbonとArgonは長時間かかる開発や調査、サイバー防御のための最上位モデルで、個人向けの入り口では最上位の有料プランが前提です。Hydrogenは安くて速く、毎日の作業向けです。Googleは両方を組ませる構成も示していて、計画をCarbon、編集とテストをHydrogenに分けると、利用枠の消費が平均24%少なく、19%速く終わったとしています。",
       },
       {
+        q: "Gemini Heliumとはどう違いますか？",
+        a: "Heliumは、2026年12月18日（米国時間）に発表されたHydrogenの後継です。同じ毎日の作業用の役を引き継ぎ、Googleの説明では、既定の思考の深さでHydrogenのいちばん高い賢さの水準に並びながら、出力の量を4割以上減らせたとしています。無料の利用者には自動選択（Auto）を通して回ってくる仕組みも同じです。",
+      },
+      {
         q: "公表されているスコアはそのまま信じていいですか？",
         a: "発表直後の数字で、第三者による独立した検証はこれからです。主要なベンチマークの運営側にはまだ測られていないという指摘も出ています。自分の仕事に近い作業で一度試し、料金と呼び出せる場所まで含めて選ぶほうが確実です。",
       },
     ],
-    lastUpdated: "2026-11-14",
+    lastUpdated: "2026-12-20",
   },
   {
     slug: "chatgpt-wallet",
@@ -3451,7 +3464,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       {
         heading: "無料では使えません（2026年11月時点）",
         body: [
-          "先に結論を書きます。無料のプランではNeonを使えません。Geminiアプリで使えるのは有料のProまたはUltraの契約者で、無料の利用者に自動で回ってくるのは、ひとつ下の層にあたるHydrogenのほうです。",
+          "先に結論を書きます。無料のプランではNeonを使えません。Geminiアプリで使えるのは有料のProまたはUltraの契約者で、無料の利用者に自動で回ってくるのは、ひとつ下の層にあたるHydrogenのほうです（2026年12月18日からは、後継のGemini Heliumがこの役を引き継いでいます）。",
           "開発者と企業向けは、Gemini APIの有料枠とGoogle AI Studio、開発環境のGoogle Antigravity、それにGemini for businessから利用できます。日本向けの個別の発表は2026年11月時点で見当たらないため、自分のアプリやコンソールの表示で確かめるのが確実です。",
           "ここは変わりやすい部分です。Gemini 4の4つは、提供先も料金も短い間隔で動いてきました。導入を決めるときは、この項の記述ではなく公式の案内を最後に一度見てください。",
         ],
@@ -3478,9 +3491,10 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "体験ゲーム：AIの脳みそ、仕分けます（速いAIとじっくり考えるAIの使い分け）", href: "/nou" },
       { label: "用語：Gemini 4 Carbon（ひとつ上の最上位）", href: "/glossary/gemini-4-carbon" },
       { label: "用語：Gemini 4 Hydrogen（ひとつ下の作業用）", href: "/glossary/gemini-4-hydrogen" },
+      { label: "用語：Gemini Helium（Hydrogenの後継）", href: "/glossary/gemini-helium" },
       { label: "用語：モデルルーティング（自動で振り分ける仕組み）", href: "/glossary/model-routing" },
     ],
-    relatedSlugs: ["gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-argon", "gemini", "frontier-model", "model-routing"],
+    relatedSlugs: ["gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-argon", "gemini", "frontier-model", "model-routing", "gemini-helium"],
     faq: [
       {
         q: "Gemini 4 Neonとは何ですか？",
@@ -3488,7 +3502,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       },
       {
         q: "無料で使えますか？",
-        a: "2026年11月時点では使えません。Geminiアプリで使えるのは有料のProまたはUltraの契約者で、無料の利用者に自動で回ってくるのはひとつ下の層のHydrogenです。開発者と企業はGemini APIの有料枠、Google AI Studio、Google Antigravity、Gemini for businessから利用できます。",
+        a: "2026年11月時点では使えません。Geminiアプリで使えるのは有料のProまたはUltraの契約者で、無料の利用者に自動で回ってくるのはひとつ下の層のHydrogenです（12月18日からは後継のGemini Helium）。開発者と企業はGemini APIの有料枠、Google AI Studio、Google Antigravity、Gemini for businessから利用できます。",
       },
       {
         q: "料金はいくらですか？",
@@ -3499,7 +3513,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
         a: "長時間かかる調査や開発、サイバー防御のような最難関はArgonとCarbon、そこまで要らないが品質は落としたくない仕事はNeon、毎日の下書きや短い調べものはHydrogenが目安です。下から試して足りないところだけ上げる順番が経済的です。",
       },
     ],
-    lastUpdated: "2026-11-20",
+    lastUpdated: "2026-12-21",
   },
   {
     slug: "ai-fatigue",
@@ -4254,5 +4268,115 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       },
     ],
     lastUpdated: "2026-12-12",
+  },
+  {
+    slug: "gemini-titanium",
+    term: "Gemini Titanium",
+    yomi: "じぇみにたいたにうむ",
+    en: "Gemini Titanium",
+    seoHead: "Gemini Titaniumとは？審査を通った守る側だけのGoogleのAI",
+    extraKeywords: ["Gemini Titanium とは", "Gemini Titanium 使い方", "Fairwind Beacon とは", "Google セキュリティ AI", "Gemini サイバー防御"],
+    category: "開発・活用",
+    short:
+      "Googleが2026年12月16日に発表した、サイバー防御のためのモデル。脆弱性の発見から修正、マルウェアの解析までを担う。使えるのは、Googleの審査を通った一部の組織だけで、一般には提供されていない。",
+    body: [
+      "Gemini Titaniumは、GoogleがGeminiの系統で作った、サイバーセキュリティ専用のモデルです。Googleは、守る側の仕事として7つの分野を挙げています。ソフトウェアの欠陥（脆弱性）を見つけること、その欠陥が実際に悪用できるかを確かめること、侵入テスト、修正、マルウェアの中身を読み解くこと、日々のセキュリティ運用、そしてAIそのものの弱点を突いて試すことです。",
+      "この言葉が今注目されているのは、2026年12月16日（米国時間）にGoogleが発表し、使える相手を強く絞ったためです。提供の窓口は、Googleのセキュリティ向けの枠組み「Fairwind Program」の中に新しく設けた、より厳しい審査の段階「Fairwind Beacon」です。対象として、重要インフラを運用する事業者、同盟国の政府、認められたセキュリティの研究や検証の担い手が挙げられています。日本の報道では、ChromeなどのソフトウェアでGoogleが未知の脆弱性を見つけたことも伝えられていますが、これは同社自身の発表に基づくものです。",
+    ],
+    sections: [
+      {
+        heading: "なぜ、作っておいて配らないのか",
+        body: [
+          "脆弱性を見つける力と、それを攻撃に使う力は、ほとんど同じ能力です。守る側のために鍛えたモデルが攻撃する側の手に渡れば、そのまま攻撃の道具になります。だから、性能を落として誰にでも配るのではなく、性能はそのままで、配る相手のほうを審査で絞る——これがGemini Titaniumの立て付けです。",
+          "この配り方はGoogleだけのものではありません。2026年11月には、OpenAIもサイバーセキュリティ専用の「GPT-6 Cyber」を、審査を通った顧客だけに提供すると発表しました。Google自身も、9月のGemini 4 Argonや10月のGemini 4 Carbonで、まずFairwind Programを通じた限定提供から始めています。強いモデルほど、機能ではなく相手を選ぶ。その流れが、専用モデルという形でいっそうはっきりしてきた、と読むことができます。",
+        ],
+      },
+      {
+        heading: "受け止め方",
+        body: [
+          "ふつうの人や多くの企業にとって、Gemini Titaniumは自分で使う道具ではありません。2026年12月時点で、申し込めば誰でも使える形にはなっておらず、一般への提供の予定も示されていません。報道によると、Googleが買収したセキュリティ企業Wizを通じて、顧客の守りに使う形でも届けられるとされています。",
+          "身近なところで効いてくるのは、間接的な形です。ブラウザやOSの欠陥が、こうしたモデルで先に見つかって直されれば、使う側は知らないうちにその恩恵を受けます。一方で、見つかる欠陥の数が増えるほど、直す側の手が足りるかという問題も出てきます。「見つける側は速くなったが、直す側は人のまま」という話は、この用語集のバグバウンティやDeep Reviewの項でも書いてきました。性能の数字は、いずれも同社自身の発表である点も割り引いて読むのが正確です。",
+        ],
+      },
+    ],
+    links: [
+      { label: "Azure OpenAI Service「On your data」で実現するセキュリティを担保した社内DX", href: "https://note.com/aiux_unite/n/nbc43941cd8e6" },
+      { label: "連載「AI時代の流行と本質」シリーズ紹介", href: "/manga/honshitsu" },
+      { label: "体験ゲーム：AI警備員（AIに仕込まれた隠れ指示を見抜く）", href: "/keibi" },
+      { label: "用語：トラステッドアクセス（審査を通した相手にだけ配る方式）", href: "/glossary/trusted-access" },
+      { label: "用語：GPT-6 Cyber（OpenAIの、同じ配り方のモデル）", href: "/glossary/gpt-6-cyber" },
+      { label: "用語：Gemini 4 Carbon（Fairwind Programから始まった先例）", href: "/glossary/gemini-4-carbon" },
+    ],
+    relatedSlugs: ["trusted-access", "gpt-6-cyber", "gemini-4-carbon", "gemini-4-argon", "gemini", "bug-bounty", "deep-review", "autonomous-cyberattack", "cve"],
+    faq: [
+      {
+        q: "Gemini Titaniumとは何ですか？",
+        a: "Googleが2026年12月16日（米国時間）に発表した、サイバー防御のためのモデルです。脆弱性の発見、悪用できるかの検証、侵入テスト、修正、マルウェアの解析、セキュリティ運用、AIの弱点を突いて試すことの7つの分野を担うとされています。",
+      },
+      {
+        q: "Gemini Titaniumは誰でも使えますか？",
+        a: "使えません。Googleの「Fairwind Program」の中に新しく設けた、より厳しい審査の段階「Fairwind Beacon」を通った組織だけが対象です。重要インフラの事業者、同盟国の政府、認められたセキュリティの研究や検証の担い手が挙げられています。2026年12月時点で、一般への提供の予定は示されていません。",
+      },
+      {
+        q: "GPT-6 Cyberと何が違いますか？",
+        a: "作った会社が違いますが、配り方の考え方はよく似ています。どちらもサイバーセキュリティ専用のモデルで、性能を落として広く配るのではなく、審査を通った相手だけに渡す形をとっています。OpenAIのGPT-6 Cyberは2026年11月、GoogleのGemini Titaniumは12月に発表されました。どちらが優れているかは、各社の発表した数字だけでは比べられません。",
+      },
+    ],
+    lastUpdated: "2026-12-18",
+  },
+  {
+    slug: "gemini-helium",
+    term: "Gemini Helium",
+    yomi: "じぇみにへりうむ",
+    en: "Gemini Helium",
+    seoHead: "Gemini Heliumとは？Hydrogenの後継になった作業用のGemini",
+    extraKeywords: ["Gemini Helium とは", "Gemini Helium 無料", "Gemini Helium Hydrogen 違い", "Gemini Helium 使い方", "Gemini 4 Helium"],
+    category: "開発・活用",
+    short:
+      "Googleが2026年12月18日に発表した、速さと安さを重視したモデル。約1か月前に出たGemini 4 Hydrogenの後継で、無料の利用者にもGeminiアプリの自動選択を通して回ってくる。",
+    body: [
+      "Gemini Helium（ヘリウム）は、Googleが2026年12月18日（米国時間）に発表したモデルです。役割は「毎日の作業を速く、安く回す」担当で、11月12日に出たGemini 4 Hydrogenの上に積み上げて作られ、その役を引き継ぎました。名前は「Gemini 4 Helium」ではなく「Gemini Helium」とされています。",
+      "この言葉が今注目されているのは、交代の速さです。Hydrogenの発表から約1か月で後継が出ました。Googleの説明では、既定の思考の深さで、Hydrogenのいちばん高い賢さの水準に並びながら、出力の量を4割以上減らせたとしています。出力が少ないほど、答えが返るまでが速く、API経由で使うときの料金も下がる方向に働きます。",
+    ],
+    sections: [
+      {
+        heading: "無料で使えますか",
+        body: [
+          "Geminiアプリでは、有料の利用者はモデルを選ぶメニューからHeliumを選べます。無料の利用者は名指しで選べず、入力した内容に応じてGoogleが自動で割り当てる「Auto」を通して回ってくる形です。Hydrogenのときと同じ仕組みで、無料でも使えるが、いつ当たっているかは自分では決められない、ということになります。",
+          "開発者向けには、Gemini API、Google AI Studio、開発環境のAntigravityなどで使えます。日本向けの個別の発表は2026年12月時点で見当たらないため、自分のアプリや画面で表示を確かめるのが確実です。",
+        ],
+      },
+      {
+        heading: "何に向いているか",
+        body: [
+          "Googleが想定として挙げているのは、量の多い作業と、複数の作業を同時に走らせる使い方です。とくに、より賢い上位のモデル（Gemini 4 NeonやCarbon）が全体の計画を立て、その下でHeliumが手を動かす担当を並べて受け持つ、という組み合わせが示されています。Hydrogenのときに示された「計画は上位、作業は安いモデル」という分け方を、さらに進めた形です。",
+          "一方で、モデルが月単位で入れ替わることには手間もあります。特定のモデルを名指しで組み込んだ手順や設定は、入れ替わるたびに結果が変わらないかを確かめる必要が出てきます。性能の数字はいずれもGoogle自身の発表で、第三者による独立した検証はこれからです。",
+        ],
+      },
+    ],
+    links: [
+      { label: "Geminiで爆速TASK分解＆WBS/ガントチャート作成！", href: "https://note.com/aiux_unite/n/n5388622edaea" },
+      { label: "連載「AI時代の流行と本質」シリーズ紹介", href: "/manga/honshitsu" },
+      { label: "体験ゲーム：AIの脳みそ、仕分けます（速いAIとじっくり考えるAIの使い分け）", href: "/nou" },
+      { label: "用語：Gemini 4 Hydrogen（ひとつ前の作業用モデル）", href: "/glossary/gemini-4-hydrogen" },
+      { label: "用語：モデルルーティング（自動で振り分ける仕組み）", href: "/glossary/model-routing" },
+      { label: "用語：Gemini 4 Neon（組ませる相手になる上位モデル）", href: "/glossary/gemini-4-neon" },
+    ],
+    relatedSlugs: ["gemini-4-hydrogen", "gemini", "gemini-4-neon", "gemini-4-carbon", "model-routing", "reasoning-model"],
+    faq: [
+      {
+        q: "Gemini Heliumとは何ですか？",
+        a: "Googleが2026年12月18日（米国時間）に発表した、速さと安さを重視したモデルです。Gemini 4 Hydrogenの後継で、毎日の作業や、複数の作業を同時に回す使い方に向けたものとされています。",
+      },
+      {
+        q: "無料で使えますか？",
+        a: "Geminiアプリでは無料の利用者にも回ってきますが、モデルを選ぶメニューから名指しで選ぶことはできません。入力内容に応じてGoogleが自動で割り当てる「Auto」を通して当たる形です。名指しで選べるのは有料の利用者です（2026年12月時点）。",
+      },
+      {
+        q: "Gemini 4 Hydrogenと何が違いますか？",
+        a: "Heliumは約1か月前に出たHydrogenの後継です。Googleの説明では、既定の思考の深さで、Hydrogenのいちばん高い賢さの水準に並びながら、出力の量を4割以上減らせたとしています。役割と、無料の利用者への届き方は同じです。",
+      },
+    ],
+    lastUpdated: "2026-12-20",
   },
 ];

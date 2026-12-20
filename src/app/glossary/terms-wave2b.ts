@@ -348,7 +348,7 @@ export const TERMS_WAVE2B: GlossaryTerm[] = [
     term: "コンピュータ操作AI（Computer Use）",
     yomi: "こんぴゅーたそうさえーあい",
     en: "Computer Use",
-    extraKeywords: ["Skydive OpenAI", "ChatGPT Skydive", "コンピュータ操作AI とは"],
+    extraKeywords: ["Skydive OpenAI", "ChatGPT Skydive", "Gemini コンピュータ操作 Mac", "コンピュータ操作AI とは"],
     category: "しくみ・技術",
     short:
       "AIが画面を「見て」、人間のようにマウス操作やクリック・入力を行ってパソコンを直接操作する技術。専用連携のないソフトでもAIが代行操作できるようになる。",
@@ -382,6 +382,13 @@ export const TERMS_WAVE2B: GlossaryTerm[] = [
           "速くなると、上の追記で書いた「何を見せるか」の話がいっそう効いてきます。一歩ずつ進むAIなら途中で気づいて止められた操作も、速いAIでは気づく前に終わっていることがあります。マウスで取り返せる作りは、その対策のひとつと読めます。任せる前に、どのアプリを触らせてよいかを決めておくのが、これまで以上に大事になります。",
         ],
       },
+      {
+        heading: "GeminiのMac版でも、日本から無料で試せるようになりました（追記）",
+        body: [
+          "2026年12月中旬、GoogleはMac向けのGeminiアプリにあるコンピュータ操作の機能を、無料で使えるようにしました。対象は米国・インド・日本・韓国の18歳以上の個人アカウントで、日本も含まれています。この機能は11月19日に、米国の英語版で有料プランの利用者向けに始まっていたものです。今回の広がりも英語での提供とされているので、日本語でどこまで頼めるかは、使う前に確かめるのが確実です。",
+          "使うには、Apple製のチップを積んだMacと、macOS Sequoia 15.0以降が必要です。大事な操作の前には、もう一段の確認が入る作りは残されています。ひとつ上の追記で書いたChatGPTのSkydiveと合わせて、AIにMacを操作させる機能が、日本の個人からも手の届くところに来た、ということになります。上の追記で書いた「何を見せるか」を決めてから試すのが、いちばん安全な始め方です。",
+        ],
+      },
     ],
     links: [
       { label: "体験ゲーム：AI警備員（AIに仕込まれた隠れ指示を見抜く）", href: "/keibi" },
@@ -389,7 +396,7 @@ export const TERMS_WAVE2B: GlossaryTerm[] = [
       { label: "用語：AIブラウザ（ブラウザ操作型の近縁種）", href: "/glossary/ai-browser" },
       { label: "用語：サンドボックス（囲って動かすという考え方）", href: "/glossary/sandbox" },
     ],
-    relatedSlugs: ["ai-agent", "function-calling", "ai-browser", "rpa", "sandbox", "prompt-injection", "always-listening-ai", "chatgpt"],
+    relatedSlugs: ["ai-agent", "function-calling", "ai-browser", "rpa", "sandbox", "prompt-injection", "always-listening-ai", "chatgpt", "gemini"],
     faq: [
       {
         q: "AIにパソコンを操作させるのは危険ですか？",
@@ -400,6 +407,10 @@ export const TERMS_WAVE2B: GlossaryTerm[] = [
         a: "2026年12月14日（米国時間）にOpenAIがChatGPTのMac向けデスクトップアプリに加えた、コンピュータ操作の機能です。声か文字で頼むと、画面を映像として見ながら操作を進め、頼みごとを言い終える前に動き出すこともあります。途中で止めたり、マウスを動かして操作を取り返したりできます。速さはOpenAI自身の比較による主張で、第三者の検証はまだです（2026年12月時点）。",
       },
       {
+        q: "Geminiのコンピュータ操作は日本で使えますか？",
+        a: "使えます。2026年12月中旬から、Mac向けのGeminiアプリのコンピュータ操作が、米国・インド・日本・韓国の18歳以上の個人アカウントで無料になりました。英語での提供とされていて、Apple製チップのMacとmacOS Sequoia 15.0以降が必要です（2026年12月時点）。",
+      },
+      {
         q: "RPAと何が違いますか？",
         a: "RPAは「この画面のこの位置を押す」といった手順を人が先に決めて登録します。コンピュータ操作AIは画面を見て自分で判断して操作するため、手順を作り込まなくても動けます。そのぶん、想定外の画面で思わぬ操作をする可能性もあります。",
       },
@@ -408,7 +419,7 @@ export const TERMS_WAVE2B: GlossaryTerm[] = [
         a: "アプリとOSの両方の設定次第です。2026年11月20日、SignalがAIアシスタントに画面を読ませない仕組みを入れ、iOS 27では既定で有効になりました。Androidでは画面を読もうとした動きを検知して保護を有効にしますが、検知できるのは一部のバージョンに限られます。macOSでは適用されず、設定で個別に除外する案内です。アプリ側の対応・OS側の設定・利用者の設定が重なって決まるため、ひとつ設定すれば安心という形にはなっていません。",
       },
     ],
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-18",
   },
   {
     slug: "explainable-ai",
