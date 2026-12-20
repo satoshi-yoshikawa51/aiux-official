@@ -2082,7 +2082,7 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <B x={30} y={42} w={255} h={58} label="Argon／Carbon" sub="長い開発と防御。最上位プラン前提" />
         <B x={315} y={42} w={255} h={58} label="Gemini 4 Hydrogen" sub="毎日の作業。速くて安い" fill={YELLOW} />
         <AV x={442} y1={104} y2={132} />
-        <B x={30} y={136} w={540} h={56} label="無料の利用者にも回ってくる" sub="ただし自動選択（Auto）経由。名指しでは選べない" />
+        <B x={30} y={136} w={540} h={56} label="無料の利用者にも回ってきた（12月に後継のHeliumへ）" sub="ただし自動選択（Auto）経由。名指しでは選べない" />
         <AV x={300} y1={196} y2={224} />
         <B x={30} y={228} w={540} h={52} label="組ませる使い方も示された" sub="計画はCarbon、編集とテストはHydrogen" dashed={true} />
         <T x={300} y={306} text="便利になるぶん、どれが答えたのかは見えにくくなる" size={13} color={INK} />
@@ -2129,8 +2129,8 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <AV x={300} y1={98} y2={122} />
         <B x={30} y={126} w={540} h={56} label="Gemini 4 Neon" sub="Carbon比でタスク費用32%減、所要時間は約4割短い" fill={YELLOW} />
         <AV x={300} y1={186} y2={210} />
-        <B x={30} y={214} w={540} h={52} label="Hydrogen" sub="毎日の作業。無料の利用者にも自動で回る" />
-        <B x={30} y={282} w={540} h={46} label="無料で使えるのはHydrogenだけ" dashed={true} />
+        <B x={30} y={214} w={540} h={52} label="Hydrogen → Helium" sub="毎日の作業。無料の利用者にも自動で回る（12月に交代）" />
+        <B x={30} y={282} w={540} h={46} label="無料で使えるのは、この作業用の段だけ" dashed={true} />
         <T x={300} y={350} text="下から試して、足りないところだけ上げる" size={13} color={INK} />
       </Svg>
     ),
@@ -2316,6 +2316,37 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <B x={30} y={208} w={260} h={56} label="人が確かめて使う" sub="下書き・資料・返信案" />
         <B x={310} y={208} w={260} h={56} label="minis" sub="決まった仕事を続けて受け持つ" dashed={true} />
         <T x={300} y={312} text="任せる範囲と、担当の人を先に決めておく" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "gemini-titanium": {
+    caption: "強い能力ほど、配る相手を先に絞る",
+    render: () => (
+      <Svg h={300} title="Gemini Titaniumの提供範囲の図解">
+        <T x={300} y={22} text="性能はそのままで、審査の向こう側にだけ届ける" size={13.5} color={INK} />
+        <B x={30} y={44} w={240} h={54} label="Fairwind Program" sub="Googleのセキュリティ向けの枠組み" />
+        <AH x1={275} x2={322} y={71} />
+        <B x={330} y={44} w={240} h={54} label="Fairwind Beacon" sub="より厳しい審査の新しい段階" fill={YELLOW} />
+        <AV x={450} y1={102} y2={130} />
+        <B x={30} y={134} w={540} h={56} label="審査を通った組織だけがGemini Titaniumを使える" sub="重要インフラの事業者・同盟国の政府・認められた研究者" />
+        <B x={30} y={202} w={540} h={46} label="一般への提供の予定は示されていない（2026年12月時点）" dashed={true} />
+        <T x={300} y={284} text="見つける力と攻撃する力は、ほとんど同じ能力" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "gemini-helium": {
+    caption: "同じ役を、1か月で次へ渡した",
+    render: () => (
+      <Svg h={330} title="Gemini Heliumの位置づけの図解">
+        <T x={300} y={22} text="作業用の担当が、Hydrogenから入れ替わった" size={13.5} color={INK} />
+        <B x={30} y={42} w={240} h={58} label="Gemini 4 Hydrogen" sub="2026年11月12日" />
+        <AH x1={275} x2={322} y={71} />
+        <B x={330} y={42} w={240} h={58} label="Gemini Helium" sub="2026年12月18日" fill={YELLOW} />
+        <AV x={450} y1={104} y2={132} />
+        <B x={30} y={136} w={540} h={56} label="出力の量を4割以上減らした、と同社" sub="既定の思考の深さで、Hydrogenの最高水準に並ぶ" />
+        <AV x={300} y1={196} y2={224} />
+        <B x={30} y={228} w={540} h={52} label="無料の利用者には自動選択（Auto）経由" sub="名指しで選べるのは有料の利用者" dashed={true} />
+        <T x={300} y={306} text="上位モデルが計画し、Heliumが手を動かす使い方も" size={13} color={INK} />
       </Svg>
     ),
   },
