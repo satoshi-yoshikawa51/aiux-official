@@ -2129,8 +2129,8 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
         <AV x={300} y1={98} y2={122} />
         <B x={30} y={126} w={540} h={56} label="Gemini 4 Neon" sub="Carbon比でタスク費用32%減、所要時間は約4割短い" fill={YELLOW} />
         <AV x={300} y1={186} y2={210} />
-        <B x={30} y={214} w={540} h={52} label="Hydrogen" sub="毎日の作業。無料の利用者にも自動で回る" />
-        <B x={30} y={282} w={540} h={46} label="無料で使えるのはHydrogenだけ" dashed={true} />
+        <B x={30} y={214} w={540} h={52} label="Hydrogen → Helium" sub="毎日の作業。無料の利用者にも自動で回る（12月に交代）" />
+        <B x={30} y={282} w={540} h={46} label="無料で使えるのは、この作業用の段だけ" dashed={true} />
         <T x={300} y={350} text="下から試して、足りないところだけ上げる" size={13} color={INK} />
       </Svg>
     ),

@@ -55,7 +55,7 @@ export interface GlossaryTerm {
   secret?: { href: string; title: string; desc: string; cta?: string };
 }
 
-export const GLOSSARY_UPDATED = "2026-12-20";
+export const GLOSSARY_UPDATED = "2026-12-21";
 
 /* トップページのチップと一覧の「まずはこの12語」に出す代表用語 */
 export const FEATURED_SLUGS = [
@@ -1310,22 +1310,31 @@ const TERMS_BATCH2: GlossaryTerm[] = [
           "日本の利用者が読むときに大事なのは、これが米国の法律に基づく米国での話だという点です。ただ、問われたのは技術ではなく「最初から有効にして、止める手段がなかった」という出し方でした。AIの機能が既定で入ってくる製品が増えるなか、家族の端末や学校の端末で、AIの機能を止める設定がどこにあるかを一度確かめておくと安心です。",
         ],
       },
+      {
+        heading: "無料に回ってくるモデルが、Gemini Heliumに入れ替わりました（追記）",
+        body: [
+          "2026年12月18日（米国時間）、Googleは上の節で紹介したHydrogenの後継として「Gemini Helium」を発表しました。Hydrogenの発表から約1か月での交代です。無料の利用者には、Hydrogenのときと同じく、モデル選択のメニューからではなく自動選択（Auto）を通して回ってくる形です。名指しで選べるのは有料の利用者です。",
+          "Googleの説明では、既定の思考の深さでHydrogenのいちばん高い賢さの水準に並びながら、出力の量を4割以上減らせたとしています。数字は同社自身の発表です。無料のまま使っている人にとっては、何もしなくても裏側のモデルが入れ替わる、という形で届きます。",
+        ],
+      },
     ],
     links: [
       { label: "賀正🎍「Gemini」×「NotebookLM」で出来るDX（業務フロー改善）", href: "https://note.com/aiux_unite/n/n24dc19c0ff2d" },
       { label: "企画(施策)の「承認フロー」を通すAI活用術", href: "https://note.com/aiux_unite/n/ndae7f58601fc" },
       { label: "用語：Gemini 4 Hydrogen（無料にも回ってくる新しいモデル）", href: "/glossary/gemini-4-hydrogen" },
+      { label: "用語：Gemini Helium（Hydrogenの後継）", href: "/glossary/gemini-helium" },
     ],
-    relatedSlugs: ["notebooklm", "chatgpt", "ai-workflow", "gemini-omni", "slm", "gemini-4-hydrogen", "model-routing", "ai-governance"],
+    relatedSlugs: ["notebooklm", "chatgpt", "ai-workflow", "gemini-omni", "slm", "gemini-4-hydrogen", "gemini-helium", "model-routing", "ai-governance"],
     faq: [
       { q: "Geminiは無料で使えますか？", a: "無料で使えます。上位モデルや大容量の機能を使うには有料プランが必要です。" },
       { q: "Googleサービスとどう連携できますか？", a: "GmailやドキュメントなどWorkspaceに組み込まれており、メールの下書きや資料の要約をアプリ内で頼めます。検索との連動も強みです。" },
       { q: "2026年10月9日から無料で使えるモデルはどれですか？", a: "無料アカウントは「Flash-Lite」だけになります。それまで選べたFlashとProは対象外です。中位の有料プラン（AI Plus）はFlashが残り、Proが外れます。上位のAI Pro・AI Ultraは変更なしと案内されています。開発者向けのAPIと、職場で使う法人向けアカウントはこの変更の対象外です。" },
-      { q: "無料でも「Gemini 4 Hydrogen」が使えると聞きました。", a: "Geminiアプリでは無料の利用者にも回ってきます。ただしモデル選択のメニューから名指しで選ぶことはできず、内容に応じてGoogleが自動で割り当てる「Auto」を通して当たる形です。選べるモデルがFlash-Liteだけという点は変わっていません。Google検索のAIモードはすべての利用者が対象とされています。" },
+      { q: "無料でも「Gemini Helium」が使えると聞きました。", a: "使えます。2026年12月18日（米国時間）に発表されたHydrogenの後継で、Geminiアプリの無料の利用者には自動選択（Auto）を通して回ってきます。モデル選択のメニューから名指しで選べるのは有料の利用者です。" },
+      { q: "無料でも「Gemini 4 Hydrogen」が使えると聞きました。", a: "2026年11月から12月中旬までは、Geminiアプリの無料の利用者にも回ってきました。12月18日からは後継のGemini Heliumがこの役を引き継いでいます。どちらもモデル選択のメニューから名指しで選ぶことはできず、内容に応じてGoogleが自動で割り当てる「Auto」を通して当たる形です。選べるモデルがFlash-Liteだけという点は変わっていません。Google検索のAIモードはすべての利用者が対象とされています。" },
       { q: "古いスマホや安いスマホでもGeminiアプリは使えますか？", a: "2026年11月18日から、メモリの少ないAndroid端末にも対応が広がりました。対象は「Android（Go edition）」を積んだ入門クラスの端末で、Googleのヘルプでは2GB以上のメモリが条件とされています。ただしGo editionの端末は日本ではほとんど流通していないため、国内の読者への直接の影響は限られます。" },
       { q: "GoogleがGeminiのことで10億ドルを払うのはなぜですか？", a: "2026年12月16日（米国時間）、米国の連邦取引委員会（FTC）が発表した和解です。13歳未満の子どもに対してGoogle検索の中のGeminiの機能を最初から有効にし、保護者が止める手段がなかったことが、子どもの個人情報を守る米国の法律に反したとされました。子どもから集めた情報の削除や、学校・保護者がAIの機能を止められるようにすることも含まれ、裁判所の承認を経て確定します。" },
     ],
-    lastUpdated: "2026-12-19",
+    lastUpdated: "2026-12-21",
   },
   {
     slug: "notebooklm",

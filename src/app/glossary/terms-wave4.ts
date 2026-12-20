@@ -3464,7 +3464,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       {
         heading: "無料では使えません（2026年11月時点）",
         body: [
-          "先に結論を書きます。無料のプランではNeonを使えません。Geminiアプリで使えるのは有料のProまたはUltraの契約者で、無料の利用者に自動で回ってくるのは、ひとつ下の層にあたるHydrogenのほうです。",
+          "先に結論を書きます。無料のプランではNeonを使えません。Geminiアプリで使えるのは有料のProまたはUltraの契約者で、無料の利用者に自動で回ってくるのは、ひとつ下の層にあたるHydrogenのほうです（2026年12月18日からは、後継のGemini Heliumがこの役を引き継いでいます）。",
           "開発者と企業向けは、Gemini APIの有料枠とGoogle AI Studio、開発環境のGoogle Antigravity、それにGemini for businessから利用できます。日本向けの個別の発表は2026年11月時点で見当たらないため、自分のアプリやコンソールの表示で確かめるのが確実です。",
           "ここは変わりやすい部分です。Gemini 4の4つは、提供先も料金も短い間隔で動いてきました。導入を決めるときは、この項の記述ではなく公式の案内を最後に一度見てください。",
         ],
@@ -3491,9 +3491,10 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "体験ゲーム：AIの脳みそ、仕分けます（速いAIとじっくり考えるAIの使い分け）", href: "/nou" },
       { label: "用語：Gemini 4 Carbon（ひとつ上の最上位）", href: "/glossary/gemini-4-carbon" },
       { label: "用語：Gemini 4 Hydrogen（ひとつ下の作業用）", href: "/glossary/gemini-4-hydrogen" },
+      { label: "用語：Gemini Helium（Hydrogenの後継）", href: "/glossary/gemini-helium" },
       { label: "用語：モデルルーティング（自動で振り分ける仕組み）", href: "/glossary/model-routing" },
     ],
-    relatedSlugs: ["gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-argon", "gemini", "frontier-model", "model-routing"],
+    relatedSlugs: ["gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-argon", "gemini", "frontier-model", "model-routing", "gemini-helium"],
     faq: [
       {
         q: "Gemini 4 Neonとは何ですか？",
@@ -3501,7 +3502,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       },
       {
         q: "無料で使えますか？",
-        a: "2026年11月時点では使えません。Geminiアプリで使えるのは有料のProまたはUltraの契約者で、無料の利用者に自動で回ってくるのはひとつ下の層のHydrogenです。開発者と企業はGemini APIの有料枠、Google AI Studio、Google Antigravity、Gemini for businessから利用できます。",
+        a: "2026年11月時点では使えません。Geminiアプリで使えるのは有料のProまたはUltraの契約者で、無料の利用者に自動で回ってくるのはひとつ下の層のHydrogenです（12月18日からは後継のGemini Helium）。開発者と企業はGemini APIの有料枠、Google AI Studio、Google Antigravity、Gemini for businessから利用できます。",
       },
       {
         q: "料金はいくらですか？",
@@ -3512,7 +3513,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
         a: "長時間かかる調査や開発、サイバー防御のような最難関はArgonとCarbon、そこまで要らないが品質は落としたくない仕事はNeon、毎日の下書きや短い調べものはHydrogenが目安です。下から試して足りないところだけ上げる順番が経済的です。",
       },
     ],
-    lastUpdated: "2026-11-20",
+    lastUpdated: "2026-12-21",
   },
   {
     slug: "ai-fatigue",
