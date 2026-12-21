@@ -1,72 +1,79 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-19T23:59:26.472Z",
+  "updatedAt": "2026-12-21T00:41:14.292Z",
   "items": [
     {
-      "title": "Apple Intelligence、中国でついに提供開始 Siriはアリババの「Qwen」と連携",
-      "url": "https://ascii.jp/elem/000/004/462/4462554/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-19T22:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/19/4567912/xl/511e33e29e7639a0.jpg?20200122"
-    },
-    {
-      "title": "Google、新音声AI「Gemini Live Duplex 1」発表 人間のように「話しながら聞く」が可能に",
-      "url": "https://japan.cnet.com/article/35256650/",
+      "title": "米、日本企業3社を輸出規制の対象に AI半導体の流出に関与と判断",
+      "url": "https://japan.cnet.com/article/35256682/",
       "source": "CNET Japan",
       "lang": "ja",
-      "date": "2026-12-19T12:30:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/19/69256dfe044e4dd8b8f0837b76f8f7f2/large.jpg"
+      "date": "2026-12-21T00:35:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/21/8d9034699fc046db0af30a14f147b39a/large.jpg"
     },
     {
-      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "title": "Zoom「AI Launchpad」発表、AIスタートアップに最大15万米ドル分の利用クレジット",
+      "url": "https://ascii.jp/elem/000/004/462/4462617/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-21T00:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/21/4568217/xl/22bc0526b189d87b.png"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-20T11:59:15.000Z",
+      "titleJa": "OpenAI、数学の難問「ミレニアム懸賞問題」をまた1つ解決したと主張",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
       "source": "ITmedia AI＋",
       "lang": "ja",
-      "date": "2026-12-19T09:13:57.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004206/10015340/2048"
+      "date": "2026-12-20T23:29:15.000Z",
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/21/2000004215/10015393/2048"
     },
     {
-      "title": "「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - AI新聞",
-      "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
-      "source": "exawizards.com",
-      "lang": "ja",
-      "kind": "buzz",
-      "count": 232,
-      "date": "2026-12-19T08:10:44.000Z",
-      "image": "https://exawizards.com/column/wp-content/uploads/2026/12/スクリーンショット-2026-12-19-9.29.08-1024x569.png"
-    },
-    {
-      "title": "Google、新AIモデル「Gemini Helium」を発表 処理を高速化、無料版にも導入",
-      "url": "https://japan.cnet.com/article/35256644/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-19T03:50:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/19/7f655d2494db2fe6e6057c2a2cd5d8db/large.jpg"
-    },
-    {
-      "title": "AstraやFableの新版、発表直後は凄いけど時間が経つと… 的な疑いも解消？ Anthropicが「本当にそのモデルか」を検証する技術",
-      "url": "https://japan.cnet.com/article/35256637/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-19T01:40:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/19/1a40b2d32eac630a0797d26fb52ff8ad/large.jpg"
-    },
-    {
-      "title": "Neksai Inc.、上場（ダイレクト・リスティング）に関する登録届出書を米国証券取引委員会（SEC）に公開提出",
-      "url": "https://ascii.jp/elem/000/004/462/4462532/?rss",
+      "title": "今年のIT障害続発で「電話・FAX」一時復権？／AIトークンの8割はエージェントが消費／「OS・PHPともサポート切れ」環境をPHP脆弱性が直撃、ほか",
+      "url": "https://ascii.jp/elem/000/004/462/4462536/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-19T01:25:12.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+      "date": "2026-12-20T23:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/19/4567882/xl/fca243a02a3f2a46.jpg?20200122"
     },
     {
-      "title": "Anthropicの時価総額、終値ベースで初の2兆ドル超え 株価は公開価格比87％高",
-      "url": "https://japan.cnet.com/article/35256632/",
+      "title": "「Herizon Linux」レビュー--AIチャットボット「Herizon Chatbot」を標準で搭載",
+      "url": "https://japan.zdnet.com/article/35256578/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-20T22:00:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/18/d544289a504c6ec934a0273910a689d3/large-herizonhero.jpg"
+    },
+    {
+      "title": "未曽有の情報漏洩が相次ぐ、脆弱性の嵐も AIが変えたセキュリティーの常識",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121100006/",
+      "source": "日経クロステック",
+      "lang": "ja",
+      "date": "2026-12-20T20:00:00.000Z",
+      "image": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121100006/topm.jpg?20220512"
+    },
+    {
+      "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+      "source": "Publickey",
+      "lang": "ja",
+      "date": "2026-12-20T15:34:00.000Z",
+      "image": "https://www.publickey1.jp/2026/stateofjavascript2026-01.png"
+    },
+    {
+      "title": "ZIPAIR、チャット利用者の情報約9万7000件が流出 氏名、メールアドレス、予約番号",
+      "url": "https://japan.cnet.com/article/35256671/",
       "source": "CNET Japan",
       "lang": "ja",
-      "date": "2026-12-19T01:05:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/19/cb1f230f3ebf9af22d60d3638587aa3f/large-anthropic-ipo.jpg"
+      "date": "2026-12-20T12:20:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/20/55b7de03ad7b825a1c96d3d77e482cdd/large.jpg"
     },
     {
       "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -74,7 +81,7 @@
       "source": "The Verge",
       "lang": "en",
       "date": "2026-12-18T23:04:08.000Z",
-      "titleJa": "ChatGPTの音声操作「Skydive」がWindowsでも利用可能に",
+      "titleJa": "ChatGPTの音声操作機能「Skydive」がWindowsでも利用可能に",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
     },
     {
@@ -92,7 +99,7 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-18T20:48:26.000Z",
-      "titleJa": "AnthropicはAI開発のペースを抑えたい、だがウォール街は加速に賭ける",
+      "titleJa": "AI開発のペースを抑えたいAnthropic、加速に賭けるウォール街",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
     },
     {
@@ -101,7 +108,7 @@
       "source": "Ars Technica",
       "lang": "en",
       "date": "2026-12-18T17:00:22.000Z",
-      "titleJa": "Anthropic、生物学の解明に挑む――カギは科学者の協力",
+      "titleJa": "生物学の解明を目指すAnthropic、科学者の協力を求める",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-2560x1440.jpg"
     },
     {
@@ -112,15 +119,6 @@
       "date": "2026-12-18T16:33:45.000Z",
       "titleJa": "Gemini Heliumが本日提供開始、登場1カ月のGemini 4 Hydrogenを置き換え",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-18T16:00:00.000Z",
-      "titleJa": "OpenAI、ChatGPTにライブビデオチャットを追加",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
     }
   ]
 }
