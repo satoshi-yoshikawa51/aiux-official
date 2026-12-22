@@ -3143,6 +3143,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "用語：トラステッドアクセス（審査を通した相手にだけ配る方式）", href: "/glossary/trusted-access" },
       { label: "用語：Gemini 4 Carbon（同じ時期に出た、同じ配り方のモデル）", href: "/glossary/gemini-4-carbon" },
       { label: "比較：Gemini 4 CarbonとGPT-6 Cyberの違い", href: "/vs/gemini-4-carbon-vs-gpt-6-cyber" },
+      { label: "比較：Gemini TitaniumとGPT-6 Cyberの違い", href: "/vs/gemini-titanium-vs-gpt-6-cyber" },
     ],
     relatedSlugs: ["trusted-access", "gemini-4-carbon", "gpt-6", "bug-bounty", "deep-review", "autonomous-cyberattack", "supply-chain-attack", "benchmark"],
     faq: [
@@ -4306,6 +4307,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "用語：トラステッドアクセス（審査を通した相手にだけ配る方式）", href: "/glossary/trusted-access" },
       { label: "用語：GPT-6 Cyber（OpenAIの、同じ配り方のモデル）", href: "/glossary/gpt-6-cyber" },
       { label: "用語：Gemini 4 Carbon（Fairwind Programから始まった先例）", href: "/glossary/gemini-4-carbon" },
+      { label: "比較：Gemini TitaniumとGPT-6 Cyberの違い", href: "/vs/gemini-titanium-vs-gpt-6-cyber" },
     ],
     relatedSlugs: ["trusted-access", "gpt-6-cyber", "gemini-4-carbon", "gemini-4-argon", "gemini", "bug-bounty", "deep-review", "autonomous-cyberattack", "cve"],
     faq: [
