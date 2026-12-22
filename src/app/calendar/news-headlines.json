@@ -1,124 +1,124 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-21T00:41:14.292Z",
+  "updatedAt": "2026-12-22T02:51:07.892Z",
   "items": [
     {
-      "title": "米、日本企業3社を輸出規制の対象に AI半導体の流出に関与と判断",
-      "url": "https://japan.cnet.com/article/35256682/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-21T00:35:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/21/8d9034699fc046db0af30a14f147b39a/large.jpg"
-    },
-    {
-      "title": "Zoom「AI Launchpad」発表、AIスタートアップに最大15万米ドル分の利用クレジット",
-      "url": "https://ascii.jp/elem/000/004/462/4462617/?rss",
+      "title": "仕事の効率が上がるなんてレベルじゃない OpenAIの新モデル「GPT-Ada」が見せた信じがたい能力",
+      "url": "https://ascii.jp/elem/000/004/463/4463031/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-21T00:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/21/4568217/xl/22bc0526b189d87b.png"
+      "date": "2026-12-22T02:40:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/22/4569036/xl/6847dfd1f6792b8b.png?20200122"
     },
     {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-20T11:59:15.000Z",
-      "titleJa": "OpenAI、数学の難問「ミレニアム懸賞問題」をまた1つ解決したと主張",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
+      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
       "source": "ITmedia AI＋",
       "lang": "ja",
-      "date": "2026-12-20T23:29:15.000Z",
-      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/21/2000004215/10015393/2048"
+      "date": "2026-12-22T02:14:07.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004275/10015564/2048"
     },
     {
-      "title": "今年のIT障害続発で「電話・FAX」一時復権？／AIトークンの8割はエージェントが消費／「OS・PHPともサポート切れ」環境をPHP脆弱性が直撃、ほか",
-      "url": "https://ascii.jp/elem/000/004/462/4462536/?rss",
+      "title": "HPEの2027年度方針は「Agentic Enterprise」― 人とAIの協働を支える“自律型IT基盤”へ",
+      "url": "https://ascii.jp/elem/000/004/462/4462626/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-20T23:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/19/4567882/xl/fca243a02a3f2a46.jpg?20200122"
+      "date": "2026-12-22T02:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/21/4568251/xl/054668440860b3a5.jpg?20200122"
     },
     {
-      "title": "「Herizon Linux」レビュー--AIチャットボット「Herizon Chatbot」を標準で搭載",
-      "url": "https://japan.zdnet.com/article/35256578/",
+      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-22T01:31:26.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004273/10015556/2048"
+    },
+    {
+      "title": "Anthropic、「Opus 5.6」と「Sonnet 5.6」をリリース--安全策を強化",
+      "url": "https://japan.zdnet.com/article/35256765/",
       "source": "ZDNET Japan",
       "lang": "ja",
-      "date": "2026-12-20T22:00:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/12/18/d544289a504c6ec934a0273910a689d3/large-herizonhero.jpg"
+      "date": "2026-12-22T01:14:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/22/8ca8a603c0cf76e9cf44ace54680144d/GettyImages-2306944118_1280.jpg"
     },
     {
-      "title": "未曽有の情報漏洩が相次ぐ、脆弱性の嵐も AIが変えたセキュリティーの常識",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121100006/",
-      "source": "日経クロステック",
+      "title": "OpenAI、「Skydive」の無償体験を拡大--一部条件付きで",
+      "url": "https://japan.zdnet.com/article/35256763/",
+      "source": "ZDNET Japan",
       "lang": "ja",
-      "date": "2026-12-20T20:00:00.000Z",
-      "image": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121100006/topm.jpg?20220512"
+      "date": "2026-12-22T00:35:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/22/bdd7ea68ce16396c2be71745d7d29e75/GettyImages-dv617062_l.jpg"
     },
     {
-      "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
-      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
-      "source": "Publickey",
+      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+      "source": "ITmedia AI＋",
       "lang": "ja",
-      "date": "2026-12-20T15:34:00.000Z",
-      "image": "https://www.publickey1.jp/2026/stateofjavascript2026-01.png"
+      "date": "2026-12-22T00:30:17.000Z",
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/22/2000004271/10015547/2048"
     },
     {
-      "title": "ZIPAIR、チャット利用者の情報約9万7000件が流出 氏名、メールアドレス、予約番号",
-      "url": "https://japan.cnet.com/article/35256671/",
-      "source": "CNET Japan",
+      "title": "Incertus株式会社、米国SmartUQ社と販売代理店契約を締結。サロゲートモデリングと不確かさの定量化の技術支援を開始",
+      "url": "https://ascii.jp/elem/000/004/463/4463008/?rss",
+      "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-20T12:20:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/20/55b7de03ad7b825a1c96d3d77e482cdd/large.jpg"
+      "date": "2026-12-22T00:30:00.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
     },
     {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI（公式）",
+      "lang": "en",
+      "date": "2026-12-21T14:00:00.000Z",
+      "titleJa": "OpenAI Voyagerを発表",
+      "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI（公式）",
+      "lang": "en",
+      "date": "2026-12-21T00:00:00.000Z",
+      "titleJa": "Hebbia、GPT-6.3で正答までのステップを40％削減",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "source": "The Verge",
       "lang": "en",
-      "date": "2026-12-18T23:04:08.000Z",
-      "titleJa": "ChatGPTの音声操作機能「Skydive」がWindowsでも利用可能に",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+      "date": "2026-12-21T23:05:26.000Z",
+      "titleJa": "Nvidiaのスキャンダルで議会が半導体輸出規制強化へ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "date": "2026-12-18T21:59:31.000Z",
-      "titleJa": "母親がGoogleを提訴、「Geminiが10代の娘に家出を促した」",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "source": "TechCrunch",
       "lang": "en",
-      "date": "2026-12-18T20:48:26.000Z",
-      "titleJa": "AI開発のペースを抑えたいAnthropic、加速に賭けるウォール街",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
+      "date": "2026-12-21T21:35:40.000Z",
+      "titleJa": "OpenAI、セキュリティ専門家向けにモデルの制限を緩和",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801"
     },
     {
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "Ars Technica",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge",
       "lang": "en",
-      "date": "2026-12-18T17:00:22.000Z",
-      "titleJa": "生物学の解明を目指すAnthropic、科学者の協力を求める",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-2560x1440.jpg"
+      "date": "2026-12-21T19:00:00.000Z",
+      "titleJa": "Anthropic、新モデルを発表 AI研究への制限に賛否",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source": "Ars Technica",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch",
       "lang": "en",
-      "date": "2026-12-18T16:33:45.000Z",
-      "titleJa": "Gemini Heliumが本日提供開始、登場1カ月のGemini 4 Hydrogenを置き換え",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+      "date": "2026-12-21T18:05:35.000Z",
+      "titleJa": "OpenAI、未公開の高性能AIモデル「GPT-Ada」のパートナーを募集",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957"
     }
   ]
 }
