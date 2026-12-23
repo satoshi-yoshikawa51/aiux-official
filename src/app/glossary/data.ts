@@ -55,7 +55,7 @@ export interface GlossaryTerm {
   secret?: { href: string; title: string; desc: string; cta?: string };
 }
 
-export const GLOSSARY_UPDATED = "2026-12-23";
+export const GLOSSARY_UPDATED = "2026-12-24";
 
 /* トップページのチップと一覧の「まずはこの12語」に出す代表用語 */
 export const FEATURED_SLUGS = [
@@ -1469,6 +1469,7 @@ const TERMS_BATCH3: GlossaryTerm[] = [
     term: "Microsoft Copilot",
     yomi: "まいくろそふとこぱいろっと",
     en: "Microsoft Copilot",
+    extraKeywords: ["Copilot 履歴 消える", "Copilot 12月31日", "Copilot サインイン 移行", "Microsoft Copilot とは"],
     category: "開発・活用",
     short:
       "マイクロソフトのAIアシスタントの総称。WindowsやWord・Excel・Teamsなどに組み込まれ、いつものオフィス作業をAIが手伝ってくれる。",
@@ -1485,6 +1486,14 @@ const TERMS_BATCH3: GlossaryTerm[] = [
           "押さえておきたいのは、「Copilotを導入する」という言葉の意味が変わったことです。これまでは「Officeに機能が足される」話でしたが、これからは「AIを仕事の入口にする」話になります。職場でこの言葉が出たら、どの部分（Home／Code／Autopilot）のことなのかを確かめると話がかみ合います。とくにAutopilotは人が見ていない間も動く前提なので、任せる権限の範囲と、結果をどう確認するかを決めてから配るのが安全です。",
         ],
       },
+      {
+        heading: "個人アカウントの履歴は、12月31日までにサインインしないと消えます（追記）",
+        body: [
+          "上の追記で書いた刷新にあわせて、個人向けのCopilotは新しいアプリに一本化されています。マイクロソフトの案内では、以前の個人向けCopilotを使っていた人は、2026年12月31日までに新しいCopilotへサインインする必要があります。サインインすると、それまでのチャットや画像、プロジェクトが新しい側へ移されます。期限までに移されなかった内容は、その後に削除されるとしています。",
+          "サインインには、以前のCopilotで使っていたアカウント（マイクロソフト、Google、Appleのいずれか）を使います。ブラウザならcopilot.comから、スマホなら新しい版のCopilotアプリから入れます。複数のアカウントを使っていた人は、マイクロソフトのアカウントにまとめられると案内されています。なお、8月に終了したグループチャットの内容は移行の対象外です。会社や学校のアカウントは個人のアカウントとは別に扱われるので、この期限の話は個人で使っている人向けです。",
+          "大事なやり取りが残っている人は、期限の前に一度サインインして、移されたかどうかを自分の目で確かめておくのが確実です。念のため手元に残しておきたい場合は、マイクロソフトのプライバシーの管理画面から、Copilotの利用履歴を書き出すこともできます。",
+        ],
+      },
     ],
     links: [
       { label: "賀正🎍「Gemini」×「NotebookLM」で出来るDX（業務フロー改善）", href: "https://note.com/aiux_unite/n/n24dc19c0ff2d" },
@@ -1492,6 +1501,7 @@ const TERMS_BATCH3: GlossaryTerm[] = [
     relatedSlugs: ["github-copilot", "chatgpt", "shadow-ai", "ai-agent", "vibe-coding"],
     faq: [
       { q: "Microsoft CopilotとChatGPTの関係は？", a: "CopilotはOpenAIのモデルなどを核にマイクロソフトが提供するアシスタント群です。頭脳は近縁で、WordやExcelなど仕事道具に組み込まれている点が違います。" },
+      { q: "Copilotの履歴が消えると聞きました。どうすればいいですか？", a: "以前の個人向けCopilotを使っていた人は、2026年12月31日までに新しいCopilot（copilot.comか新しい版のアプリ）へ、同じアカウントでサインインしてください。サインインするとチャットや画像、プロジェクトが移され、期限までに移されなかった内容は削除されるとマイクロソフトは案内しています。会社や学校のアカウントは対象外です。" },
       { q: "無料で使えますか？", a: "Web版・Windows版は無料で使えます。WordやExcelの中で使うCopilotは、別途有料ライセンスが必要です。" },
       {
         q: "新しいCopilotの「Home」「Code」「Autopilot」は何が違いますか？",
@@ -1502,7 +1512,7 @@ const TERMS_BATCH3: GlossaryTerm[] = [
         a: "2026年9月25日の発表時点では段階提供です。HomeとCodeは数週間のうちにFrontierプログラムを通じて、Autopilotは9月末からプライベートプレビューとして始まる予定とされています。自分の組織でいつ使えるようになるかは、契約とライセンスによって変わります。",
       },
     ],
-    lastUpdated: "2026-09-27",
+    lastUpdated: "2026-12-24",
   },
   {
     slug: "genspark",
