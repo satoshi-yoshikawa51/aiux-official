@@ -208,6 +208,7 @@ export const GUIDES: Guide[] = [
           { slug: "summary", label: "資料の要約" },
           { slug: "survey", label: "アンケート設計" },
           { slug: "customer-journey", label: "カスタマージャーニー" },
+          { slug: "competitor-research", label: "競合調査・競合分析" },
         ],
       },
       {
@@ -682,6 +683,7 @@ export const GUIDES: Guide[] = [
           { slug: "plan-draft", label: "企画書のたたき台" },
           { slug: "proposal", label: "提案書" },
           { slug: "persona", label: "ペルソナ作成" },
+          { slug: "competitor-research", label: "競合調査・競合分析" },
         ],
       },
       {
@@ -922,7 +924,7 @@ export const GUIDES: Guide[] = [
   },
 ];
 
-export const GUIDES_UPDATED = "2026-12-22";
+export const GUIDES_UPDATED = "2026-12-24";
 
 export function getGuide(slug: string): Guide | undefined {
   return GUIDES.find((g) => g.slug === slug);

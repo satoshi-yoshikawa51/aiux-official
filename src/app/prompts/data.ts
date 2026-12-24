@@ -86,7 +86,7 @@ export const RECIPES: Recipe[] = [
   ...RECIPES_WORK,
 ];
 
-export const PROMPTS_UPDATED = "2026-12-22";
+export const PROMPTS_UPDATED = "2026-12-24";
 
 /** カテゴリの表示順と説明（一覧ページで使う） */
 export const RECIPE_CATEGORIES: {
