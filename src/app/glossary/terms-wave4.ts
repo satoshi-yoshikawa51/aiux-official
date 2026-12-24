@@ -3282,6 +3282,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "用語：Gemini 4 Carbon（組ませる相手になる最上位モデル）", href: "/glossary/gemini-4-carbon" },
       { label: "用語：モデルルーティング（自動で振り分ける仕組み）", href: "/glossary/model-routing" },
       { label: "比較：Gemini 4 HydrogenとCarbonの違い", href: "/vs/gemini-4-hydrogen-vs-carbon" },
+      { label: "比較：Gemini HeliumとGemini 4 Hydrogenの違い", href: "/vs/gemini-helium-vs-hydrogen" },
     ],
     relatedSlugs: ["gemini-helium", "gemini", "gemini-4-carbon", "gemini-4-argon", "model-routing", "frontier-model", "reasoning-model"],
     faq: [
@@ -4361,6 +4362,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "用語：Gemini 4 Hydrogen（ひとつ前の作業用モデル）", href: "/glossary/gemini-4-hydrogen" },
       { label: "用語：モデルルーティング（自動で振り分ける仕組み）", href: "/glossary/model-routing" },
       { label: "用語：Gemini 4 Neon（組ませる相手になる上位モデル）", href: "/glossary/gemini-4-neon" },
+      { label: "比較：Gemini HeliumとGemini 4 Hydrogenの違い", href: "/vs/gemini-helium-vs-hydrogen" },
     ],
     relatedSlugs: ["gemini-4-hydrogen", "gemini", "gemini-4-neon", "gemini-4-carbon", "model-routing", "reasoning-model"],
     faq: [
