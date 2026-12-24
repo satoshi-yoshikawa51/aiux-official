@@ -90,6 +90,7 @@ export const GUIDES: Guide[] = [
           { slug: "reminder-email", label: "リマインド・催促メール" },
           { slug: "email-reply", label: "メール返信の下書き" },
           { slug: "yearend-greeting", label: "年末年始の挨拶メール" },
+          { slug: "scheduling-email", label: "日程調整メール" },
         ],
       },
       {
