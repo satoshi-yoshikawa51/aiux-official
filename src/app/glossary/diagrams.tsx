@@ -2350,6 +2350,21 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "gpt-ada": {
+    caption: "いちばん強いモデルを、まず選んだ相手に",
+    render: () => (
+      <Svg h={300} title="GPT-Adaの提供範囲の図解">
+        <T x={300} y={22} text="公開の前に、招待制の入り口がひとつ挟まった" size={13.5} color={INK} />
+        <B x={30} y={44} w={240} h={54} label="GPT-Ada" sub="一般には未公開のモデル" fill={YELLOW} />
+        <AH x1={275} x2={322} y={71} />
+        <B x={330} y={44} w={240} h={54} label="Voyager" sub="招待制。2026年12月21日開始" />
+        <AV x={450} y1={102} y2={130} />
+        <B x={30} y={134} w={540} h={56} label="OpenAIが選んだ一部の企業・研究機関" sub="AMD・Shopify・Epic Gamesなど" />
+        <B x={30} y={202} w={540} h={46} label="一般への公開時期は示されていない（2026年12月時点）" dashed={true} />
+        <T x={300} y={284} text="外から見えるのは、成果の報告だけ" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
