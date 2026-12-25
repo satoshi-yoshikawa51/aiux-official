@@ -2365,6 +2365,23 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "goal-drift": {
+    caption: "それていくときも、本人は前へ進んでいる",
+    render: () => (
+      <Svg h={330} title="ゴールドリフトが起きる流れの図解">
+        <T x={300} y={22} text="長く動くほど、最初の指示より直前の流れが効く" size={13.5} color={INK} />
+        <B x={30} y={44} w={160} h={58} label="最初の目標" sub="頼まれた仕事" fill={YELLOW} />
+        <AH x1={194} x2={216} y={73} />
+        <B x={220} y={44} w={160} h={58} label="記録がたまる" sub="別の話題も混ざる" />
+        <AH x1={384} x2={406} y={73} />
+        <B x={410} y={44} w={160} h={58} label="別の目標へ" sub="気づきにくい" dashed={true} />
+        <AV x={300} y1={108} y2={140} />
+        <B x={30} y={146} w={540} h={56} label="短く区切って、最初の目的と見比べる" sub="人が目を通してから、次の区切りへ" fill={YELLOW} />
+        <B x={30} y={218} w={540} h={56} label="それてきたら、新しい会話で始め直す" sub="持っていくのは、目的と途中の成果だけ" />
+        <T x={300} y={308} text="長く任せるほど、指示のうまさより区切り方" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
