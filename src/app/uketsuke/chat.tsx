@@ -124,11 +124,17 @@ export default function UketsukeChat() {
     track("uketsuke_start", { mode: modeRef.current, kind: kindRef.current ?? "unknown" });
   }
 
-  function chooseKind(k: Kind) {
+  function chooseKind(k: Kind, via: "choice" | "link" = "choice") {
     setKind(k);
-    track("uketsuke_mode", { kind: k });
+    track("uketsuke_mode", { kind: k, via });
     setMessages([{ role: "assistant", text: k === "inquiry" ? GREETING : QUESTION_GREETING }]);
   }
+
+  /* 記事の「AIに質問する」から来た人（?kind=question）は、
+     2択の入口を飛ばして質問モードから始める */
+  React.useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("kind") === "question") chooseKind("question", "link");
+  }, []);
 
   /* —— 質問モード：AI司書（/api/search）に即答させる。
      直近のやりとりをhistoryで渡すので「もっと詳しく」等の追い質問も通じる。
