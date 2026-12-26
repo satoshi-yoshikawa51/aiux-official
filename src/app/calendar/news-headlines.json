@@ -1,14 +1,64 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-25T01:43:53.994Z",
+  "updatedAt": "2026-12-26T01:41:41.341Z",
   "items": [
+    {
+      "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は",
+      "url": "https://japan.zdnet.com/article/35255932/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-25T22:00:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/12/07/9d3782de999356807f8391fdc5302a73/large-GettyImages-2263696087.jpg"
+    },
+    {
+      "title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2168153.html",
+      "source": "窓の杜",
+      "lang": "ja",
+      "kind": "buzz",
+      "count": 123,
+      "date": "2026-12-25T10:38:44.000Z",
+      "image": "https://forest.watch.impress.co.jp/img/wf/list/2168/153/image1.png"
+    },
+    {
+      "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、拒否応答を抑えた「Muse-Glimmer-1.5-30B-Uncensored」を提供開始",
+      "url": "https://ascii.jp/elem/000/004/464/4464627/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-25T10:23:52.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "「AIは人間ではなく製品、結婚も禁止」とする法案、テキサス州で提出",
+      "url": "https://japan.cnet.com/article/35257005/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-25T04:10:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/25/213b0107fac3d011cc964bb3db1e8418/1e35212a-cbcc-4775-94f6-3bd66f665aaf_1280x960.jpg"
+    },
+    {
+      "title": "レノボ、AI共創ハッカソンの受賞結果を発表--エッジAI活用で現場の課題解決に",
+      "url": "https://japan.zdnet.com/article/35257007/",
+      "source": "ZDNET Japan",
+      "lang": "ja",
+      "date": "2026-12-25T03:46:00.000Z",
+      "image": "https://japan.zdnet.com/storage/2026/06/01/9bd0571877ac1f80789f507515f2c07e/260601_office_as_1280_1842511410.jpg"
+    },
+    {
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-25T01:38:45.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004400/10015979/2048"
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-24T22:32:42.000Z",
-      "titleJa": "OpenAIの「反資本主義詩人AIエージェント」を擁護する",
+      "titleJa": "OpenAIの反資本主義な詩人AIエージェントを擁護する",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860"
     },
     {
@@ -17,7 +67,7 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-24T15:00:00.000Z",
-      "titleJa": "人気ToDoアプリThings、ChatGPTとClaudeに対応",
+      "titleJa": "人気ToDoアプリ「Things」、ChatGPTとClaudeに対応",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
     },
     {
@@ -38,22 +88,6 @@
       "image": "https://image.itmedia.co.jp/mn/articles/2612/25/cover_news051.jpg"
     },
     {
-      "title": "イラスト制作や動画編集に！ RTX 5060 Ti搭載の「DAIV KM」が5万5000円オフ",
-      "url": "https://ascii.jp/elem/000/004/464/4464051/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-24T22:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/24/4570199/xl/badfb403e1163870.jpg?20200122"
-    },
-    {
-      "title": "16型大画面にCore 7・32GBメモリーを搭載！ VAIO F16がアウトレット特価で販売中",
-      "url": "https://ascii.jp/elem/000/004/464/4464065/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-24T22:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/24/4570222/xl/cc6e93712c63b0f7.jpg?20200122"
-    },
-    {
       "title": "AIエージェントの導入プロジェクト、なぜIT部門を巻き込む必要があるのか",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800010/",
       "source": "日経クロステック",
@@ -62,65 +96,31 @@
       "image": "https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800010/topm.jpg?20220512"
     },
     {
-      "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
-      "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
-      "source": "tubone-project24.xyz",
-      "lang": "ja",
-      "kind": "buzz",
-      "count": 222,
-      "date": "2026-12-24T11:09:55.000Z",
-      "image": "https://tubone-project24.xyz/og/2026/12/23/back-from-parental-leave-ai-coding.png"
-    },
-    {
-      "title": "京都大学と日立、材料研究から実用化までをAIで加速させる共同プロジェクト開始",
-      "url": "https://japan.zdnet.com/article/35256967/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-12-24T09:15:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/12/24/9112797f16ba46a61e2740ac1f056f37/20261224_adobestock_279538205_1280x960.jpg"
-    },
-    {
-      "title": "NTTデータ先端技術、AIによる暗黙知活用をアセスメント--効果を検証、本番導入の判断を支援",
-      "url": "https://japan.zdnet.com/article/35256959/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-12-24T08:15:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/12/24/60884d717cf9b823c8605618fa7d7c1e/20261224_adobestock_309997381_1280x960.jpg"
-    },
-    {
-      "title": "AIエージェントが偶然発見、中国アリババの公開コードに禁輸対象のNVIDIAチップ使用の痕跡",
-      "url": "https://japan.cnet.com/article/35256945/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-24T06:15:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/02/27/db638a7afc9f8857cc0d2ed63f5fbf41/nvidia-gettyimages-2172185102_1280x960.jpg"
-    },
-    {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-23T18:51:10.000Z",
-      "titleJa": "Anthropicの内側では、AIエージェントが主役で人間は追いつくのに必死",
+      "titleJa": "Anthropic社内ではAIエージェントが主役、人間は追いつくのに必死",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI（公式）",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
       "lang": "en",
-      "date": "2026-12-22T19:00:00.000Z",
-      "titleJa": "新しいChatGPT for Financial Services、GPT-6.3 Astraでさらに賢く",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill"
+      "date": "2026-12-23T16:07:21.000Z",
+      "titleJa": "Anthropicのモデル、監視の回避がうまくなる恐れ 安全性研究者が警告",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI（公式）",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
       "lang": "en",
-      "date": "2026-12-22T12:00:00.000Z",
-      "titleJa": "OpenAIのセーフティケースへの取り組みに関する最新情報",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill"
+      "date": "2026-12-23T15:13:22.000Z",
+      "titleJa": "Claude、大量の計算処理を拒否するように",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     }
   ]
 }
