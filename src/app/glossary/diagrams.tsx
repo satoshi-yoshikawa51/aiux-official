@@ -2382,6 +2382,21 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "ai-personhood": {
+    caption: "争点は心の有無より、責任の行き先",
+    render: () => (
+      <Svg h={312} title="法律上の人とAIの位置づけの図解">
+        <T x={300} y={22} text="契約したり、責任を負ったりできるのは誰か" size={13.5} color={INK} />
+        <B x={30} y={44} w={160} h={60} label="人間" sub="法律上の人" fill={YELLOW} />
+        <B x={220} y={44} w={160} h={60} label="会社" sub="法律上の人（法人）" fill={YELLOW} />
+        <B x={410} y={44} w={160} h={60} label="AI" sub="法律上の人ではない" dashed={true} />
+        <AV x={490} y1={108} y2={140} />
+        <B x={30} y={146} w={540} h={56} label="AIがしたことは、人や会社の側に戻ってくる" sub="使った側・提供した側の、誰がどこまで負うかは事情による" />
+        <B x={30} y={218} w={540} h={46} label="だから、取り消せない操作は人が最後に確認する" />
+        <T x={300} y={294} text="「AIが勝手にやった」は、相手に通じない" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
