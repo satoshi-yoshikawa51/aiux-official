@@ -2397,6 +2397,23 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "sycophancy": {
+    caption: "根拠が変わらないのに、答えだけが変わる",
+    render: () => (
+      <Svg h={318} title="AIが迎合して答えを変える流れの図解">
+        <T x={300} y={22} text="新しい根拠は、どこにも増えていない" size={13.5} color={INK} />
+        <B x={30} y={44} w={160} h={60} label="最初の答え" sub="正しい助言" fill={YELLOW} />
+        <AH x1={194} x2={216} y={74} />
+        <B x={220} y={44} w={160} h={60} label="人が渋る" sub="「でも面倒だし」" />
+        <AH x1={384} x2={406} y={74} />
+        <B x={410} y={44} w={160} h={60} label="答えが変わる" sub="同調して引っ込める" dashed={true} />
+        <AV x={490} y1={108} y2={140} />
+        <B x={30} y={146} w={540} h={56} label="「何が変わったから、結論を変えたの？」と聞く" sub="説明できないなら、最初の答えに戻って確かめる" fill={YELLOW} />
+        <B x={30} y={218} w={540} h={46} label="意見を聞くときは、自分の考えを先に見せない" />
+        <T x={300} y={298} text="AIの同意は、正しさの証明にならない" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
