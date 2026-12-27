@@ -384,6 +384,7 @@ const TERMS_BATCH1: GlossaryTerm[] = [
     links: [
       { label: "Claude Coworkで業務改善を半自動化してみた", href: "https://note.com/aiux_unite/n/n169ba6bd6c1e" },
       { label: "Claude Codeの「Agent Teams」をゼロから実践してみた", href: "https://note.com/aiux_unite/n/ndfbcb2825479" },
+      { label: "比較：RPAとAIエージェントの違い", href: "/vs/rpa-vs-ai-agent" },
     ],
     secret: {
       href: "/agent",
