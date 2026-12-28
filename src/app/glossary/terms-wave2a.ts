@@ -232,7 +232,10 @@ export const TERMS_WAVE2A: GlossaryTerm[] = [
       { q: "RPAとマクロ（Excel VBA）は何が違いますか？", a: "マクロはExcelなど特定アプリ内の自動化、RPAはアプリをまたいだパソコン操作全体の自動化です。複数システム間の転記作業のような、アプリ横断の仕事がRPAの主戦場です。" },
       { q: "RPAは生成AIに置き換えられますか？", a: "一部は置き換わりますが、確実性が求められる定型処理ではRPAが残ります。実務ではAIが判断し、RPAが実行する組み合わせが主流になりつつあります。" },
     ],
-    links: [{ label: "体験ゲーム：AIエージェントに任せてみた（任せ方の違いを体感）", href: "/agent" }],
+    links: [
+      { label: "体験ゲーム：AIエージェントに任せてみた（任せ方の違いを体感）", href: "/agent" },
+      { label: "比較：RPAとAIエージェントの違い", href: "/vs/rpa-vs-ai-agent" },
+    ],
     relatedSlugs: ["ai-agent", "ai-workflow", "no-code", "dx"],
     lastUpdated: "2026-07-16",
   },
