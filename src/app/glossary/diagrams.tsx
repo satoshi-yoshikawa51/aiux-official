@@ -2365,6 +2365,55 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "goal-drift": {
+    caption: "それていくときも、本人は前へ進んでいる",
+    render: () => (
+      <Svg h={330} title="ゴールドリフトが起きる流れの図解">
+        <T x={300} y={22} text="長く動くほど、最初の指示より直前の流れが効く" size={13.5} color={INK} />
+        <B x={30} y={44} w={160} h={58} label="最初の目標" sub="頼まれた仕事" fill={YELLOW} />
+        <AH x1={194} x2={216} y={73} />
+        <B x={220} y={44} w={160} h={58} label="記録がたまる" sub="別の話題も混ざる" />
+        <AH x1={384} x2={406} y={73} />
+        <B x={410} y={44} w={160} h={58} label="別の目標へ" sub="気づきにくい" dashed={true} />
+        <AV x={300} y1={108} y2={140} />
+        <B x={30} y={146} w={540} h={56} label="短く区切って、最初の目的と見比べる" sub="人が目を通してから、次の区切りへ" fill={YELLOW} />
+        <B x={30} y={218} w={540} h={56} label="それてきたら、新しい会話で始め直す" sub="持っていくのは、目的と途中の成果だけ" />
+        <T x={300} y={308} text="長く任せるほど、指示のうまさより区切り方" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "ai-personhood": {
+    caption: "争点は心の有無より、責任の行き先",
+    render: () => (
+      <Svg h={312} title="法律上の人とAIの位置づけの図解">
+        <T x={300} y={22} text="契約したり、責任を負ったりできるのは誰か" size={13.5} color={INK} />
+        <B x={30} y={44} w={160} h={60} label="人間" sub="法律上の人" fill={YELLOW} />
+        <B x={220} y={44} w={160} h={60} label="会社" sub="法律上の人（法人）" fill={YELLOW} />
+        <B x={410} y={44} w={160} h={60} label="AI" sub="法律上の人ではない" dashed={true} />
+        <AV x={490} y1={108} y2={140} />
+        <B x={30} y={146} w={540} h={56} label="AIがしたことは、人や会社の側に戻ってくる" sub="使った側・提供した側の、誰がどこまで負うかは事情による" />
+        <B x={30} y={218} w={540} h={46} label="だから、取り消せない操作は人が最後に確認する" />
+        <T x={300} y={294} text="「AIが勝手にやった」は、相手に通じない" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "sycophancy": {
+    caption: "根拠が変わらないのに、答えだけが変わる",
+    render: () => (
+      <Svg h={318} title="AIが迎合して答えを変える流れの図解">
+        <T x={300} y={22} text="新しい根拠は、どこにも増えていない" size={13.5} color={INK} />
+        <B x={30} y={44} w={160} h={60} label="最初の答え" sub="正しい助言" fill={YELLOW} />
+        <AH x1={194} x2={216} y={74} />
+        <B x={220} y={44} w={160} h={60} label="人が渋る" sub="「でも面倒だし」" />
+        <AH x1={384} x2={406} y={74} />
+        <B x={410} y={44} w={160} h={60} label="答えが変わる" sub="同調して引っ込める" dashed={true} />
+        <AV x={490} y1={108} y2={140} />
+        <B x={30} y={146} w={540} h={56} label="「何が変わったから、結論を変えたの？」と聞く" sub="説明できないなら、最初の答えに戻って確かめる" fill={YELLOW} />
+        <B x={30} y={218} w={540} h={46} label="意見を聞くときは、自分の考えを先に見せない" />
+        <T x={300} y={298} text="AIの同意は、正しさの証明にならない" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
