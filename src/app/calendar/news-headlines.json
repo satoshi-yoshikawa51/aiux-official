@@ -1,80 +1,99 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-27T01:00:25.571Z",
+  "updatedAt": "2026-12-28T01:38:04.408Z",
   "items": [
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-27T19:32:22.000Z",
+      "titleJa": "Google、Geminiが暗号を弱体化させないようガードレールを追加と表明",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+    },
+    {
+      "title": "キャリアボット、中村学園大学で実証実験を重ねた「ES作成AIサポート」を刷新し本格導入",
+      "url": "https://ascii.jp/elem/000/004/464/4464737/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-27T23:00:00.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-27T23:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news105.jpg"
+    },
+    {
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-27T23:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/28/cover_news019.jpg"
+    },
+    {
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-27T22:58:56.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004449/10016108/2048"
+    },
+    {
+      "title": "x402株式会社、NansenとClaudeを活用した「x402 Autonomous Agent」α版で、x402対応データの購入から取引までの自律運用及び各エージェントごとのウォレット検証を開始",
+      "url": "https://ascii.jp/elem/000/004/464/4464733/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-27T22:20:00.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-27T22:00:00.000Z",
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004429/10016069/2048"
+    },
+    {
+      "title": "【anau｜あなう】株式会社Esection Partner協賛、Esection Partnerが「予定 × 占術 × AIコンシェルジュ」を融合した新サービス『anau（あなう）』を正式リリース",
+      "url": "https://ascii.jp/elem/000/004/464/4464735/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-27T20:48:01.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
+      "url": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
+      "source": "note",
+      "lang": "ja",
+      "kind": "buzz",
+      "count": 507,
+      "date": "2026-12-27T05:32:27.000Z",
+      "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/7e2d964c4766a0f6ab80eb127a0408e1bfeed7c2.png"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-27T22:15:00.000Z",
+      "titleJa": "トランプ氏、半導体輸出法案は台湾攻撃を「不可避」にすると共和党に警告",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
+    },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-26T18:25:12.000Z",
-      "titleJa": "AIチャットボット、ユーザーに反論されると安全な医療アドバイスを撤回──研究で判明",
+      "titleJa": "AIチャットボット、ユーザーが反論すると安全な医療アドバイスを撤回──研究で判明",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
-    },
-    {
-      "title": "台湾TSMCの世界シェアが75%に拡大 半導体受託製造 AI需要で一極集中",
-      "url": "https://japan.cnet.com/article/35257057/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-26T12:11:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/26/1e98e9de06a6de23bd600b79c7d8e66b/large.jpg"
-    },
-    {
-      "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
-      "url": "https://forbesjapan.com/articles/detail/109990",
-      "source": "forbesjapan.com",
-      "lang": "ja",
-      "kind": "buzz",
-      "count": 431,
-      "date": "2026-12-26T07:39:03.000Z"
-    },
-    {
-      "title": "AIでアプリを自作できる99ドルのスマホ「Violet Phone」 AndroidもiOSも搭載せず",
-      "url": "https://japan.cnet.com/article/35257053/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-26T06:11:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/26/ac0c95b499f5d2514a52be3a06f54352/large.jpg"
-    },
-    {
-      "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-      "url": "https://ascii.jp/elem/000/004/464/4464668/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-26T06:00:00.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開始！",
-      "url": "https://ascii.jp/elem/000/004/464/4464669/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-26T06:00:00.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は",
-      "url": "https://japan.zdnet.com/article/35255932/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-12-25T22:00:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/12/07/9d3782de999356807f8391fdc5302a73/large-GettyImages-2263696087.jpg"
-    },
-    {
-      "title": "「AIは人間ではなく製品、結婚も禁止」とする法案、テキサス州で提出",
-      "url": "https://japan.cnet.com/article/35257005/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-25T04:10:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/25/213b0107fac3d011cc964bb3db1e8418/1e35212a-cbcc-4775-94f6-3bd66f665aaf_1280x960.jpg"
-    },
-    {
-      "title": "レノボ、AI共創ハッカソンの受賞結果を発表--エッジAI活用で現場の課題解決に",
-      "url": "https://japan.zdnet.com/article/35257007/",
-      "source": "ZDNET Japan",
-      "lang": "ja",
-      "date": "2026-12-25T03:46:00.000Z",
-      "image": "https://japan.zdnet.com/storage/2026/06/01/9bd0571877ac1f80789f507515f2c07e/260601_office_as_1280_1842511410.jpg"
     },
     {
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -82,44 +101,8 @@
       "source": "The Verge",
       "lang": "en",
       "date": "2026-12-25T12:00:00.000Z",
-      "titleJa": "Jensen Huangと創業者神話の暗部",
+      "titleJa": "Jensen Huangと「創業者神話」の暗部",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-24T22:32:42.000Z",
-      "titleJa": "OpenAIの“反資本主義の詩人AIエージェント”を擁護する",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-24T15:00:00.000Z",
-      "titleJa": "人気ToDoアプリThings、ChatGPTとClaudeに対応",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-24T10:50:37.000Z",
-      "titleJa": "OpenAI、詩を書き結婚式を執り行ったモデルのテストを再開",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-24T13:08:03.000Z",
-      "titleJa": "Metaの従業員、AIの回答が「パブリッシャーからトラフィックを奪う」可能性を認識していた",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     }
   ]
 }
