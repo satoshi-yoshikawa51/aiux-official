@@ -1,0 +1,11 @@
+{
+  "name": "comixai-character-workshop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-ui.mjs",
+    "validate": "node scripts/validate-artifact.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test": "node scripts/build-ui.mjs && node scripts/test.mjs && node scripts/port-test.mjs && node scripts/validate-artifact.mjs"
+  }
+}

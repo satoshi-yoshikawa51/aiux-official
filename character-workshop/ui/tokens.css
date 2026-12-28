@@ -1,0 +1,29 @@
+/* COMIXAI / Ink & Voice — v1.1. Semantic tokens are the source of truth. */
+:root {
+  color-scheme: dark;
+  --color-canvas:#282828; --color-surface:#363636; --color-surface-subtle:#303030;
+  --color-ink:#eeeeee; --color-muted:#b7b7b7; --color-border:#4b4b4b; --color-border-strong:#6b6b6b;
+  --color-accent:#536176; --color-accent-hover:#5c6d83; --color-accent-soft:#343c48; --color-accent-ink:#c0cddd;
+  --color-success:#a7d7b9; --color-success-soft:#2b3b32;
+  --color-warning:#e5c78c; --color-warning-soft:#3a352b;
+  --color-danger:#f1a9ad; --color-danger-soft:#402e31;
+  --color-paper:#ffffff; --color-paper-ink:#252525; --color-paper-muted:#666666; --color-paper-border:#bcbcbc; --color-paper-disabled:#e8e8e8;
+  --color-on-accent:#ffffff; --color-focus:#b0c5df; --color-brand:#1d1d1d;
+  --font-ui:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;
+  --font-editorial:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;
+  --text-small:.875rem; --text-body:1rem; --text-lead:1.125rem; --text-section:1.5rem;
+  --text-question:clamp(1.375rem,2.3vw,1.875rem); --text-display:clamp(1.875rem,3.8vw,2.75rem);
+  --color-mix:#e60012; --color-press:#141414; --text-cover:clamp(1.625rem,4.25vw,3.125rem);
+  --leading-body:1.8; --leading-heading:1.65;
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px; --space-6:32px; --space-7:48px; --space-8:64px;
+  --radius-sm:4px; --radius-md:6px; --radius-lg:8px;
+  --shadow-panel:0 2px 8px rgb(0 0 0 / 10%);
+  --content-width:1184px; --reading-width:720px; --control-height:48px;
+  --focus-ring:0 0 0 3px var(--color-surface),0 0 0 5px var(--color-focus);
+}
+
+:root{
+  --holo-ink:#0b1019;--holo-blue:#91d5ff;--holo-sky:rgb(43 123 244 / 23%);
+  --holo-depth:rgb(33 107 213 / 12%);
+  --holo-control:rgb(8 16 29 / 72%);--holo-line:rgb(141 196 255 / 21%);
+}
