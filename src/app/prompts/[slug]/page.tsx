@@ -278,6 +278,11 @@ export default async function PromptRecipePage({ params }: Props) {
               </section>
             )}
 
+            {/* —— ひとことボックス。最下部だとほぼ見られなかったので、読み終わりの位置に置く —— */}
+            <div style={{ marginTop: 36 }}>
+              <QuestionBox place={`/prompts/${r.slug}`} kind="recipe" />
+            </div>
+
             {/* —— 体験ゲームへの扉 —— */}
             {r.game && (
               <a href={r.game.href} style={{ textDecoration: "none", color: "inherit", display: "block", marginTop: 36 }}>
@@ -413,9 +418,6 @@ export default async function PromptRecipePage({ params }: Props) {
               マンガ連載で学ぶ
             </Button>
           </a>
-        </div>
-        <div style={{ marginTop: 26 }}>
-          <QuestionBox place={`/prompts/${r.slug}`} />
         </div>
         <div style={{ marginTop: 26 }}>
           <ShareRow path={`/prompts/${r.slug}`} text={`${r.title}のプロンプトレシピ（コピペOK）`} />

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Nav, Footer, PAGE } from "../../site-chrome";
 import { Breadcrumb, SectionHead } from "../../site-ui";
 import { Badge, Button, Card } from "../../ds";
+import { QuestionBox } from "../../question-box";
 import { VS_PAIRS, getVsPair } from "../data";
 import { getTerm } from "../../glossary/data";
 import { seoTitle, titleWidth } from "../../seo";
@@ -190,6 +191,11 @@ export default async function VsPage({ params }: Props) {
               ))}
             </div>
           </section>
+
+          {/* ひとことボックス（検索からの着地がいちばん多いのがこの比較ページ） */}
+          <div style={{ marginTop: 36 }}>
+            <QuestionBox place={`/vs/${p.slug}`} kind="compare" />
+          </div>
 
           {/* それぞれの用語ページへ */}
           <section style={{ marginTop: 40 }}>

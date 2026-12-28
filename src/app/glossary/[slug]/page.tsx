@@ -320,6 +320,11 @@ export default async function GlossaryTermPage({ params }: Props) {
               </section>
             )}
 
+            {/* —— ひとことボックス。最下部だとほぼ見られなかったので、読み終わりの位置に置く —— */}
+            <div style={{ marginTop: 36 }}>
+              <QuestionBox place={`/glossary/${t.slug}`} kind="term" />
+            </div>
+
             {t.links.length > 0 && (
               <div style={{ marginTop: 40 }}>
                 <SectionHead kicker="LEARN MORE — もっと深く" title="マンガ・実践記事で理解する" hand="読むより速い、体感で学ぶ" />
@@ -425,9 +430,6 @@ export default async function GlossaryTermPage({ params }: Props) {
               用語集にもどる
             </Button>
           </a>
-        </div>
-        <div style={{ marginTop: 26 }}>
-          <QuestionBox place={`/glossary/${t.slug}`} />
         </div>
         <div style={{ marginTop: 26 }}>
           <ShareRow path={`/glossary/${t.slug}`} text={`${t.term}とは？わかりやすいAI用語解説`} />
