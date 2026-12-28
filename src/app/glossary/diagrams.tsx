@@ -2414,6 +2414,23 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "productivity-paradox": {
+    caption: "速くなったのは、流れの一部だけ",
+    render: () => (
+      <Svg h={330} title="作業が速くなっても全体の成果が変わらない理由の図解">
+        <T x={300} y={22} text="届くまでの日数を決めるのは、止まっている場所" size={13.5} color={INK} />
+        <B x={30} y={44} w={160} h={60} label="資料を作る" sub="2時間 → 30分" fill={YELLOW} />
+        <AH x1={194} x2={216} y={74} />
+        <B x={220} y={44} w={160} h={60} label="承認を待つ" sub="3日のまま" dashed={true} />
+        <AH x1={384} x2={406} y={74} />
+        <B x={410} y={44} w={160} h={60} label="お客さんへ" sub="ほぼ同じ日に届く" />
+        <AV x={300} y1={108} y2={140} />
+        <B x={30} y={146} w={540} h={56} label="測るのは「何分速くなったか」より「何日で届いたか」" sub="AIを使う前の数字も、先に取っておく" fill={YELLOW} />
+        <B x={30} y={218} w={540} h={56} label="いちばん長く止まっている場所から見直す" sub="必要なのは、AIではなく手順の整理かもしれない" />
+        <T x={300} y={308} text="浮いた時間の使い道は、先に決めておく" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
