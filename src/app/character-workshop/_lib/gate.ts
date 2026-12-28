@@ -63,7 +63,7 @@ ${cfg.secret && cfg.adminCodes.length ? `<details><summary>運営者の方</summ
   }
   const lead =
     cfg.access === "invite"
-      ? `<h2>招待コードを入力してください</h2><p>いまは招待制のテスト公開です。受け取ったコードを入れると、あなた専用の工房が開きます。同じコードなら、別の端末でも続きから使えます。</p>`
+      ? `<h2>招待コードを入力してください</h2><p>いまは招待制のテスト公開です。受け取ったコードを入れると、あなた専用の工房が開きます。${cfg.sharedCodes.length ? "つくったキャラは、このブラウザから続きを開けます。" : "同じコードなら、別の端末でも続きから使えます。"}</p>`
       : `<h2>工房に入る</h2><p>登録は要りません。「はじめる」を押すと、このブラウザ専用の工房が開きます。</p>`;
   return `${alert}<section class="panel"><div class="panel-body">${lead}${form(cfg, cfg.access)}</div></section>${notes(cfg)}`;
 }
@@ -74,7 +74,7 @@ function form(cfg: Config, mode: "invite" | "open"): string {
 ${mode === "invite" ? code : ""}
 <label class="agree"><input type="checkbox" name="agree" value="yes" required><span>下の「利用について」を読み、同意します。</span></label>
 <div class="actions"><button class="btn btn--primary" type="submit">${mode === "invite" ? "工房に入る" : "はじめる"}</button></div>
-${mode === "open" && (cfg.inviteCodes.length || cfg.adminCodes.length) ? `<details><summary>招待コードをお持ちの方</summary>${code}</details>` : ""}
+${mode === "open" && (cfg.inviteCodes.length || cfg.adminCodes.length || cfg.sharedCodes.length) ? `<details><summary>招待コードをお持ちの方</summary>${code}</details>` : ""}
 </form>`;
 }
 

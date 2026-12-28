@@ -137,12 +137,19 @@ async function handle(request: Request): Promise<Response> {
     if (input?.get("agree") !== "yes")
       return page(gateBody(cfg, "「利用について」への同意が必要です。"), 400);
     let next: string | null = null;
+    // 新しいアカウントを作る入り方（合言葉・はじめる）は、1つの回線から作れる数を絞る。
+    // 入り直すたびに回数の枠が新しくなるのを防ぐ
+    const fresh = async () =>
+      (await book.take([{ key: `ip:${ip}:new:${day}`, limit: cfg.limits.newAccountsPerIpDay, ttl: 172800 }])) === 0;
+    const tooMany = () =>
+      page(gateBody(cfg, "この回線から新しく始められる回数の上限です。明日またお試しください。"), 429);
     if (code.trim()) {
-      next = uidFromCode(cfg, code);
-      if (!next) return page(gateBody(cfg, "招待コードを確認してください。"), 403);
+      const found = uidFromCode(cfg, code);
+      if (!found) return page(gateBody(cfg, "招待コードを確認してください。"), 403);
+      if (found.shared && !(await fresh())) return tooMany();
+      next = found.uid;
     } else if (cfg.secret && cfg.access === "open") {
-      if ((await book.take([{ key: `ip:${ip}:new:${day}`, limit: cfg.limits.newAccountsPerIpDay, ttl: 172800 }])) !== 0)
-        return page(gateBody(cfg, "この回線から新しく始められる回数の上限です。明日またお試しください。"), 429);
+      if (!(await fresh())) return tooMany();
       next = newAnonymousUid();
     }
     if (!next) return page(gateBody(cfg, "招待コードを入力してください。"), 403);

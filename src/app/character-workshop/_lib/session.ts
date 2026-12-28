@@ -6,6 +6,8 @@
    - 内部IDは必ずサーバーで作る。ブラウザから届いたIDやヘッダーは信用しない
    - 招待コードで入った人は「コードから導いたID」になる。同じコードなら
      別の端末でも同じ人として続きが開ける。コードを設定から消せば、その人は入れなくなる
+   - 共通の合言葉（CW_SHARED_CODES）で入った人は、そのブラウザだけのID。
+     合言葉は入口を通すだけで、棚も回数も人ごとに別。合言葉を変えると全員入り直しになる
    - 「はじめる」で入った人（open のとき）は、そのブラウザだけの使い捨てID
    ============================================================ */
 import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
@@ -37,15 +39,28 @@ function allowed(cfg: Config, uid: string): boolean {
   if (isAdmin(cfg, uid)) return true; // 運営者は closed でも入れる
   if (cfg.access === "closed") return false;
   if (uid.startsWith("i_")) return cfg.inviteCodes.some((c) => sameText(inviteUid(cfg, c), uid));
+  // 合言葉で入った人。合言葉が合っているかは、会員証の署名で確かめる（下の signature）
+  if (uid.startsWith("s_")) return cfg.sharedCodes.length > 0;
   return cfg.access === "open" && /^a_[0-9a-f]{32}$/.test(uid);
 }
 
-/** 招待コード → 内部ID。合わなければ null */
-export function uidFromCode(cfg: Config, code: string): string | null {
+/** 招待コード → 内部ID。合わなければ null。
+    共通の合言葉なら、その場で新しいIDを作る（shared: true。呼び出し側で作成数を絞る） */
+export function uidFromCode(cfg: Config, code: string): { uid: string; shared: boolean } | null {
   const trimmed = code.trim();
   if (!cfg.secret || trimmed.length < 8 || trimmed.length > 100) return null;
   const uid = inviteUid(cfg, trimmed);
-  return allowed(cfg, uid) ? uid : null;
+  if (allowed(cfg, uid)) return { uid, shared: false };
+  if (cfg.access !== "closed" && cfg.sharedCodes.some((c) => sameText(c, trimmed)))
+    return { uid: "s_" + randomBytes(16).toString("hex"), shared: true };
+  return null;
+}
+
+/** 会員証の署名。合言葉で入った人の分は合言葉も混ぜるので、合言葉を変えると無効になる */
+function signatures(cfg: Config, uid: string, exp: string): string[] {
+  const text = `v1.${uid}.${exp}`;
+  if (!uid.startsWith("s_")) return [hmac(cfg.secret, text)];
+  return cfg.sharedCodes.map((code) => hmac(cfg.secret + ":shared:" + code, text));
 }
 
 export function newAnonymousUid(): string {
@@ -62,8 +77,8 @@ export function readSession(cfg: Config, request: Request): string | null {
   if (!found) return null;
   const [uid, exp, sig, extra] = found.slice(COOKIE.length + 1).split(".");
   if (!uid || !exp || !sig || extra !== undefined) return null;
-  if (!/^[ia]_[0-9a-f]{32}$/.test(uid) || !/^\d{1,12}$/.test(exp)) return null;
-  if (!sameText(sig, hmac(cfg.secret, `v1.${uid}.${exp}`))) return null;
+  if (!/^[ias]_[0-9a-f]{32}$/.test(uid) || !/^\d{1,12}$/.test(exp)) return null;
+  if (!signatures(cfg, uid, exp).some((good) => sameText(sig, good))) return null;
   if (Number(exp) * 1000 < Date.now()) return null;
   return allowed(cfg, uid) ? uid : null;
 }
@@ -86,7 +101,7 @@ function cookie(request: Request, value: string, maxAge: number): string {
 
 export function sessionCookie(cfg: Config, request: Request, uid: string): string {
   const exp = Math.floor(Date.now() / 1000) + DAYS * 86400;
-  return cookie(request, `${uid}.${exp}.${hmac(cfg.secret, `v1.${uid}.${exp}`)}`, DAYS * 86400);
+  return cookie(request, `${uid}.${exp}.${signatures(cfg, uid, String(exp))[0]}`, DAYS * 86400);
 }
 
 export function clearCookie(request: Request): string {

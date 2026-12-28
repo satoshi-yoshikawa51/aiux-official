@@ -47,6 +47,8 @@ export function config() {
     access,
     secret,
     inviteCodes: list("CW_INVITE_CODES"),
+    /** 全員に同じものを配る合言葉。入口を通すだけで、アカウントは端末ごとに別になる */
+    sharedCodes: list("CW_SHARED_CODES"),
     /** 運営者のコード。招待コードとしても通り、接続確認とデザインガイドを開ける */
     adminCodes: list("CW_ADMIN_CODES"),
     /** "off" にすると生成（OpenAIへの送信）だけ止まる。閲覧と保存は生きる */

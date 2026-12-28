@@ -27,6 +27,7 @@ const sent = () => (existsSync(log) ? readFileSync(log, "utf8").trim().split("\n
 const CODE_A = "test-code-alpha-0001";
 const CODE_B = "test-code-bravo-0002";
 const CODE_ADMIN = "test-code-admin-0003";
+const CODE_SHARED = "test-code-everyone";
 
 const server = spawn(process.execPath, ["node_modules/next/dist/bin/next", "start", "-p", String(port)], {
   cwd: root,
@@ -39,6 +40,7 @@ const server = spawn(process.execPath, ["node_modules/next/dist/bin/next", "star
     CW_ACCESS: "invite",
     CW_INVITE_CODES: `${CODE_A},${CODE_B},short`,
     CW_ADMIN_CODES: CODE_ADMIN,
+    CW_SHARED_CODES: CODE_SHARED,
     CW_SESSION_SECRET: "test-only-secret-test-only-secret-0000",
     CW_IMAGE_PER_USER_DAY: "2",
     OPENAI_API_KEY: "test-placeholder",
@@ -140,6 +142,19 @@ try {
   assert.equal((await put(b, id, fileOf())).status, 200);
   assert.equal((await a.call("/characters/" + id)).headers.get("x-character-version"), rev);
   console.log("Passed: AさんとBさんで一覧も中身も混ざらない。別アカウントの画面が残っていても書き込めない。");
+
+  /* —— 全員共通の合言葉：入口は同じでも、人ごとに別のアカウント —— */
+  const s1 = await member(CODE_SHARED), s2 = await member(CODE_SHARED);
+  assert.notEqual(s1.scope, s2.scope);
+  const sid = crypto.randomUUID();
+  assert.equal((await put(s1, sid, fileOf())).status, 200);
+  assert.equal((await (await s1.call("/characters")).json()).entries.length, 1);
+  assert.equal((await (await s2.call("/characters")).json()).entries.length, 0);
+  assert.equal((await s2.call("/characters/" + sid)).status, 404);
+  // 署名に合言葉が入っているので、IDだけ差し替えた会員証は通らない
+  const forged = s1.cookie.replace(/s_[0-9a-f]{32}/, "s_" + "1".repeat(32));
+  assert((await (await get("/", { Cookie: forged })).text()).includes("招待コード"));
+  console.log("Passed: 共通の合言葉で入った2人は、一覧も中身も別。会員証のIDを書き換えても入れない。");
 
   /* —— 版の検証と中身の検証 —— */
   assert.equal((await put(a, id, fileOf(), "new")).status, 409);
