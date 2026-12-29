@@ -225,6 +225,7 @@ const TERMS_BATCH1: GlossaryTerm[] = [
     links: [
       { label: "連載「AI時代の流行と本質」シリーズ紹介", href: "/manga/honshitsu" },
       { label: "比較：ハルシネーションとAIスロップの違い", href: "/vs/hallucination-vs-ai-slop" },
+      { label: "比較：シコファンシーとハルシネーションの違い", href: "/vs/sycophancy-vs-hallucination" },
     ],
     secret: {
       href: "/uso",
