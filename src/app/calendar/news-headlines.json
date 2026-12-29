@@ -1,23 +1,85 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-28T01:38:04.408Z",
+  "updatedAt": "2026-12-29T03:58:00.227Z",
   "items": [
+    {
+      "title": "iPhoneの脆弱性修正が1年で倍増 AI時代に「あとでアップデート」は危険か",
+      "url": "https://ascii.jp/elem/000/004/465/4465006/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-29T03:00:00.000Z",
+      "image": "https://ascii.jp/img/2026/12/28/4572546/xl/e5669a5b54677e7d.jpg?20200122"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-28T20:33:01.000Z",
+      "titleJa": "OpenAIにロードマップを奪われたとき——2027年のAI起業家への5つの教訓",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-28T15:13:10.000Z",
+      "titleJa": "トランプ氏、AI輸出規制強化法案への署名を拒否",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "264億パラメーターのAI、MacBook Airで動作する約4.8GBに圧縮、個人利用は無料",
+      "url": "https://japan.cnet.com/article/35257079/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-28T03:33:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/28/51e61ae7dc4e989733d68de15f63137c/large.jpg"
+    },
+    {
+      "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-28T02:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/mn/articles/2612/28/cover_news031.jpg"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI（公式）",
+      "lang": "en",
+      "date": "2026-12-28T16:00:00.000Z",
+      "titleJa": "Searchを使って2027年の目標をやり遂げる6つの方法",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.width-1300.png"
+    },
+    {
+      "title": "脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog",
+      "url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+      "source": "product.st.inc",
+      "lang": "ja",
+      "kind": "buzz",
+      "count": 36,
+      "date": "2026-12-28T10:29:56.000Z",
+      "image": "https://cdn.image.st-hatena.com/image/scale/4e71f452577156b710bf19c9b10793be0557da20/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fstores-tech%2F20261228%2F20261228175346.png"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "date": "2026-12-28T13:00:38.000Z",
+      "titleJa": "2026年、AIがセキュリティを永遠に変えた年に",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
+    },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-27T19:32:22.000Z",
-      "titleJa": "Google、Geminiが暗号を弱体化させないようガードレールを追加と表明",
+      "titleJa": "Google、Geminiが暗号技術を弱体化させるのを防ぐガードレールを追加と発表",
       "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
-    },
-    {
-      "title": "キャリアボット、中村学園大学で実証実験を重ねた「ES作成AIサポート」を刷新し本格導入",
-      "url": "https://ascii.jp/elem/000/004/464/4464737/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-27T23:00:00.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
     },
     {
       "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
@@ -44,65 +106,21 @@
       "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004449/10016108/2048"
     },
     {
-      "title": "x402株式会社、NansenとClaudeを活用した「x402 Autonomous Agent」α版で、x402対応データの購入から取引までの自律運用及び各エージェントごとのウォレット検証を開始",
-      "url": "https://ascii.jp/elem/000/004/464/4464733/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-27T22:20:00.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-27T22:00:00.000Z",
-      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004429/10016069/2048"
-    },
-    {
-      "title": "【anau｜あなう】株式会社Esection Partner協賛、Esection Partnerが「予定 × 占術 × AIコンシェルジュ」を融合した新サービス『anau（あなう）』を正式リリース",
-      "url": "https://ascii.jp/elem/000/004/464/4464735/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-27T20:48:01.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
-      "url": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
-      "source": "note",
-      "lang": "ja",
-      "kind": "buzz",
-      "count": 507,
-      "date": "2026-12-27T05:32:27.000Z",
-      "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/7e2d964c4766a0f6ab80eb127a0408e1bfeed7c2.png"
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-27T22:15:00.000Z",
-      "titleJa": "トランプ氏、半導体輸出法案は台湾攻撃を「不可避」にすると共和党に警告",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
-    },
-    {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-26T18:25:12.000Z",
-      "titleJa": "AIチャットボット、ユーザーが反論すると安全な医療アドバイスを撤回──研究で判明",
+      "titleJa": "AIチャットボット、ユーザーに反論されると安全な医療アドバイスを撤回 研究で判明",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
     },
     {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-25T12:00:00.000Z",
-      "titleJa": "Jensen Huangと「創業者神話」の暗部",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "title": "台湾TSMCの世界シェアが75%に拡大 半導体受託製造 AI需要で一極集中",
+      "url": "https://japan.cnet.com/article/35257057/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-26T12:11:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/26/1e98e9de06a6de23bd600b79c7d8e66b/large.jpg"
     }
   ]
 }
