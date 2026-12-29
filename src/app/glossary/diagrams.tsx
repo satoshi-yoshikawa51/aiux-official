@@ -2431,6 +2431,22 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "device-fingerprinting": {
+    caption: "消せる目印と、消せない特徴",
+    render: () => (
+      <Svg h={330} title="Cookieとデバイスフィンガープリントの違いの図解">
+        <T x={300} y={22} text="同じ人だと見分ける、2つのやり方" size={13.5} color={INK} />
+        <B x={30} y={44} w={255} h={58} label="Cookie" sub="端末にメモを置く" />
+        <B x={315} y={44} w={255} h={58} label="フィンガープリント" sub="端末の特徴を読み取る" fill={YELLOW} />
+        <AV x={157} y1={106} y2={134} />
+        <AV x={442} y1={106} y2={134} />
+        <B x={30} y={140} w={255} h={58} label="自分で消せる" sub="設定画面から見て、削除できる" />
+        <B x={315} y={140} w={255} h={58} label="消すものがない" sub="集められたと気づきにくい" dashed={true} />
+        <B x={30} y={218} w={540} h={56} label="だから、集める側の説明がいっそう大事になる" sub="何を、何のために、どうすれば止められるか" />
+        <T x={300} y={308} text="目的が正しくても、黙って集めてよい理由にはならない" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
