@@ -50,7 +50,7 @@ globalThis.fetch=async(target,requestInit)=>{
   const payload=JSON.parse(requestInit.body);assert.equal(payload.store,false);assert(payload.instructions.includes(calls?'受けゼリフ':'善意が拒まれた'));
   assert.deepEqual(JSON.parse(payload.input),calls===0?history.slice(0,21):history);
   calls++;
-  const result=calls===1?{question:'相手に、震える手を見つけられたら何と言いますか？',options}:{...Object.fromEntries(Object.keys(sheetLabels).map(k=>[k,'模擬応答'])),scene:['第一の場面','第二の場面','第三の場面','第四の場面'],open:'模擬応答の問い'};
+  const result=calls===1?{question:'相手に、震える手を見つけられたら何と言いますか？',options}:{...Object.fromEntries(Object.keys(sheetLabels).map(k=>[k,'模擬応答'])),plot:'場所／相手／望み',scene:['第一の場面','第二の場面','第三の場面','第四の場面'],open:'模擬応答の問い'};
   return Response.json({status:'completed',output:[{content:[{type:'output_text',text:JSON.stringify(result)}]}]});
 };
 try {

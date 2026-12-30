@@ -55,7 +55,7 @@ async function handle(request,env){
   if(!validate(input))return json({error:'質問と回答の形式を確認してください。'},400);
   if(!env.OPENAI_API_KEY)return json({error:'このサイトのAI接続はまだ設定されていません。回答はこのブラウザに残っています。'},503);
   const finish=input.mode==='finish';
-  const fields=finish?['portrait','publicFace','privateFace','belief','desire','fear','ethics','bonds','roots','contrast','principle','voice','appeal','change','scene','open']:['question','options'];
+  const fields=finish?['portrait','publicFace','privateFace','belief','desire','fear','ethics','bonds','roots','contrast','principle','voice','appeal','change','plot','scene','open']:['question','options'];
   const itemCount={scene:4,options:8};
   const properties=Object.fromEntries(fields.map(key=>{
     const count=itemCount[key];
@@ -81,6 +81,8 @@ async function handle(request,env){
     const validText=s=>typeof s==='string'&&s.trim()&&s.length<=1800;
     for(const key of fields){
       const count=itemCount[key],value=result[key];
+      // The strip's design note is used only while writing, and is not returned.
+      if(key==='plot'){if(!validText(value))throw new Error();delete result.plot;continue;}
       if(!count){ if(!validText(value))throw new Error(); continue; }
       if(!Array.isArray(value)||value.length!==count||!value.every(validText))throw new Error();
       if(key==='options'){
