@@ -163,6 +163,9 @@ async function handle(request: Request): Promise<Response> {
     });
   }
 
+  // 入り直し用の入口。ログイン中でも開けて、別のコードで入るとアカウントが切り替わる
+  if (rel === "/login" && method === "GET") return page(gateBody(cfg));
+
   /* —— ここから先はログインが要る —— */
   if (!uid) {
     if (method === "GET" && (rel === "/" || rel === "/about")) return page(gateBody(cfg));

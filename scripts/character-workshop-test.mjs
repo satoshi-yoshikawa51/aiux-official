@@ -236,6 +236,10 @@ try {
   assert.equal((await paint(admin, { ...settings, refs: [{ key: "common", image: "data:image/jpeg;base64,/9j/" + "B".repeat(400) }] })).status, 200);
   assert.equal(sent(), before + 1);
   assert(lastSent().includes("/images/edits"));
+  // ログイン中でも入口を開けて、別のコードで入り直せる
+  const again = await get("/login", { Cookie: a.cookie });
+  assert.equal(again.status, 200);
+  assert((await again.text()).includes('action="./enter"'));
   console.log("Passed: 画風を決められるのは運営者だけ。決めた画風は、だれの作画にもサーバー側で当たる。");
   console.log("Passed: 作画は1人1日2回で止まり、超えた分はOpenAIへ送られない。5.6MBの作画結果を切って受け取れる。接続確認とデザインガイドは運営者だけ。");
 
