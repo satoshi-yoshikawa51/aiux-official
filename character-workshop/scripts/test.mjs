@@ -138,14 +138,16 @@ globalThis.fetch=async (_,init)=>{
   const reply=Object.fromEntries(Object.keys(fields).map(k=>[k,'作例']));
   if(fields.extracted)reply.extracted=Object.fromEntries(Object.keys(fields.extracted.properties).map(k=>[k,k==='job'?'剣士':'']));
   if(fields.ideas)reply.ideas=Object.fromEntries(Object.keys(fields.ideas.properties).map(k=>[k,{value:'別案',basis:'creative'}]));
-  if(fields.options)Object.assign(reply,{question:'浪人に行く手を塞がれた。どうする？',options:malformed?Array(8).fill('同じ'):options});
+  if(fields.options)Object.assign(reply,{where:'夜の橋',event:'浪人が行く手を塞いだ',ask:'どうする？',options:malformed?Array(8).fill('同じ'):options});
   if(fields.total)reply.total=8;
   if(fields.scene)reply.scene=['出会い','ためらい','急変','別れ'];
   return Response.json({status:'completed',output:[{content:[{type:'output_text',text:JSON.stringify(reply)}]}]});
 };
 try{
   const started=await (await story(seed)).json();
-  assert.equal(started.total,8);assert.equal(started.extracted.job,'剣士');assert(!('name' in started.extracted));
+  assert.equal(started.total,8);assert.equal(started.extracted.job,'剣士');
+  // The three parts come back joined into one plain question.
+  assert.equal(started.question,'夜の橋。浪人が行く手を塞いだ。どうする？');assert(!('event' in started));assert(!('name' in started.extracted));
   assert.equal(last.input[0].content[1].image_url,image);
   const asking={...finished,action:'ask',history:archive.slice(0,3)};
   assert.equal((await story(asking)).status,200);
