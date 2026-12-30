@@ -23,6 +23,7 @@ export function workshopPage(css,client){return document('キャラクター工�
   <div class="panel-body">
     <div class="shelf-tools"><input autofocus type="search" class="textarea" id="findCharacter" placeholder="名前・内容で検索" aria-label="キャラを検索">
     ${button('＋ 新しいキャラ',{id:'newCharacter',variant:'primary'})}</div>
+    <p class="small muted">ここに並ぶキャラは、あなただけが見られます。ほかの人には見えません。</p>
     <p id="shelfStatus" role="status" class="small muted"></p>
     <div class="shelf-grid" id="shelfGrid"></div>
   </div>

@@ -12,7 +12,6 @@ export function header(active){return `<a class="skip-link" href="#main">本文�
     <span class="brand-type">${wordmark}</span><span class="brand-name">キャラクター工房</span>
   </a>
   ${active==='gate'?'<a href="/">comixai.dev へ戻る</a>':active==='guide'?'<a href="./">制作に戻る</a>':`<div class="work-tools"><button class="btn" id="openShelf" type="button" aria-haspopup="dialog">${icon('shelf')}キャラ一覧</button><a class="btn style-link" href="#style">画風設定</a></div>` }
-  ${active==='gate'?'':`<span class="private-label">${icon('lock',16)}自分だけの工房</span>`}
 </div></header>`;}
 export function footer(account=false){return `<footer class="footer"><span><strong class="brand-type">${wordmark}</strong> Studio · キャラクター工房</span>${account?`<span class="footer-links"><a href="./about">利用について</a><form method="post" action="./leave"><button class="btn btn--quiet" type="submit">ログアウト</button></form></span>`:''}</footer>`;}
 export function choiceCard(index, text='', name='choice'){
