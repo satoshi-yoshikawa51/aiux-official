@@ -2447,6 +2447,39 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "model-weights": {
+    caption: "何が持ち出されたかで、重大さが変わる",
+    render: () => (
+      <Svg h={326} title="AIを形づくる3つのものと重みの役割の図解">
+        <T x={300} y={22} text="AIの実力が詰まっているのは、どれか" size={13.5} color={INK} />
+        <B x={30} y={44} w={160} h={60} label="コード" sub="設備や手順" />
+        <B x={220} y={44} w={160} h={60} label="学習データ" sub="食材" />
+        <B x={410} y={44} w={160} h={60} label="重み" sub="料理人の腕" fill={YELLOW} />
+        <AV x={490} y1={108} y2={140} />
+        <B x={30} y={146} w={540} h={56} label="重みがあれば、学習を飛ばして動かせる可能性がある" sub="作り手が外側に置いた安全対策も、通らずに済んでしまう" />
+        <B x={30} y={218} w={540} h={52} label="一度広まると、取り戻せない" dashed={true} />
+        <T x={300} y={304} text="流出のニュースは「重みは含まれるか」を見る" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "cuda": {
+    caption: "乗り換えにくさは、ソフトの側にあった",
+    render: () => (
+      <Svg h={330} title="CUDAが乗り換えにくさを生むしくみの図解">
+        <T x={300} y={22} text="速い半導体があっても、すぐには移れない理由" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={48} label="AIのソフト" sub="多くがCUDAを前提に書かれている" />
+        <AV x={157} y1={94} y2={118} />
+        <AV x={442} y1={94} y2={118} />
+        <B x={30} y={122} w={255} h={56} label="CUDA" sub="NVIDIA専用の土台" fill={YELLOW} />
+        <B x={315} y={122} w={255} h={56} label="ほかの土台" sub="書き直しと調整が必要" dashed={true} />
+        <AV x={157} y1={182} y2={206} />
+        <AV x={442} y1={182} y2={206} />
+        <B x={30} y={210} w={255} h={56} label="NVIDIAのGPU" sub="そのまま動く" fill={YELLOW} />
+        <B x={315} y={210} w={255} h={56} label="AMDやTPUなど" sub="各社の半導体" />
+        <T x={300} y={306} text="AIが書き直しを手伝えば、この堀は浅くなるかもしれない" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
