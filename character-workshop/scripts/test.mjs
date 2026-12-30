@@ -24,8 +24,8 @@ function interview(picks,extras={}){
   assert.equal(h.length,20+plan(h).length);
   assert.equal(h.at(-1).id,'return');
   const result=writtenPortrait(h);
-  assert.equal(result.scene.length,3);
-  assert(result.scene[0].includes(h[0].a)&&result.scene[2].includes(h.at(-1).a));
+  assert.equal(result.scene.length,4);
+  assert(result.scene[0].includes(h[0].a)&&result.scene[3].includes(h.at(-1).a));
   assert(!JSON.stringify(result).includes('undefined'));
   for(const key of Object.keys(sheetLabels))assert(result[key]?.length);
   for(const row of h.slice(15,20))assert(result.roots.includes(row.a));
@@ -50,12 +50,12 @@ globalThis.fetch=async(target,requestInit)=>{
   const payload=JSON.parse(requestInit.body);assert.equal(payload.store,false);assert(payload.instructions.includes(calls?'受けゼリフ':'善意が拒まれた'));
   assert.deepEqual(JSON.parse(payload.input),calls===0?history.slice(0,21):history);
   calls++;
-  const result=calls===1?{question:'相手に、震える手を見つけられたら何と言いますか？',options}:{...Object.fromEntries(Object.keys(sheetLabels).map(k=>[k,'模擬応答'])),scene:['第一の場面','第二の場面','第三の場面'],open:'模擬応答の問い'};
+  const result=calls===1?{question:'相手に、震える手を見つけられたら何と言いますか？',options}:{...Object.fromEntries(Object.keys(sheetLabels).map(k=>[k,'模擬応答'])),scene:['第一の場面','第二の場面','第三の場面','第四の場面'],open:'模擬応答の問い'};
   return Response.json({status:'completed',output:[{content:[{type:'output_text',text:JSON.stringify(result)}]}]});
 };
 try {
   const next=await worker.fetch(request(input),{OPENAI_API_KEY:'test-placeholder'});assert.equal(next.status,200);const reply=await next.json();assert(reply.question.includes('震える手'));assert.deepEqual(reply.options,options);
-  const finish=await worker.fetch(request({mode:'finish',history}),{OPENAI_API_KEY:'test-placeholder'});assert.equal(finish.status,200);assert.equal((await finish.json()).scene.length,3);
+  const finish=await worker.fetch(request({mode:'finish',history}),{OPENAI_API_KEY:'test-placeholder'});assert.equal(finish.status,200);assert.equal((await finish.json()).scene.length,4);
   for(const invalid of [[],options.slice(0,4),options.slice(1),[...options.slice(1),options[1]],[...options.slice(1),' ']]){
     globalThis.fetch=async()=>Response.json({status:'completed',output:[{content:[{type:'output_text',text:JSON.stringify({question:'どうする？',options:invalid})}]}]});
     assert.equal((await worker.fetch(request(input),{OPENAI_API_KEY:'test-placeholder'})).status,502);
@@ -65,7 +65,7 @@ try {
   globalThis.fetch=async()=>Response.json({status:'completed',output:[{content:[{type:'output_text',text:'{"scene":[]}'}]}]});
   assert.equal((await worker.fetch(request({mode:'finish',history}),{OPENAI_API_KEY:'test-placeholder'})).status,502);
 } finally {globalThis.fetch=original;}
-console.log('Passed: client syntax, auth/origin, input validation, key setup state, follow-up, 3-panel output, quota, malformed output (mock API).');
+console.log('Passed: client syntax, auth/origin, input validation, key setup state, follow-up, 4-panel output, quota, malformed output (mock API).');
 
 const endings=new Set();
 for(let i=0;i<240;i++){
@@ -90,7 +90,7 @@ console.log('Passed: 240 paths, fear, cruelty, leverage, indifference, care, fre
 
 const env={OPENAI_API_KEY:'mock'};
 const art=(data,path='/paint',headers={},secret=env)=>worker.fetch(new Request(url+path,{method:'POST',headers:{Origin:url,'Content-Type':'application/json','oai-authenticated-user-id':'owner',...headers},body:JSON.stringify(data)}),secret);
-const settings={hand:true,look:'黒髪',portrait:'強がる',voice:'黙れ',scene:['対面','動揺','別れ'],dialogue:false,fine:false,refs:[],styles:Object.fromEntries(['common','character','background'].map(key=>[key,{notes:key,touch:key+'筆致'}]))};
+const settings={hand:true,look:'黒髪',portrait:'強がる',voice:'黙れ',scene:['対面','動揺','急変','別れ'],dialogue:false,refs:[],styles:Object.fromEntries(['common','character','background'].map(key=>[key,{notes:key,touch:key+'筆致'}]))};
 assert.equal((await art(settings,'/paint',{Origin:'https://other.test'})).status,403);
 assert.equal((await art(settings,'/paint',{},{})).status,503);
 assert.equal((await art({...settings,scene:['一枚']})).status,400);
@@ -115,7 +115,7 @@ try{
   const [endpoint,data]=requests[2];
   assert(endpoint.endsWith('/images/edits'));
   assert.equal(data.images.length,4);
-  for(const line of ['上段：対面','中段：動揺','下段：別れ','黒髪','かすれ','背景','character筆致','一切描かず','参考画像1：主人公','参考画像4：背景'])assert(data.prompt.includes(line),line);
+  for(const line of ['1段目（起）：対面','2段目（承）：動揺','3段目（転）：急変','4段目（結）：別れ','必ず4段','黒髪','かすれ','背景','character筆致','一切描かず','参考画像1：主人公','参考画像4：背景'])assert(data.prompt.includes(line),line);
   assert.deepEqual(await (await art({hand:true,image,key:'character'},'/analyze-style')).json(),{notes:'原稿',touch:'線'});
   assert(requests[4][1].instructions.includes('キャラクターの画風'));
   globalThis.fetch=async()=>Response.json({error:{code:'insufficient_quota'}},{status:429});
@@ -140,7 +140,7 @@ globalThis.fetch=async (_,init)=>{
   if(fields.ideas)reply.ideas=Object.fromEntries(Object.keys(fields.ideas.properties).map(k=>[k,{value:'別案',basis:'creative'}]));
   if(fields.options)Object.assign(reply,{question:'浪人に行く手を塞がれた。どうする？',options:malformed?Array(8).fill('同じ'):options});
   if(fields.total)reply.total=8;
-  if(fields.scene)reply.scene=['出会い','ためらい','別れ'];
+  if(fields.scene)reply.scene=['出会い','ためらい','急変','別れ'];
   return Response.json({status:'completed',output:[{content:[{type:'output_text',text:JSON.stringify(reply)}]}]});
 };
 try{
@@ -152,12 +152,27 @@ try{
   assert(last.input[0].content[0].text.includes('鞘を握る')&&!last.input[0].content[0].text.includes('未選択'));
   malformed=true;assert.equal((await story(asking)).status,502);
   const sheet=await (await story(finished)).json();
-  assert.equal(sheet.scene.length,3);assert(!('name' in sheet.ideas)&&!('fixed' in sheet.ideas));assert(sheet.ideas.age);
+  assert.equal(sheet.scene.length,4);assert(!('name' in sheet.ideas)&&!('fixed' in sheet.ideas));assert(sheet.ideas.age);
   assert.deepEqual(Object.keys((await (await story({...finished,action:'again',field:'age',previous:'17'})).json()).ideas),['age']);
   const accepted={...finished,action:'rewrite',facts:{...seed.facts,age:'32'}};
   assert.equal((await story(accepted)).status,200);assert(last.input[0].content[0].text.includes('32'));
   assert.equal((await story({...finished,mode:'zero',history, total:undefined})).status,200);
   assert(last.instructions.includes('エレベーター'));
+  // Reopening a finished character: a short, focused round on top of the earlier answers.
+  malformed=false;
+  const more={...finished,action:'ask',focus:{kind:'revise',text:'口調を荒くしたい'},sheet:'表の顔：穏やか',base:8,total:3};
+  assert.equal((await story(more)).status,200);
+  assert(last.instructions.includes('修正')&&last.instructions.includes('全3問の第1問')&&last.instructions.includes('新しく作って前提にしない'));
+  assert.equal(JSON.parse(last.input[0].content[0].text).revisit.answersBefore,8);
+  assert.equal((await story({...more,base:9})).status,400);
+  assert.equal((await story({...more,focus:{kind:'revise',text:' '}})).status,400);
+  assert.equal((await story({...more,action:'finish'})).status,400);
+  const extra=[...archive,...archive.slice(0,3).map((r,i)=>({q:'追問'+i,a:'怒鳴る'}))];
+  const redone=await story({...more,action:'finish',history:extra});
+  assert.equal(redone.status,200);assert.equal((await redone.json()).scene.length,4);
+  assert(last.instructions.includes('起承転結')&&last.instructions.includes('新しい方に合わせる'));
+  assert.equal((await story({...more,focus:{kind:'deepen',text:'家族の前での顔'},total:5,history:[...extra,{q:'追問3',a:'黙る'}]})).status,200);
+  assert(last.instructions.includes('全5問の第5問'));
 }finally{globalThis.fetch=original;}
 console.log('Passed: story input, protected facts, uploaded material, adaptive interview, completion, selective rewrites and zero mode (mock API).');
 

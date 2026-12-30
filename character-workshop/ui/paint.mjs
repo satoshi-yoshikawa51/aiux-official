@@ -32,18 +32,19 @@ export function palette(){
 }
 export function comic(){
  return `<section id="comic" class="comic panel" hidden>
-    <div class="panel-top"><h3>${icon('frames')} 3コマを作画</h3><a class="btn" href="#style">画風設定</a></div>
+    <div class="panel-top"><h3>${icon('frames')} 4コマを作画</h3><a class="btn" href="#style">画風設定</a></div>
     <div class="panel-body">
       <p id="styleSummary" class="small muted"></p>
-      <div class="scene-grid">${[1,2,3].map(i=>`<label>${i}コマ目<textarea class="textarea" rows="5" maxlength="1800" id="frame${i}"></textarea></label>`).join('')}</div>
+      <div class="scene-grid">${[['起','どんな場面かが分かる'],['承','その場面で話が進む'],['転','何かが起こる'],['結','この人らしい意外な結末']].map(([name,hint],i)=>`<label>${i+1}コマ目 ${name} <span class="small muted">${hint}</span><textarea class="textarea" rows="5" maxlength="1800" id="frame${i+1}"></textarea></label>`).join('')}</div>
+      <p class="small muted">「 」で囲んだ文はセリフの吹き出しに、【 】で囲んだ文は四角い説明枠になります。それ以外は絵で表します。</p>
       <div class="art-row"><label class="detail look">主人公の外見・服装（任意）<input class="textarea" id="look" maxlength="500" placeholder="例：切れ長の目、黒い短髪、着崩したスーツ"></label>
         <input hidden type="file" id="modelFile" accept="image/jpeg,image/png,image/webp"><img id="modelThumb" alt="主人公の資料" hidden>
         ${button('人物資料を追加',{id:'pickModel'})}${button('外す',{id:'clearModel',hidden:true})}</div>
-      <div class="art-row"><label class="paint-check"><input type="checkbox" id="dialogue" checked>セリフを入れる</label><label class="paint-check"><input type="checkbox" id="fine">高画質</label></div>
-      <p class="small muted">縦に並ぶ3コマを1枚の画像にします。作画ごとにAPI利用料がかかります。</p>
-      <div class="actions">${button('3コマを描く',{id:'draw',variant:'primary'})}${button('作画を中止',{id:'abortDraw',variant:'danger',hidden:true})}</div>
+      <div class="art-row"><label class="paint-check"><input type="checkbox" id="dialogue" checked>セリフと説明を入れる</label></div>
+      <p class="small muted">起承転結の4コマを、縦に並べた1枚の画像にします。作画ごとにAPI利用料がかかります。</p>
+      <div class="actions">${button('4コマを描く',{id:'draw',variant:'primary'})}${button('作画を中止',{id:'abortDraw',variant:'danger',hidden:true})}</div>
       <p class="status" role="status" id="drawStatus"></p>
-      <div id="comicOutput" hidden><img id="comicImage" alt="人物シートから作画した3コマ漫画"><div class="actions"><a class="btn" id="saveComic" download="キャラクター工房_3コマ.png">PNGを保存</a>${button('画像を削除',{id:'deleteComic',variant:'quiet'})}</div></div>
+      <div id="comicOutput" hidden><img id="comicImage" alt="人物シートから作画した4コマ漫画"><div class="actions"><a class="btn" id="saveComic" download="キャラクター工房_4コマ.png">PNGを保存</a>${button('画像を削除',{id:'deleteComic',variant:'quiet'})}</div></div>
     </div>
   </section>`;
 }

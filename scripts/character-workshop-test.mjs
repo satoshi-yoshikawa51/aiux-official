@@ -188,7 +188,7 @@ try {
   console.log("Passed: 古い版・壊れた中身・画像以外は保存されない。7MBのキャラを3つに切って保存し、同じ中身で読み戻せる。");
 
   /* —— 回数の上限 —— */
-  const settings = { hand: true, look: "黒髪", portrait: "強がる", voice: "黙れ", scene: ["対面", "動揺", "別れ"], dialogue: false, fine: false, refs: [], styles: Object.fromEntries(["common", "character", "background"].map((k) => [k, { notes: k, touch: k }])) };
+  const settings = { hand: true, look: "黒髪", portrait: "強がる", voice: "黙れ", scene: ["対面", "動揺", "急変", "別れ"], dialogue: false, refs: [], styles: Object.fromEntries(["common", "character", "background"].map((k) => [k, { notes: k, touch: k }])) };
   const paint = (who, body = settings) => who.call("/paint", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
   assert.equal((await paint(b, {})).status, 400); // 入力の不備は1日の枠を使わない（毎分の連打よけには数える）
   assert.equal(sent(), 0);

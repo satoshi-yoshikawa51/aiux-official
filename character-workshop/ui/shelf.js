@@ -9,7 +9,7 @@
     const origin=s.setup||s.seed, facts=origin?.facts||{};
     const hint=origin?.idea||facts.job||facts.nature||s.portrait?.portrait||s.history[0]?.a||s.draft;
     const title=crop(s.book?.label||facts.name||s.accepted?.name||facts.job||hint,32)||'名前未定';
-    const stage=s.setup?'原案':s.portrait?'人物シート完成':'回答中 ・ '+s.history.length+'問回答';
+    const stage=s.portrait?'人物シート完成':s.setup?'準備中':'回答中 ・ '+s.history.length+'問回答';
     const summary=crop(hint,56);
     return {title,stage,summary:summary===title?crop(facts.nature||s.portrait?.portrait||s.history[0]?.a,56):summary,
       photo:s.book?.photo||origin?.files?.[0]||''};
@@ -196,7 +196,6 @@
       const next=row?await loadCharacter(row):fresh();
       localDraft(next,true);
       state=next;canSave=true;failed=false;notice='';currentPerson=null;
-      $('seedDetails').open=!!(state.setup&&Object.keys(filled(state.setup.facts)).length);
       $('localSeed').hidden=true;seedMessage('');info('reviewStatus','');
       syncNote(row?'一覧に保存済み':'');currentHeading();
       shelf.close();render();focusStep();
@@ -210,7 +209,7 @@
   $('newCharacter').onclick=$('newFromWork').onclick=$('restart').onclick=$('reset').onclick=()=>switchCharacter();
   $('currentName').onclick=()=>{
     if(locked()||!hasWork(state))return;
-    const name=prompt('一覧での表示名（空欄なら原案から自動表示）',state.book?.label||characterCard(state).title);
+    const name=prompt('一覧での表示名（空欄なら設定から自動表示）',state.book?.label||characterCard(state).title);
     if(name===null)return;
     state.book??={id:crypto.randomUUID(),rev:'new'};
     state.book.label=crop(name,32);save();

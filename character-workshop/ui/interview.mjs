@@ -163,6 +163,6 @@ export function writtenPortrait(h){
     voice:a(12)+'\n自分を語る時の言葉：'+a(15),
     appeal:reveal,
     change:'別れ際の一手：'+excerpt(exit.a)+'\n'+(echo|| (enjoys?'次は相手が何の反応も返さなかった時、興味が残るかを描く。':'次に出会った時、どちらの姿を先に見せるだろう。')),
-    scene:['階数表示が消え、箱が止まる。見知らぬ五人の前で、'+a(1),beat,'到着音。「また会えますか」と声がする。'+excerpt(exit.a)],
+    scene:['【止まったエレベーター】階数表示が消え、箱が止まる。見知らぬ五人の前で、'+a(1),beat,'到着音。扉が開き、「また会えますか」と声がする。',excerpt(exit.a)],
     open:afraid&&!probe('power')?.ai&&probe('power')?.choice===0?'袖をつかまれた側が翌日、皆の前でその夜のことを話し始めたら？':'翌朝、同じ箱に最後の一人が乗っている。扉が閉まる前に、この人から声をかける？'};
 }

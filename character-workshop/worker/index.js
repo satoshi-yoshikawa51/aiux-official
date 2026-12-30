@@ -56,7 +56,7 @@ async function handle(request,env){
   if(!env.OPENAI_API_KEY)return json({error:'このサイトのAI接続はまだ設定されていません。回答はこのブラウザに残っています。'},503);
   const finish=input.mode==='finish';
   const fields=finish?['portrait','publicFace','privateFace','belief','desire','fear','ethics','bonds','roots','contrast','principle','voice','appeal','change','scene','open']:['question','options'];
-  const itemCount={scene:3,options:8};
+  const itemCount={scene:4,options:8};
   const properties=Object.fromEntries(fields.map(key=>{
     const count=itemCount[key];
     return [key,count?{type:'array',items:{type:'string'},minItems:count,maxItems:count}:{type:'string'}];

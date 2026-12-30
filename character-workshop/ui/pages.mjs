@@ -21,7 +21,7 @@ export function workshopPage(css,client){return document('キャラクター工�
   <div class="panel-top"><h2 id="shelfTitle">キャラ一覧 <span class="badge" id="shelfCount"></span></h2>
   ${button('閉じる',{id:'closeShelf',variant:'quiet'})}</div>
   <div class="panel-body">
-    <div class="shelf-tools"><input autofocus type="search" class="textarea" id="findCharacter" placeholder="名前・原案で検索" aria-label="キャラを検索">
+    <div class="shelf-tools"><input autofocus type="search" class="textarea" id="findCharacter" placeholder="名前・内容で検索" aria-label="キャラを検索">
     ${button('＋ 新しいキャラ',{id:'newCharacter',variant:'primary'})}</div>
     <p id="shelfStatus" role="status" class="small muted"></p>
     <div class="shelf-grid" id="shelfGrid"></div>

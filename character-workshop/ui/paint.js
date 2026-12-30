@@ -184,7 +184,7 @@
     finally{$('checkKey').disabled=false;}
   };
   if(settingsMode())switchView();
-  const panels=[1,2,3].map(n=>$('frame'+n));
+  const panels=[1,2,3,4].map(n=>$('frame'+n));
   function showModel(image){
     model=image||'';$('modelThumb').hidden=$('clearModel').hidden=!model;
     if(model)$('modelThumb').src=model;else $('modelThumb').removeAttribute('src');
@@ -194,25 +194,28 @@
     output=value||'';$('comicOutput').hidden=!output;
     if(output){$('comicImage').src=output;$('saveComic').href=output;}
     else{$('comicImage').removeAttribute('src');$('saveComic').removeAttribute('href');}
-    $('draw').textContent=output?'同じ設定でもう一度描く':'3コマを描く';
+    $('draw').textContent=output?'同じ設定でもう一度描く':'4コマを描く';
   }
   function updateScript(){
     if(!currentPerson)return;
     currentPerson.scene=panels.map(el=>el.value);
-    currentPerson.look=$('look').value;currentPerson.fine=$('fine').checked;currentPerson.dialogue=$('dialogue').checked;
+    currentPerson.look=$('look').value;currentPerson.dialogue=$('dialogue').checked;
     save();if(!canSave)info('drawStatus','脚本を保存できませんでした。',true);
     else if(output)info('drawStatus','表示中の画像は前回作画したものです。');
   }
-  for(const el of [...panels,$('look'),$('dialogue'),$('fine')])el.oninput=updateScript;
+  for(const el of [...panels,$('look'),$('dialogue')])el.oninput=updateScript;
   async function setupComic(p){
-    $('comic').hidden=!Array.isArray(p?.scene)||p.scene.length!==3;
+    $('comic').hidden=!Array.isArray(p?.scene)||![3,4].includes(p.scene.length);
     if($('comic').hidden){currentPerson=null;return;}
     if(p===currentPerson)return;
     currentPerson=p;
+    // Characters made before the four-panel format keep their script; the ending is added by hand.
+    const older=p.scene.length===3;
+    if(older)p.scene=[...p.scene,''];
     if(!p.artId){p.artId=crypto.randomUUID();save();}
     panels.forEach((el,i)=>{el.value=p.scene[i];});
-    $('look').value=p.look||'';$('fine').checked=!!p.fine;$('dialogue').checked=p.dialogue!==false;
-    showModel('');showOutput('');summary();info('drawStatus','');
+    $('look').value=p.look||'';$('dialogue').checked=p.dialogue!==false;
+    showModel('');showOutput('');summary();info('drawStatus',older?'以前の3コマの脚本です。4コマ目（結）を書き足すと描けます。':'');
     $('draw').disabled=$('pickModel').disabled=true;
     try{
       const [photo,page]=await Promise.all([record('model:'+p.artId),record('page:'+p.artId),ready]);
@@ -235,7 +238,7 @@
   $('modelFile').onchange=e=>{const file=e.target.files[0];e.target.value='';if(file)setModel(file);};
   $('clearModel').onclick=()=>setModel(null);
   $('deleteComic').onclick=async()=>{
-    if(painting||!confirm('この3コマの画像を削除しますか？ 脚本と画風設定は残ります。'))return;
+    if(painting||!confirm('この4コマの画像を削除しますか？ 脚本と画風設定は残ります。'))return;
     mediaBusy=true;
     try{await record('page:'+currentPerson.artId,null);showOutput('');save();info('drawStatus','');}
     catch(e){info('drawStatus',e.message,true);}
@@ -246,15 +249,15 @@
     if(painting||workingReview||!currentPerson)return;
     updateScript();
     const p=currentPerson;
-    if(p.scene.some(t=>!t.trim()))return info('drawStatus','3コマすべての脚本を入力してください。',true);
+    if(p.scene.some(t=>!t.trim()))return info('drawStatus','4コマすべての脚本を入力してください。',true);
     if(output&&!confirm('作画に成功すると、表示中の画像が置き換わります。再生成しますか？'))return;
-    const lock=[...panels,...['look','dialogue','fine','draw','pickModel','clearModel','deleteComic','revise','reset'].map($)];
+    const lock=[...panels,...['look','dialogue','draw','pickModel','clearModel','deleteComic','revise','reset'].map($)];
     lock.forEach(el=>el.disabled=true);
     $('abortDraw').hidden=false;painting=true;requestArt=new AbortController();
-    info('drawStatus','3コマを作画しています。このページを開いたままお待ちください。');
+    info('drawStatus','4コマを作画しています。このページを開いたままお待ちください。');
     try{
       const refs=refsOf(styles);if(model)refs.unshift({key:'model',image:model});
-      const data={scene:p.scene,look:p.look,dialogue:p.dialogue,fine:p.fine,hand:styles.hand,
+      const data={scene:p.scene,look:p.look,dialogue:p.dialogue,hand:styles.hand,
         profile:storyContext(),portrait:p.portrait,voice:p.voice,refs,styles:Object.fromEntries(keys.map(key=>[key,rulesOf(styles,key)]))};
       const {png}=await artPost('./paint',data,requestArt);
       if(!png)throw Error('画像を受け取れませんでした。');

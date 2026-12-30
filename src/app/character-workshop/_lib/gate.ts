@@ -43,7 +43,7 @@ function notes(cfg: Config): string {
 <h2>1日に使える回数</h2>
 <table><tbody>
   <tr><th>AIとのやり取り（質問・人物シート・画風の分析）</th><td>${text.userDay}回まで</td></tr>
-  <tr><th>作画（3コマ1ページ）</th><td>${image.userDay}回まで</td></tr>
+  <tr><th>作画（4コマ1ページ）</th><td>${image.userDay}回まで</td></tr>
   <tr><th>保存できるキャラ</th><td>${cfg.limits.characters}人まで</td></tr>
 </tbody></table>
 <p>回数は日本時間の0時に戻ります。利用が集中した日は、全体の上限で早めに止まることがあります。運営の費用でまかなっているため、ご理解ください。</p>

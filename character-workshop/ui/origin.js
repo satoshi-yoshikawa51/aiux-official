@@ -2,10 +2,14 @@
   const blankSeed=()=>({mode:'seed',idea:'',facts:{},parsed:{},files:[],context:''});
   const isSetup=()=>!!state.setup;
   const filled=o=>Object.fromEntries(Object.entries(o||{}).filter(([,v])=>v.trim()));
-  const typed=s=>s.idea.trim()||Object.keys(filled(s.facts)).length||s.mode==='existing'&&s.files.length;
+  const typed=s=>s.idea.trim()||Object.keys(filled(s.facts)).length||s.files.length;
+  // A finished character reopened for more questions: its own data, the kind of pass and what to look at.
+  const revisitSetup=data=>({...blankSeed(),mode:'saved',kind:'deepen',focus:'',idea:data.seed?.idea||'',facts:fixedFacts(data)});
+  const chosen=s=>s.mode==='saved'&&!!state.portrait&&!s.choose;
+  const sheetText=p=>traits(p).map(([k,v])=>k+'：'+v).join('\n').slice(0,4000);
   const fixedFacts=(data=state)=>({...filled(data.seed?.facts),...data.accepted});
   const lines=o=>Object.entries(o).map(([k,v])=>profileLabels[k]+'：'+v).join('\n');
-  let activeController,loadingFiles=false,workingReview=false;
+  let activeController,loadingFiles=false,workingReview=false,pickerShown=false,pickerRun=0;
   function seedMessage(msg,bad=false){
     info('seedStatus',msg,bad);
     if(!canSave)$('seedSaved').textContent='ブラウザに保存できません。';
@@ -14,21 +18,39 @@
     const s=state.setup;
     const count=Object.keys(filled(s.facts)).length;
     $('seedCount').textContent=count+' / '+fieldNames.length;
-    $('parseSeed').disabled=!s.idea.trim()&&!(s.mode==='existing'&&s.files.length);
-    const zero=s.mode==='zero'||!typed(s);
-    $('beginSeed').textContent=zero?'質問を始める':'この原案で質問を始める';
-    $('seedHint').textContent=zero?'基本20問 ＋ 追加3〜8問':'原案に応じて8〜20問 ・ AI利用料がかかります';
+    $('parseSeed').disabled=!s.idea.trim()&&!s.files.length;
+    const saved=s.mode==='saved',ready=saved?chosen(s)&&!!s.focus.trim():!!typed(s);
+    $('beginSeed').disabled=!ready;
+    $('beginSeed').textContent='この内容で質問を始める';
+    $('seedHint').textContent=saved?(chosen(s)?(s.kind==='revise'?'修正：3問':'深掘り：5問')+' ・ AI利用料がかかります':''):
+      ready?'内容に応じて8〜20問 ・ AI利用料がかかります':'イメージか設定を、ひとつでも入力すると始められます';
     if(!canSave)$('seedSaved').textContent='ブラウザに保存できません。';
   }
   function showSetup(){
     const s=state.setup;
     $('resumeSeed').hidden=!state.started;
-    $('seedBody').hidden=s.mode==='zero';$('zeroHint').hidden=s.mode!=='zero';
-    $('sourceFiles').hidden=s.mode!=='existing';
-    $('ideaTitle').textContent=s.mode==='existing'?'既存の設定・深掘りしたい人物':'どんなキャラクターを作りたい？';
-    $('idea').placeholder=s.mode==='existing'?'設定文を貼り付けるか、漫画を追加。複数人いるときは、誰を深掘りするか指定してください。':'例：幕末の剣士。剣の腕は誰にも負けないが、実は人一倍怖がり。';
+    if(s.mode==='zero')s.mode='seed';
+    const saved=s.mode==='saved',picked=chosen(s);
+    $('savedBox').hidden=!saved;$('seedBody').hidden=saved&&!picked;
+    $('savedPlan').hidden=!picked;$('picker').hidden=picked;
+    $('pickedName').textContent=picked?characterCard({...state,setup:null}).title:'';
+    $('pickOther').hidden=!picked;
+    $('parseRow').hidden=$('sourceFiles').hidden=saved;
+    $('ideaTitle').textContent=saved?'いまのイメージ（直したいところは書き換えられます）':'ざっくり、どんなキャラクターをイメージしているか教えてください';
+    $('fieldsTitle').textContent=saved?'いまの設定（直したいところは書き換えられます）':'すでに考えている設定を入力してください';
+    $('idea').placeholder=s.files.length?'設定文を貼り付けるか、漫画を追加。複数人いるときは、誰を作るか指定してください。':'例：幕末の剣士。剣の腕は誰にも負けないが、実は人一倍怖がり。';
     $('idea').value=s.idea;
-    for(const b of document.querySelectorAll('[data-path]'))b.setAttribute('aria-pressed',s.mode===b.dataset.path);
+    for(const b of document.querySelectorAll('[data-path]'))b.setAttribute('aria-pressed',saved===(b.dataset.path==='saved'));
+    if(saved){
+      const fix=s.kind==='revise';
+      for(const b of document.querySelectorAll('[data-kind]'))b.setAttribute('aria-pressed',s.kind===b.dataset.kind);
+      $('focusTitle').textContent=fix?'どの辺を修正したいですか？':'どの辺を深掘りしたいですか？';
+      $('focus').placeholder=fix?'例：優しすぎるので、もっと利己的な面を出したい。口調を荒っぽくしたい。':'例：家族の前ではどう変わるのか。なぜ人に頼れないのか。';
+      $('focusNote').textContent='※このあと、その点にしぼって'+(fix?'3':'5')+'問たずねます。答えをもとに、人物シートと4コマを作り直します。';
+      if($('focus').value!==s.focus)$('focus').value=s.focus;
+    }
+    if(saved&&!picked){if(!pickerShown){pickerShown=true;loadPicker();}}
+    else{pickerShown=false;pickerRun++;}
     for(const k of fieldNames){
       $('seed-'+k).value=s.facts[k]||'';
       $('parsed-'+k).textContent=s.parsed[k]?' ・ AI整理':'';
@@ -39,7 +61,7 @@
       item.className='thumb';thumb.alt='漫画資料';remove.className='btn';remove.type='button';
       record(id).then(src=>{if(src)thumb.src=src;else thumb.alt='資料を再選択してください';}).catch(()=>{});
       remove.onclick=()=>{
-        s.files=s.files.filter(x=>x!==id);clearExtracted(s);remember();
+        s.files=s.files.filter(x=>x!==id);if(!s.files.length)s.mode='seed';clearExtracted(s);remember();
         if(!state.seed?.files.includes(id))record(id,null).catch(()=>{});
         save();showSetup();
       };
@@ -59,9 +81,82 @@
     s.context='';save();updateSeed();seedMessage('');
   }
   for(const b of document.querySelectorAll('[data-path]'))b.onclick=()=>{
-    if(state.setup.files.length&&b.dataset.path==='seed')clearExtracted(state.setup);
-    state.setup.mode=b.dataset.path;remember();showSetup();$('localSeed').hidden=true;
+    const s=state.setup,saved=b.dataset.path==='saved';
+    if(locked()||saved===(s.mode==='saved'))return;
+    // "New" from a finished character opens a blank one; the finished one stays in the list.
+    if(!saved&&state.portrait)return switchCharacter();
+    if(saved&&state.portrait)state.setup=revisitSetup(state);
+    else{s.mode=saved?'saved':s.files.length?'existing':'seed';s.kind??='deepen';s.focus??='';delete s.choose;}
+    seedMessage('');$('localSeed').hidden=true;localDraft();showSetup();
   };
+  for(const b of document.querySelectorAll('[data-kind]'))b.onclick=()=>{state.setup.kind=b.dataset.kind;localDraft();showSetup();};
+  $('focus').oninput=()=>{state.setup.focus=$('focus').value;localDraft();updateSeed();};
+  $('pickOther').onclick=()=>{if(locked())return;state.setup.choose=true;showSetup();};
+  async function loadPicker(){
+    const run=++pickerRun,list=$('pickList');
+    list.replaceChildren();info('pickHint','保存したキャラを読み込んでいます…');
+    try{
+      await flushShelf();
+      const rows=[];let after=null;
+      do{
+        const page=await (await shelfFetch(after?'?after='+encodeURIComponent(after):'')).json();
+        rows.push(...page.entries);after=page.after;
+      }while(after);
+      if(run!==pickerRun)return;
+      const done=rows.filter(r=>r.stage.includes('完成')&&r.id!==state.book?.id).sort((a,b)=>b.time-a.time);
+      info('pickHint',done.length?'人物シートまで作ったキャラから選べます。':'ほかに完成したキャラがいません。「新しいキャラクターを作る」で人物シートまで作ると、ここに並びます。');
+      for(const row of done){
+        const b=element('button','');b.type='button';b.className='btn pick';
+        const text=element('span',row.summary);text.className='small muted';
+        b.append(element('strong',row.title),text);b.onclick=()=>pickCharacter(row);list.append(b);
+      }
+    }catch{if(run===pickerRun)info('pickHint','一覧を読み込めませんでした。通信を確認して、タブを選び直してください。',true);pickerShown=false;}
+  }
+  async function pickCharacter(row){
+    if(locked()||switching)return;
+    switching=true;$('seedInputs').disabled=true;info('pickHint','キャラを開いています…');
+    try{
+      await flushShelf();
+      const next=await loadCharacter(row);
+      if(!next.portrait)throw Error();
+      next.setup=revisitSetup(next);next.started=true;
+      localDraft(next,true);
+      state=next;canSave=true;failed=false;notice='';currentPerson=null;
+      seedMessage('');info('reviewStatus','');syncNote('一覧に保存済み');currentHeading();
+      render();$('focus').focus({preventScroll:true});
+    }catch{info('pickHint','キャラを開けませんでした。今の作業はそのままです。',true);}
+    finally{switching=false;$('seedInputs').disabled=false;}
+  }
+  async function revisitCall(action,data,history,ctl){
+    const rv=data.revisit,cut=Math.max(0,rv.base-28);
+    return storyCall(action,data.seed,history.slice(cut),{focus:{kind:rv.kind,text:rv.text},sheet:rv.sheet,base:rv.base-cut,total:rv.total,facts:fixedFacts(data)},ctl);
+  }
+  async function startRevisit(){
+    const d=state.setup,text=d.focus.trim();
+    if(activeController||loadingFiles||busy||!chosen(d)||!text)return;
+    activeController=new AbortController();
+    $('seedInputs').disabled=true;$('cancelSeed').hidden=false;$('localSeed').hidden=true;
+    seedMessage('これまでの回答を読み返して、最初の質問を考えています…');
+    try{
+      if(!await connection)throw Error('深掘りと修正にはAI接続が必要です。');
+      activeController.signal.throwIfAborted();
+      const old=state.seed||blankSeed(),facts=filled(d.facts);
+      const seed={...blankSeed(),mode:old.files?.length?'existing':'seed',idea:d.idea,facts,files:old.files||[],context:old.context||'',
+        parsed:Object.fromEntries(Object.keys(old.parsed||{}).filter(k=>old.facts[k]===facts[k]).map(k=>[k,true]))};
+      const {guided,total,offline,accepted,ideas,topic}=state;
+      const revisit={kind:d.kind,text,base:state.history.length,total:d.kind==='revise'?3:5,sheet:sheetText(state.portrait),
+        portrait:state.portrait,prev:{guided,total,offline,accepted,ideas,topic,seed:state.seed}};
+      const next={...state,seed,accepted:{},revisit};
+      const item=await revisitCall('ask',next,state.history,activeController);
+      activeController.signal.throwIfAborted();
+      state={...next,setup:null,started:true,guided:true,offline:false,needsRewrite:false,
+        ideas:Object.fromEntries(Object.entries(ideas||{}).filter(([k])=>!facts[k])),
+        previousArt:state.portrait.artId||state.previousArt,portrait:null,
+        question:item.question,options:item.options,topic:item.topic,choice:null,draft:'',detail:'',ai:true};
+      info('reviewStatus','');notice='';failed=false;save();render();focusStep();
+    }catch(e){seedMessage(e.message,true);}
+    finally{activeController=null;$('seedInputs').disabled=false;$('cancelSeed').hidden=true;}
+  }
   $('idea').oninput=()=>{state.setup.idea=$('idea').value;clearExtracted(state.setup);remember();};
   for(const k of fieldNames)$('seed-'+k).oninput=()=>{
     state.setup.facts[k]=$('seed-'+k).value;
@@ -82,7 +177,7 @@
         }else{
           if(s.files.length>=4)throw Error('漫画資料は4枚までです。');
           const id='origin:'+crypto.randomUUID();
-          await record(id,await compress(file));s.files.push(id);
+          await record(id,await compress(file));s.files.push(id);s.mode='existing';
         }
         clearExtracted(s);remember();
       }
@@ -91,10 +186,10 @@
     finally{loadingFiles=$('seedInputs').disabled=false;showSetup();}
   };
   async function storyCall(action,s,h,opts={},ctl=activeController){
-    const images=s.mode==='existing'&&['extract','start'].includes(action)?await Promise.all(s.files.map(id=>record(id))):[];
+    const images=s.files.length&&['extract','start'].includes(action)?await Promise.all(s.files.map(id=>record(id))):[];
     if(images.some(x=>!x))throw Error('漫画資料を再選択してください。');
-    const payload={action,mode:s.mode,idea:s.idea,context:s.context||'',facts:filled(s.facts),
-      images,history:h.map(({q,a})=>({q,a})),...opts};
+    const payload={action,mode:s.files.length?'existing':s.mode==='zero'?'zero':'seed',idea:s.idea,context:s.context||'',facts:filled(s.facts),
+      images,history:(opts.focus?h:h.slice(-28)).map(({q,a})=>({q,a})),...opts};
     return artPost('./story',payload,ctl);
   }
   function seedFocus(){
@@ -106,15 +201,15 @@
   }
   $('changeSeed').onclick=()=>{
     if(busy||painting||workingReview)return;
-    state.setup=structuredClone(state.seed||blankSeed());state.started=true;
-    $('seedDetails').open=!!Object.keys(state.setup.facts).length;$('localSeed').hidden=true;seedMessage('');
+    state.setup=state.portrait?revisitSetup(state):structuredClone(state.seed||blankSeed());state.started=true;
+    $('localSeed').hidden=true;seedMessage('');
     save();render();seedFocus();
   };
   $('resumeSeed').onclick=()=>{
     cleanupFiles(state.setup,state.seed);delete state.setup;save();render();focusStep();
   };
   $('cancelSeed').onclick=$('cancelReview').onclick=()=>activeController?.abort('cancel');
-  $('beginSeed').onclick=()=>startSeed(false,false);
+  $('beginSeed').onclick=()=>state.setup.mode==='saved'?startRevisit():startSeed(false,false);
   $('parseSeed').onclick=()=>startSeed(true,false);
   $('localSeed').onclick=()=>startSeed(false,true);
   async function startSeed(parse,local){
@@ -122,13 +217,13 @@
     const draft=state.setup;
     const guided=draft.mode!=='zero'&&!!typed(draft);
     if(!parse&&state.started&&(state.history.length||state.portrait||answerValue())&&
-      !confirm('原案から質問をやり直します。これまでの回答と人物シートを置き換えますか？'))return;
+      !confirm('最初から質問をやり直します。これまでの回答と人物シートを置き換えますか？'))return;
     activeController=new AbortController();
     $('seedInputs').disabled=true;$('cancelSeed').hidden=false;$('localSeed').hidden=true;
     seedMessage(parse?'資料から明示された設定を整理しています…':'最初の場面を考えています…');
     try{
       const s=guided?structuredClone(draft):{...blankSeed(),mode:'zero'};
-      s.facts=filled(s.facts);if(s.mode!=='existing')s.files=[];
+      s.facts=filled(s.facts);
       const online=guided&&!local&&await connection;
       activeController.signal.throwIfAborted();
       if(parse&&!online)throw Error('AI未接続です。項目に直接入力できます。');
@@ -144,7 +239,7 @@
             if(s.facts[k]||k==='fixed')continue;
             s.facts[k]=v;s.parsed[k]=true;count++;
           }
-          state.setup=s;save();showSetup();$('seedDetails').open=true;
+          state.setup=s;save();showSetup();
           seedMessage(count?count+'項目を整理しました。違う箇所は直接修正できます。':'新たに確定できる項目はありませんでした。');
           return;
         }
@@ -176,18 +271,18 @@
     const ans=i=>excerpt(h[i]?.a||'未定'),s=state.seed;
     const last=ans(h.length-1);
     if(h.some(r=>r.ai))return {written:true,portrait:s.facts.nature||ans(0),tension:ans(1),voice:last,contrast:ans(h.length-2),
-      scene:[ans(0),ans(1),last],open:'もう一度同じ場面に出会ったら、次はどうする？'};
+      scene:[ans(0),ans(1),ans(h.length-2),last],open:'もう一度同じ場面に出会ったら、次はどうする？'};
     return {written:true,portrait:(s.facts.nature||excerpt(s.idea))+'　'+ans(0)+' 本音は「'+ans(1)+'」。',
       publicFace:ans(0),privateFace:ans(1),belief:ans(7),desire:ans(2),fear:ans(5),ethics:ans(3),bonds:ans(6),
       roots:[s.facts.past,ans(8)].filter(Boolean).join('／'),contrast:'表では「'+ans(0)+'」 胸の内は「'+ans(1)+'」',
       principle:ans(4),voice:last,appeal:'最初の一手と、最後に見せる表情の差。',change:ans(6),
-      scene:[h[0].q.split('。').slice(0,-1).join('。')+'。'+ans(0),'相手が視線を落とす。「本当は、怖かった」',last],
+      scene:[h[0].q.split('。').slice(0,-1).join('。')+'。'+ans(0),ans(1),'相手が視線を落とす。「本当は、怖かった」',last],
       open:'翌日、今度は相手が守る側に回ったら？'};
   }
   function seedExport(data){
     if(!data.seed&&!data.accepted)return [];
     const f=filled(data.seed?.facts),result=[];
-    if(data.seed?.idea)result.push('原案\n'+data.seed.idea);
+    if(data.seed?.idea)result.push('キャラクターのイメージ\n'+data.seed.idea);
     for(const [k,v] of Object.entries(f))result.push((data.seed.parsed[k]?'資料からAI整理':'作者の設定')+'｜'+profileLabels[k]+'：'+v);
     for(const [k,v] of Object.entries(data.accepted||{}))result.push('採用した設定｜'+profileLabels[k]+'：'+v);
     return result;
@@ -199,7 +294,7 @@
     const p=state.portrait;
     $('review').hidden=!p;if(!p)return;
     const facts=$('facts');facts.replaceChildren();
-    if(state.seed?.idea)facts.append(element('h3','原案'),element('p',state.seed.idea));
+    if(state.seed?.idea)facts.append(element('h3','キャラクターのイメージ'),element('p',state.seed.idea));
     for(const parsed of [false,true]){
       const rows=Object.entries(filled(state.seed?.facts)).filter(([k])=>!!state.seed.parsed[k]===parsed);
       if(rows.length)facts.append(element('h3',parsed?'資料からAI整理':'作者の設定'),element('p',lines(Object.fromEntries(rows))));
@@ -248,7 +343,7 @@
   $('refreshStory').onclick=()=>reviewCall('rewrite');
   async function reviewCall(action,field){
     if(workingReview||painting||busy)return;
-    if(action==='rewrite'&&!confirm('今の人物シートと3コマの脚本を更新します。編集した脚本も置き換わります。続けますか？'))return;
+    if(action==='rewrite'&&!confirm('今の人物シートと4コマの脚本を更新します。編集した脚本も置き換わります。続けますか？'))return;
     const s=state.seed||{...blankSeed(),mode:'zero'};
     const facts=fixedFacts();
     if(action==='fill')for(const [k,v] of Object.entries(state.ideas||{}))if(v.value.trim())facts[k]=v.value;
@@ -261,8 +356,8 @@
       const reply=await storyCall(action,s,state.history,{facts,field,previous:state.ideas?.[field]?.value});
       activeController.signal.throwIfAborted();
       if(action==='rewrite'){
-        const {look,fine,dialogue,artId}=state.portrait;
-        state.portrait={...reply,look,fine,dialogue,artId};state.needsRewrite=false;
+        const {look,dialogue,artId}=state.portrait;
+        state.portrait={...reply,look,dialogue,artId};state.needsRewrite=false;
       }else state.ideas={...state.ideas,...reply.ideas};
       save();info('reviewStatus',action==='rewrite'?'更新しました。作画済みの画像は前のままです。':'補完案を更新しました。内容を直接修正して採用できます。');
     }catch(e){info('reviewStatus',e.message,true);}
