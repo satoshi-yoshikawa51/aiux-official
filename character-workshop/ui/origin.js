@@ -344,6 +344,7 @@
   $('fillSeed').onclick=()=>reviewCall('fill');
   $('refreshStory').onclick=()=>reviewCall('rewrite');
   $('rescript').onclick=()=>reviewCall('script');
+  $('rescriptBelow').onclick=()=>{$('frame1').scrollIntoView({block:'center',behavior:'instant'});reviewCall('script');};
   async function reviewCall(action,field){
     if(workingReview||painting||busy)return;
     if(action==='rewrite'&&!confirm('今の人物シートと4コマの脚本を更新します。編集した脚本も置き換わります。続けますか？'))return;

@@ -46,7 +46,7 @@ export function comic(){
       <p class="small muted">起承転結の4コマを、縦に並べた1枚の画像にします。作画ごとにAPI利用料がかかります。</p>
       <div class="actions">${button('4コマを描く',{id:'draw',variant:'primary'})}${button('作画を中止',{id:'abortDraw',variant:'danger',hidden:true})}</div>
       <p class="status" role="status" id="drawStatus"></p>
-      <div id="comicOutput" hidden><img id="comicImage" alt="人物シートから作画した4コマ漫画"><div class="actions"><a class="btn" id="saveComic" download="キャラクター工房_4コマ.png">PNGを保存</a>${button('画像を削除',{id:'deleteComic',variant:'quiet'})}</div></div>
+      <div id="comicOutput" hidden><img id="comicImage" alt="人物シートから作画した4コマ漫画"><div class="actions"><a class="btn" id="saveComic" download="キャラクター工房_4コマ.png">PNGを保存</a>${button('同じ脚本でもう一度描く',{id:'drawAgain'})}${button('AIに別の脚本を書いてもらう',{id:'rescriptBelow'})}${button('画像を削除',{id:'deleteComic',variant:'quiet'})}</div><p class="small muted">絵だけ変えたいときは「同じ脚本でもう一度描く」。話そのものを変えたいときは「AIに別の脚本を書いてもらう」を押し、新しい脚本で描き直します。脚本は上の4つの欄で、手で直すこともできます。</p></div>
     </div>
   </section>`;
 }

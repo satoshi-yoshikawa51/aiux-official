@@ -264,13 +264,14 @@
     finally{mediaBusy=false;}
   };
   $('abortDraw').onclick=()=>requestArt?.abort('cancel');
+  $('drawAgain').onclick=()=>{$('draw').scrollIntoView({block:'center',behavior:'instant'});$('draw').click();};
   $('draw').onclick=async()=>{
     if(painting||workingReview||!currentPerson)return;
     updateScript();
     const p=currentPerson;
     if(p.scene.some(t=>!t.trim()))return info('drawStatus','4コマすべての脚本を入力してください。',true);
     if(output&&!confirm('作画に成功すると、表示中の画像が置き換わります。再生成しますか？'))return;
-    const lock=[...panels,...['look','dialogue','draw','pickModel','clearModel','deleteComic','revise','reset'].map($)];
+    const lock=[...panels,...['look','dialogue','draw','drawAgain','rescript','rescriptBelow','pickModel','clearModel','deleteComic','revise','reset'].map($)];
     lock.forEach(el=>el.disabled=true);
     $('abortDraw').hidden=false;painting=true;requestArt=new AbortController();
     info('drawStatus','4コマを作画しています。このページを開いたままお待ちください。');
