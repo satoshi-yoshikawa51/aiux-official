@@ -126,15 +126,22 @@ async function storyRequest(request,env,json){
   if(!spec)return json({error:'入力内容と回答の件数を確認してください。'},400);
   if(!env.OPENAI_API_KEY)return json({error:'AI未接続です。入力は保存されています。'},503);
   const input=[{role:'user',content:[{type:'input_text',text:JSON.stringify(spec.input)},...d.images.map(image_url=>({type:'input_image',image_url}))]}];
-  try{
+  // A slow or malformed reply is tried once more before the author sees an error. Only the reason is logged, never the content.
+  // Sheets and uploaded pages are slow by nature: they keep the long limit and are not repeated.
+  const long=d.images.length||!!spec.schema.properties.scene;
+  for(let attempt=0;;attempt++)try{
     const response=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{Authorization:'Bearer '+env.OPENAI_API_KEY,'Content-Type':'application/json'},
-      signal:AbortSignal.timeout(80000),body:JSON.stringify({model:env.OPENAI_MODEL||'gpt-4.1-mini',store:false,instructions:spec.prompt,input,
+      signal:AbortSignal.timeout(long?80000:45000),body:JSON.stringify({model:env.OPENAI_MODEL||'gpt-4.1-mini',store:false,instructions:spec.prompt,input,
       max_output_tokens:spec.schema.properties.scene?6000:3200,text:{format:{type:'json_schema',name:'story',strict:true,schema:spec.schema}}})});
     const data=await response.json();
+    if(!response.ok)console.error('story '+d.action+' refused: '+response.status+' '+(data.error?.code||''));
     if(!response.ok)return json({error:data.error?.code==='insufficient_quota'?'APIの利用残高または上限を確認してください。':response.status===401?'APIキーを認証できません。':response.status===429?'AIが混雑しています。少し待って再試行してください。':'AIが処理を完了できませんでした。入力は残っています。'},503);
-    if(data.status!=='completed')throw Error();
+    if(data.status!=='completed')throw Error('status '+data.status+' '+(data.incomplete_details?.reason||''));
     const reply=JSON.parse(data.output.flatMap(x=>x.content||[]).find(c=>c.type==='output_text').text);
-    if(!checkStory(reply,spec))throw Error();
+    if(!checkStory(reply,spec))throw Error('shape');
     return json(reply);
-  }catch{return json({error:'AIの応答を読み取れませんでした。入力を残したまま再試行できます。'},502);}
+  }catch(e){
+    console.error('story '+d.action+' failed: '+(e?.name==='TimeoutError'?'timeout':e?.message||'unknown'));
+    if(attempt||long)return json({error:'AIの応答を読み取れませんでした。入力を残したまま再試行できます。'},502);
+  }
 }

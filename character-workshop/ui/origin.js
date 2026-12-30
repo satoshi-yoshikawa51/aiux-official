@@ -220,7 +220,9 @@
       !confirm('最初から質問をやり直します。これまでの回答と人物シートを置き換えますか？'))return;
     activeController=new AbortController();
     $('seedInputs').disabled=true;$('cancelSeed').hidden=false;$('localSeed').hidden=true;
-    seedMessage(parse?'資料から明示された設定を整理しています…':'最初の場面を考えています…');
+    seedMessage(parse?'資料から明示された設定を整理しています…':'最初の場面を考えています…（1分ほどかかることがあります）');
+    // Never wait forever: the server gives up first, this is the backstop.
+    const starting=activeController,limit=setTimeout(()=>starting.abort('timeout'),110000);
     try{
       const s=guided?structuredClone(draft):{...blankSeed(),mode:'zero'};
       s.facts=filled(s.facts);
@@ -253,8 +255,8 @@
       state={...fresh(),book:state.book,setup:null,seed:s,started:true,guided,previousArt:oldArt,offline:guided&&!online,
         question:item?.question||first,options:item?.options||opening,ai:!!online,topic:item?.topic,total:item?.total||10};
       info('reviewStatus','');notice='';failed=false;save();render();focusStep();
-    }catch(e){seedMessage(e.message,true);$('localSeed').hidden=parse||local;}
-    finally{activeController=null;$('seedInputs').disabled=false;$('cancelSeed').hidden=true;}
+    }catch(e){seedMessage(starting.signal.reason==='timeout'?'AIの応答に時間がかかりすぎました。もう一度「質問を始める」を押してください。':e.message,true);$('localSeed').hidden=parse||local;}
+    finally{clearTimeout(limit);activeController=null;$('seedInputs').disabled=false;$('cancelSeed').hidden=true;}
   }
   function localScene(s,h,total){
     const n=h.length, who=s.facts.name||s.facts.job||'この人';
