@@ -14,7 +14,7 @@ const probePrompt='今の人物がその世界で出会いそうな、絵に描�
 const angles=[
   [1,'欲しいもの','欲しいものが目の前にあり、手を伸ばせば届く。何を、どこまでして取りに行くか'],
   [7,'守るもの','大事なものと引き換えに、得になる話を持ちかけられる。何を手放さないか'],
-  [2,'恐れ','避けてきたことに、逃げ道のない形で向き合わされる。何から目をそらすか'],
+  [2,'恐れ','誰にでもある怖さ（痛み、孤立、失敗、責任、別れ）が目の前に来る。何から目をそらし、どう身を守るか'],
   [8,'力関係','逆らえない相手に理不尽を言われる、または自分より弱い相手が従ってくる。上と下で態度がどう変わるか'],
   [3,'一線','やれば得をするが、誰かが傷つく。どこまでならやり、どこで止まるか'],
   [10,'見られ方','人前で褒められる、または誤解されて悪く言われる。どう見られたいか'],
@@ -34,6 +34,8 @@ function angleOf(n,total){
   return '今回の焦点は「'+a[1]+'」：'+a[2]+'。'+(n>picked.length?'この焦点は二度目。前回とは逆の条件に置く。':'')+'topicはこの焦点に沿った短い名前にする。';
 }
 const revisitAngles=['いつもと違う相手との場面で','何かを失う代わりに何かを得る場面で','誰も見ていない場面で','これまでと逆の立場に置かれる場面で','急がされて考える間のない場面で','親しい相手に頼まれる場面で','人前で試される場面で'];
+// The seed's loudest hook (a secret, a gift, a grudge) otherwise becomes the incident of every question.
+const hookRule='原案でいちばん目立つ設定（秘密・正体・特技・因縁など）を、問いの出来事にしない。その設定が疑われる・暴かれる・試される・話題にされる場面は、第1問で一度使えば足りる。今回は、同じ世界で同じ立場にいる、その設定を持たない人にも同じように起こる出来事（仕事、仲間、上役、金、食事、勝ち負け、頼まれごと、見知らぬ他人など）を起こす。その設定は消さず、答えの選択肢の中で人物の振る舞いににじむ程度にとどめる。';
 const varyRule='これまでの問い（answersの各q）と、相手・場所・起きる出来事の種類・問いの結び方を重ねない。同じ主題を言い換えて聞き直さない。これまでの回答は、矛盾を避け、人物らしい具体を選ぶためだけに使い、直前の答えの続きを聞かない。';
 const finishPrompt='採用済みの設定と回答をもとに人物像を提示。各120字以内。portrait:人物の本質と具体的回答2件の根拠。publicFace:表の顔、privateFace:裏の顔、belief:自己像と実際の差、desire:欲求と代償、fear:恐れと防衛、ethics:倫理、bonds:関係性、roots:生い立ちの意味、contrast:矛盾や例外、principle:条件別の行動、voice:口調と仕草、appeal:読者を惹きつける瞬間、change:変化の可能性、open:次に描く問い。未確定の補完候補を事実として混ぜない。scene:'+sceneRule+'原案の時代・舞台を守り、作者が回答で選んだ具体的な行動と台詞を生かす。';
 const revisitPrompt={
@@ -79,7 +81,7 @@ function storySpec(d){
       sections.total={type:'integer',minimum:8,maximum:16};
       prompt+='totalに原案の具体性から必要な質問の総数を決める。詳しいほど8〜10、断片的なら12〜16問が目安。最初は、原案の個性が出る小さな事件を起こし、初動を問う。';
     }else if(focus)prompt+=revisitPrompt[focus.kind][0]+varyRule+'今回は全'+d.total+'問の第'+(added+1)+'問。'+(added===d.total-1?'最後は、今回分かったことが行動に出る一手を問う。':'今回は'+revisitAngles[added%revisitAngles.length]+'問う。');
-    else prompt+=varyRule+'全'+d.total+'問の第'+(n+1)+'問。'+(n===d.total-1?'冒頭の場面に戻り、意外な一面や一貫性が見える最後の一手を問う。':angleOf(n,d.total));
+    else prompt+=varyRule+'全'+d.total+'問の第'+(n+1)+'問。'+(n===d.total-1?'冒頭の場面に戻り、意外な一面や一貫性が見える最後の一手を問う。':hookRule+angleOf(n,d.total));
   }
   if(act==='finish'||act==='rewrite'){
     Object.assign(sections,storySheet,{scene:textList(4)});prompt+=d.mode==='zero'&&!focus?editorPrompt(true,n):finishPrompt+(focus?revisitPrompt[focus.kind][1]:'');
