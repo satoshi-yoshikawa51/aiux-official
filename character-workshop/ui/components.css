@@ -58,11 +58,6 @@
 .kazue-stage canvas:focus-visible{outline:2px solid var(--color-focus);outline-offset:-3px}
 .kazue-poster{pointer-events:none;left:auto;width:58.8%}
 .is-live .kazue-poster{display:none}
-.kazue-controls{position:absolute;bottom:var(--space-4);right:var(--space-4);display:flex;gap:var(--space-1)}
-.kazue-controls button{display:grid;place-items:center;border:1px solid var(--holo-line);border-radius:var(--radius-md);background:var(--holo-control);color:var(--color-accent-ink);width:var(--control-height);height:var(--control-height)}
-.kazue-controls button:is(:hover,:focus-visible){color:var(--color-on-accent);background:var(--color-accent-soft);border-color:var(--color-focus)}
-.kazue-controls :is(.close-icon,.play-icon),.kazue-controls .play .stop-icon,.full-art .open-icon{display:none}
-.kazue-controls .play .play-icon,.full-art .close-icon{display:block}
 .full-art{width:min(96vw,110dvh);height:94dvh;max-width:none;max-height:none;padding:0;border:1px solid var(--holo-line);background:var(--holo-ink);color:var(--color-ink)}
 .full-art::backdrop{background:rgb(0 0 0 / 85%)}
 .full-art canvas{mask-image:none;touch-action:none}
@@ -75,8 +70,6 @@
   .cover-copy .eyebrow:before{display:none}
   .cover-copy h1{font-size:min(7.15vw,2.25rem)}
   .kazue-slot{margin:0;height:clamp(218px,69vw,306px)}
-  .kazue-controls{bottom:var(--space-2);right:var(--space-2)}
-  .kazue-slot .kazue-controls{flex-direction:column}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before{animation:none!important;transition:none!important}}
 
