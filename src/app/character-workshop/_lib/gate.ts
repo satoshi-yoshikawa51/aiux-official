@@ -42,7 +42,7 @@ function notes(cfg: Config): string {
 </ul>
 <h2>1日に使える回数</h2>
 <table><tbody>
-  <tr><th>AIとのやり取り（質問・人物シート・画風の分析）</th><td>${text.userDay}回まで</td></tr>
+  <tr><th>AIとのやり取り（質問・人物シート）</th><td>${text.userDay}回まで</td></tr>
   <tr><th>作画（4コマ1ページ）</th><td>${image.userDay}回まで</td></tr>
   <tr><th>保存できるキャラ</th><td>${cfg.limits.characters}人まで</td></tr>
 </tbody></table>

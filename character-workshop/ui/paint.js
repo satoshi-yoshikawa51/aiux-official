@@ -28,8 +28,22 @@
   function summary(){
     $('styleSummary').textContent=(styles.hand?'手描き優先 ・ ':'')+'画風の参考画像 '+refsOf(styles).length+'枚';
   }
-  const ready=record('styles').then(saved=>{if(saved)styles=saved;}).catch(()=>{dbError=true;}).then(summary);
-  const settingsMode=()=>location.hash==='#style';
+  // On the host, one owner decides the style for everyone: "1" may edit and publish it, "0" never sees it.
+  const owner=document.body.dataset.owner;
+  const published=s=>({hand:s.hand,...Object.fromEntries(keys.map(key=>[key,{...rulesOf(s,key),...(s[key].refs[s[key].pick]?{image:s[key].refs[s[key].pick]}:{})}]))});
+  async function sharedStyle(){
+    const res=await fetch('./style',{cache:'no-store'});
+    if(!res.ok)throw Error();
+    const s=await res.json();
+    return {hand:s.hand,...Object.fromEntries(keys.map(key=>[key,{notes:s[key].notes,touch:s[key].touch,refs:s[key].image?[s[key].image]:[],pick:0}]))};
+  }
+  const ready=record('styles').then(async saved=>{
+    if(saved)styles=saved;
+    // A new device starts from what is currently published.
+    else if(owner==='1')styles=await sharedStyle().catch(()=>styles);
+  }).catch(()=>{dbError=true;}).then(summary);
+  if(owner==='1')$('paintScope').textContent='保存すると、この工房を使う全員の作画に反映されます';
+  const settingsMode=()=>location.hash==='#style'&&owner!=='0';
   async function switchView(){
     const active=settingsMode();
     if(active&&!$('main').hidden)pageY=scrollY;
@@ -92,7 +106,12 @@
     $('savePaint').disabled=true;
     try{
       const next=structuredClone(draftStyle);
-      await record('styles',next);styles=next;summary();leave();
+      await record('styles',next);styles=next;summary();
+      if(owner==='1'){
+        const res=await fetch('./style',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(published(next))});
+        if(!res.ok)throw Error((await res.json().catch(()=>({}))).error||'全員への反映に失敗しました。もう一度保存してください。');
+      }
+      leave();
     }catch(e){info('paintStatus',e.message,true);}
     finally{$('savePaint').disabled=false;}
   };
@@ -256,7 +275,7 @@
     $('abortDraw').hidden=false;painting=true;requestArt=new AbortController();
     info('drawStatus','4コマを作画しています。このページを開いたままお待ちください。');
     try{
-      const refs=refsOf(styles);if(model)refs.unshift({key:'model',image:model});
+      const refs=owner?[]:refsOf(styles);if(model)refs.unshift({key:'model',image:model});
       const data={scene:p.scene,look:p.look,dialogue:p.dialogue,hand:styles.hand,
         profile:storyContext(),portrait:p.portrait,voice:p.voice,refs,styles:Object.fromEntries(keys.map(key=>[key,rulesOf(styles,key)]))};
       const {png}=await artPost('./paint',data,requestArt);

@@ -26,7 +26,7 @@ export function palette(){
       </div>
     </article></div>
     <p class="status" role="status" id="paintStatus"></p>
-    <div class="actions actions--end"><span class="small muted">画風と画像はこのブラウザに保存</span>${button('キャンセル',{id:'leavePaint',variant:'quiet'})}${button('保存して戻る',{id:'savePaint',variant:'primary'})}</div>
+    <div class="actions actions--end"><span class="small muted" id="paintScope">画風と画像はこのブラウザに保存</span>${button('キャンセル',{id:'leavePaint',variant:'quiet'})}${button('保存して戻る',{id:'savePaint',variant:'primary'})}</div>
     <dialog class="full-art" id="refZoom"><img alt="参考画像の拡大表示" id="zoomImage"><form method="dialog"><button aria-label="閉じる">×</button></form></dialog>
   </section>`;
 }

@@ -14,10 +14,11 @@ const designPage=designSystemPage(css,turntable);
 import {kazuePoster,modelScript} from './kazue-assets.mjs';
 const worker=labels+readFileSync('worker/shelf.js','utf8')+'\n'+readFileSync('worker/story.js','utf8')+'\n'+readFileSync('worker/images.js','utf8')+'\n'+readFileSync('worker/editor.js','utf8')+'\n'+readFileSync('worker/index.js','utf8').replace('/* UI_PAGES */','const kazuePoster='+JSON.stringify(kazuePoster)+';\nconst modelScript='+JSON.stringify(modelScript)+';\nconst page='+JSON.stringify(page)+';\nconst designPage='+JSON.stringify(designPage)+';');
 mkdirSync('dist/server',{recursive:true});
-writeFileSync('dist/server/index.js',worker+'\nexport const gateHtml='+JSON.stringify(gatePage(css,turntable))+';\n');
+writeFileSync('dist/server/index.js',worker+'\nexport const gateHtml='+JSON.stringify(gatePage(css,turntable))+';\nexport const defaultStyle='+JSON.stringify({hand:true,...Object.fromEntries(Object.entries(roles).map(([k,r])=>[k,{notes:r[2],touch:r[3]}]))})+';\n');
 // Types for a TypeScript host. Generated with the module; do not edit.
 writeFileSync('dist/server/index.d.ts',`export interface WorkshopEnv{basePath?:string;authorize?:(request:Request)=>string|null|Promise<string|null>;reserve?:(input:{user:string;route:string})=>boolean|Promise<boolean>;BUCKET?:unknown;OPENAI_API_KEY?:string;OPENAI_MODEL?:string;OPENAI_IMAGE_MODEL?:string}
 declare const workshop:{fetch(request:Request,env:WorkshopEnv):Promise<Response>};
 export default workshop;
 export const gateHtml:string;
+export const defaultStyle:{hand:boolean;common:{notes:string;touch:string};character:{notes:string;touch:string};background:{notes:string;touch:string}};
 `);

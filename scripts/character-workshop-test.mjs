@@ -22,6 +22,7 @@ const port = Number(process.env.CW_TEST_PORT ?? 3217);
 const origin = `http://localhost:${port}`;
 const base = origin + "/character-workshop";
 const log = join(mkdtempSync(join(tmpdir(), "cw-test-")), "openai.log");
+const lastSent = () => (existsSync(log) ? readFileSync(log, "utf8").trim().split("\n").at(-1) : "");
 const sent = () => (existsSync(log) ? readFileSync(log, "utf8").trim().split("\n").filter(Boolean).length : 0);
 
 const CODE_A = "test-code-alpha-0001";
@@ -217,6 +218,25 @@ try {
   assert.equal((await get("/design-system", { Cookie: admin.cookie })).status, 200);
   assert.equal((await get("/design-system", { Cookie: a.cookie })).status, 404);
   assert((await (await get("/about", { Cookie: a.cookie })).text()).includes("あと 0回"));
+
+  /* —— 画風は運営者が決め、全員に当たる —— */
+  const jpeg = "data:image/jpeg;base64,/9j/" + "A".repeat(400);
+  const look = { hand: false, common: { notes: "白を広く", touch: "細い線", image: jpeg }, character: { notes: "目を大きく", touch: "かすれ" }, background: { notes: "省略", touch: "揺れ" } };
+  const setStyle = (who, body = look) => who.call("/style", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  assert(a.html.includes('<body data-owner="0">') && admin.html.includes('<body data-owner="1">'));
+  assert.deepEqual(await (await b.call("/style")).json(), { hand: true, refs: 0 }); // 決める前は初期値
+  assert.equal((await setStyle(a)).status, 404);
+  assert.equal((await a.call("/analyze-style", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" })).status, 404);
+  assert.equal((await setStyle(admin, { ...look, common: { notes: "x", touch: "y", image: "https://example.com/a.jpg" } })).status, 400);
+  assert.equal((await setStyle(admin)).status, 200);
+  assert.deepEqual(await (await b.call("/style")).json(), { hand: false, refs: 1 }); // 参考画像そのものは渡さない
+  assert.equal((await (await admin.call("/style")).json()).common.image, jpeg);
+  // 運営者自身の作画で確かめる：画面が何を送っても、決めた画風（参考画像つき）に差し替わる
+  const before = sent();
+  assert.equal((await paint(admin, { ...settings, refs: [{ key: "common", image: "data:image/jpeg;base64,/9j/" + "B".repeat(400) }] })).status, 200);
+  assert.equal(sent(), before + 1);
+  assert(lastSent().includes("/images/edits"));
+  console.log("Passed: 画風を決められるのは運営者だけ。決めた画風は、だれの作画にもサーバー側で当たる。");
   console.log("Passed: 作画は1人1日2回で止まり、超えた分はOpenAIへ送られない。5.6MBの作画結果を切って受け取れる。接続確認とデザインガイドは運営者だけ。");
 
   /* —— 消す・出る —— */

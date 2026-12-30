@@ -27,6 +27,7 @@ import {
   clearCookie, ipKey, isAdmin, newAnonymousUid, readSession, scopeOf, sessionCookie, uidFromCode,
 } from "../_lib/session";
 import { eraseAll, shelf } from "../_lib/shelf";
+import { STYLE_ROLES, applyStyle, parseStyle, readStyle, writeStyle } from "../_lib/style";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -93,7 +94,10 @@ async function workshopPage(res: Response, uid: string, admin: boolean): Promise
   const tag = `<script>(()=>{const f=window.fetch.bind(window),s=${JSON.stringify(scope)};window.fetch=(u,o={})=>f(u,{...o,headers:{...(o.headers||{}),'X-Workshop-Scope':s}});})()</script>`;
   // 「接続を確認」は運営者だけの道具
   const hide = admin ? "" : "<style>.art-row:has(#checkKey){display:none}</style>";
-  const html = (await res.text()).replace("</head>", () => `${hide}${tag}</head>`);
+  // 画風設定は運営者だけ。画面はこの印を見て、入口を出すかどうかを決める（守るのはサーバー側）
+  const html = (await res.text())
+    .replace("</head>", () => `${hide}${tag}</head>`)
+    .replace("<body>", () => `<body data-owner="${admin ? 1 : 0}">`);
   const headers = new Headers(res.headers);
   headers.set("X-Robots-Tag", "noindex");
   // フッターのログアウトはフォーム送信。no-referrer のままだと Origin が "null" になる
@@ -222,10 +226,45 @@ async function handle(request: Request): Promise<Response> {
     if (!admin) return fail("ページが見つかりません。", 404);
     return toKit(request, cfg, uid, true);
   }
+
+  /* —— 全員共通の画風（決めるのは運営者だけ） —— */
+  if (rel === "/style") {
+    if (!sameAccount) return stale();
+    const store = objects();
+    if (method === "GET") {
+      const style = await readStyle(store);
+      // 運営者以外には、参考画像そのものは渡さない
+      if (!admin) return Response.json({ hand: style.hand, refs: STYLE_ROLES.filter((k) => style[k].image).length }, { headers: NO_STORE });
+      return Response.json(style, { headers: NO_STORE });
+    }
+    if (!admin) return fail("ページが見つかりません。", 404);
+    if (method !== "PUT") return fail("PUTが必要です。", 405);
+    if (!sameOrigin) return fail("画面を開き直してください。", 403);
+    if (!store) return fail("保存先に接続できません。", 503);
+    const raw = await request.text();
+    if (raw.length > 3_600_000) return fail("参考画像が大きすぎます。", 413);
+    let style = null;
+    try { style = parseStyle(JSON.parse(raw)); } catch { /* 下で断る */ }
+    if (!style) return fail("画風の内容を確認してください。", 400);
+    await writeStyle(store, style);
+    return Response.json({ saved: true }, { headers: NO_STORE });
+  }
+  // 画風の分析は、画風設定の中の道具
+  if (rel === "/analyze-style" && !admin) return fail("ページが見つかりません。", 404);
   if (!GENERATION.includes(rel)) return fail("ページが見つかりません。", 404);
   if (method !== "POST") return fail("POSTが必要です。", 405);
   if (!sameOrigin) return fail("画面を開き直してください。", 403);
   if (!sameAccount) return stale();
+
+  // 作画は、送られてきた画風を使わず、運営者が決めた共通の画風に差し替えてから渡す
+  if (rel === "/paint") {
+    const raw = await request.text();
+    let body = raw;
+    try { body = JSON.stringify(applyStyle(JSON.parse(raw), await readStyle(objects()))); } catch { /* 読めない入力はキットが断る */ }
+    const headers = new Headers(request.headers);
+    headers.delete("content-length");
+    request = new Request(request.url, { method: "POST", headers, body });
+  }
 
   /* —— 生成（OpenAIへ送る） —— */
   // キーが無い／止めている間は、キットが「未接続」として入力の検証だけして返す
