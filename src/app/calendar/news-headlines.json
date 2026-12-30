@@ -1,14 +1,108 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-29T03:58:00.227Z",
+  "updatedAt": "2026-12-30T02:10:45.592Z",
   "items": [
     {
-      "title": "iPhoneの脆弱性修正が1年で倍増 AI時代に「あとでアップデート」は危険か",
-      "url": "https://ascii.jp/elem/000/004/465/4465006/?rss",
+      "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-30T00:00:20.000Z",
+      "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/30/2000004478/10016218/2048"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "date": "2026-12-29T16:05:00.000Z",
+      "titleJa": "NVIDIAが2023年以降に投じた最大級のスタートアップ投資――AIラボからロボットまで",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-29T13:00:00.000Z",
+      "titleJa": "Claudeのオフィススイートは、職場の\"スロップ化\"へ向かう必然の一歩",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=2.5956566701138%2C0%2C94.808686659772%2C100&w=1200"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-29T11:11:29.000Z",
+      "titleJa": "Anthropic、ユーザーのデバイスを密かにスキャンしていたClaudeの機能を削除",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI（公式）",
+      "lang": "en",
+      "date": "2026-12-29T15:00:00.000Z",
+      "titleJa": "2026年の主要発表60選",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.width-1300.png"
+    },
+    {
+      "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-29T23:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/business/articles/2612/30/cover_news001.jpg"
+    },
+    {
+      "title": "設定や障害対応もAI 8割の事業者網が自律化",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700001/",
+      "source": "日経クロステック",
+      "lang": "ja",
+      "date": "2026-12-29T22:00:00.000Z",
+      "image": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700001/topm.jpg?20220512"
+    },
+    {
+      "title": "OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能",
+      "url": "https://japan.cnet.com/article/35257138/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-29T21:51:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/30/262e4fd1489e85ef86de4446fd518849/large.jpg"
+    },
+    {
+      "title": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出",
+      "url": "https://japan.cnet.com/article/35257137/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-29T21:49:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/30/a22be048b8a39dc350122cc3dc636ec2/large.jpg"
+    },
+    {
+      "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
+      "source": "日本経済新聞",
+      "lang": "ja",
+      "kind": "buzz",
+      "count": 128,
+      "date": "2026-12-29T16:55:56.000Z",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101651029122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.94&fp-y=0.67&h=630&w=1200&s=ad4eae70e9ed6a8c10182b80ffe0dbd4"
+    },
+    {
+      "title": "障害福祉現場向けDXアプリ「AI支援さん」、過去の支援記録を横断検索して回答する「ナラティブAI機能（AI相談・利用者情報検索）」を提供開始",
+      "url": "https://ascii.jp/elem/000/004/465/4465141/?rss",
       "source": "ASCII.jp",
       "lang": "ja",
-      "date": "2026-12-29T03:00:00.000Z",
-      "image": "https://ascii.jp/img/2026/12/28/4572546/xl/e5669a5b54677e7d.jpg?20200122"
+      "date": "2026-12-29T13:00:00.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
+    },
+    {
+      "title": "A Lab、AIエージェントの実行・統制を担う「J Claw」と、AIエージェントによる業務運営プラットフォーム「J Claw Studio」を提供開始",
+      "url": "https://ascii.jp/elem/000/004/465/4465142/?rss",
+      "source": "ASCII.jp",
+      "lang": "ja",
+      "date": "2026-12-29T12:00:27.000Z",
+      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
     },
     {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -16,61 +110,8 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-28T20:33:01.000Z",
-      "titleJa": "OpenAIにロードマップを奪われたとき——2027年のAI起業家への5つの教訓",
+      "titleJa": "OpenAIが自社のロードマップを先回りで実装したら――2027年のAI起業家への5つの教訓",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-28T15:13:10.000Z",
-      "titleJa": "トランプ氏、AI輸出規制強化法案への署名を拒否",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "264億パラメーターのAI、MacBook Airで動作する約4.8GBに圧縮、個人利用は無料",
-      "url": "https://japan.cnet.com/article/35257079/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-28T03:33:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/28/51e61ae7dc4e989733d68de15f63137c/large.jpg"
-    },
-    {
-      "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-28T02:00:00.000Z",
-      "image": "https://image.itmedia.co.jp/mn/articles/2612/28/cover_news031.jpg"
-    },
-    {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "source": "Google AI（公式）",
-      "lang": "en",
-      "date": "2026-12-28T16:00:00.000Z",
-      "titleJa": "Searchを使って2027年の目標をやり遂げる6つの方法",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.width-1300.png"
-    },
-    {
-      "title": "脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog",
-      "url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
-      "source": "product.st.inc",
-      "lang": "ja",
-      "kind": "buzz",
-      "count": 36,
-      "date": "2026-12-28T10:29:56.000Z",
-      "image": "https://cdn.image.st-hatena.com/image/scale/4e71f452577156b710bf19c9b10793be0557da20/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fstores-tech%2F20261228%2F20261228175346.png"
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "date": "2026-12-28T13:00:38.000Z",
-      "titleJa": "2026年、AIがセキュリティを永遠に変えた年に",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
     },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -78,49 +119,8 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-27T19:32:22.000Z",
-      "titleJa": "Google、Geminiが暗号技術を弱体化させるのを防ぐガードレールを追加と発表",
+      "titleJa": "Google、Geminiが暗号を弱体化させるのを防ぐガードレールを追加と発表",
       "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
-    },
-    {
-      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-27T23:00:00.000Z",
-      "image": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news105.jpg"
-    },
-    {
-      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-27T23:00:00.000Z",
-      "image": "https://image.itmedia.co.jp/ait/articles/2612/28/cover_news019.jpg"
-    },
-    {
-      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-27T22:58:56.000Z",
-      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004449/10016108/2048"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-26T18:25:12.000Z",
-      "titleJa": "AIチャットボット、ユーザーに反論されると安全な医療アドバイスを撤回 研究で判明",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
-    },
-    {
-      "title": "台湾TSMCの世界シェアが75%に拡大 半導体受託製造 AI需要で一極集中",
-      "url": "https://japan.cnet.com/article/35257057/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-26T12:11:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/26/1e98e9de06a6de23bd600b79c7d8e66b/large.jpg"
     }
   ]
 }
