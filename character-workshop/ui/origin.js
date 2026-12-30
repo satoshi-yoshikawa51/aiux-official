@@ -1,7 +1,9 @@
   const fieldNames=Object.keys(profileLabels);
   const blankSeed=()=>({mode:'seed',idea:'',facts:{},parsed:{},files:[],context:''});
   const isSetup=()=>!!state.setup;
-  const filled=o=>Object.fromEntries(Object.entries(o||{}).filter(([,v])=>v.trim()));
+  // "Undecided" typed into a field counts as empty, so the AI proposes it from the answers.
+  const undecided=v=>/^(未定|未設定|未決定|未確定|(まだ)?(決めて|決まって|考えて)(い)?ない|考え中|検討中|(わ|分)からない|(あと|後)で(決める|考える)?|おまかせ|お任せ|tbd|[?？]+)[。.]?$/i.test(v.trim());
+  const filled=o=>Object.fromEntries(Object.entries(o||{}).filter(([,v])=>v.trim()&&!undecided(v)));
   const typed=s=>s.idea.trim()||Object.keys(filled(s.facts)).length||s.files.length;
   // A finished character reopened for more questions: its own data, the kind of pass and what to look at.
   const revisitSetup=data=>({...blankSeed(),mode:'saved',kind:'deepen',focus:'',idea:data.seed?.idea||'',facts:fixedFacts(data)});
@@ -301,6 +303,7 @@
       const rows=Object.entries(filled(state.seed?.facts)).filter(([k])=>!!state.seed.parsed[k]===parsed);
       if(rows.length)facts.append(element('h3',parsed?'資料からAI整理':'作者の設定'),element('p',lines(Object.fromEntries(rows))));
     }
+    if(state.seed)state.seed.facts=filled(state.seed.facts);
     const grid=$('proposalGrid');grid.replaceChildren();
     const candidates=Object.entries(state.ideas||{}).filter(([k])=>!state.seed?.facts[k]);
     const missing=fieldNames.filter(k=>k!=='fixed'&&!state.seed?.facts[k]&&!state.ideas?.[k]);
@@ -317,6 +320,7 @@
       input.value=accepted||proposal.value;input.readOnly=!!accepted;input.id='proposal-'+k;
       input.setAttribute('aria-label',profileLabels[k]+'の候補');
       label.append(badge,input);
+      if(proposal.reason&&!accepted){const why=element('span','根拠：'+proposal.reason);why.className='small muted';label.append(why);}
       const actions=element('div','');actions.className='actions';
       const action=(txt,fn,primary=false)=>{
         const b=element('button',txt);b.className=primary?'btn btn--primary':'btn btn--quiet';b.type='button';

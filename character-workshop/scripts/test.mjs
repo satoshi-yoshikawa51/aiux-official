@@ -137,7 +137,7 @@ globalThis.fetch=async (_,init)=>{
   const fields=last.text.format.schema.properties;
   const reply=Object.fromEntries(Object.keys(fields).map(k=>[k,'作例']));
   if(fields.extracted)reply.extracted=Object.fromEntries(Object.keys(fields.extracted.properties).map(k=>[k,k==='job'?'剣士':'']));
-  if(fields.ideas)reply.ideas=Object.fromEntries(Object.keys(fields.ideas.properties).map(k=>[k,{value:'別案',basis:'creative'}]));
+  if(fields.ideas)reply.ideas=Object.fromEntries(Object.keys(fields.ideas.properties).map(k=>[k,{reason:'黙って稽古した答えから',value:'別案',basis:'creative'}]));
   if(fields.options)Object.assign(reply,{where:'夜の橋',event:'浪人が行く手を塞いだ',ask:'どうする？',options:malformed?Array(8).fill('同じ'):options});
   if(fields.total)reply.total=8;
   if(fields.scene)reply.scene=['出会い','ためらい','急変','別れ'];
@@ -149,6 +149,11 @@ try{
   // The three parts come back joined into one plain question.
   assert.equal(started.question,'夜の橋。浪人が行く手を塞いだ。どうする？');assert(!('event' in started));assert(!('name' in started.extracted));
   assert.equal(last.input[0].content[1].image_url,image);
+  // "Undecided" in a field is an empty field: it is not sent as a fact, and the answers are used to propose it.
+  const vague=await story({...finished,action:'ask',history:archive.slice(0,3),facts:{...finished.facts,past:'未定'}});
+  assert.equal(vague.status,200);
+  const sentInput=JSON.parse(last.input[0].content[0].text);
+  assert(!('past' in sentInput.facts)&&sentInput.undecided.includes('生い立ち'));
   // A new strip only: needs the sheet and the previous script, returns four panels and nothing else.
   const rescript={...finished,action:'script',sheet:'本質：強がる',previous:['a','b','c','d']};
   assert.equal((await story({...rescript,sheet:''})).status,400);

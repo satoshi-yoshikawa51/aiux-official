@@ -35,8 +35,11 @@ const angles=[
   [14,'変化','これまでのやり方を変えれば、手に入るものがある。変わるか、変わらないか']
 ];
 // Question 1 is the opening incident and the last one returns to it; the angles fill the questions between.
-function angleOf(n,total){
+function angleOf(n,total,keys){
   const picked=angles.filter(a=>a[0]<=total-2);
+  // An undecided upbringing gets its own question even in a short interview.
+  const roots=angles.find(a=>a[1]==='根');
+  if(keys.includes('past')&&!picked.includes(roots))picked[picked.length-1]=roots;
   const a=picked[(n-1)%picked.length];
   return '今回の焦点は「'+a[1]+'」：'+a[2]+'。'+(n>picked.length?'この焦点は二度目。前回とは逆の条件に置く。':'')+'topicはこの焦点に沿った短い名前にする。';
 }
@@ -49,6 +52,8 @@ const revisitPrompt={
   deepen:['これは完成済みの人物の深掘り。revisit.requestは作者がもっと知りたい点、revisit.currentSheetは今の人物シート。answersの先頭revisit.answersBefore件は以前の回答、その後が今回の回答。requestの点について、まだ回答に表れていない面が見える場面を問う。既に分かっていることを聞き直さない。','今の人物シートを土台に、今回の回答で分かったことを加えて全項目を書き直す。requestと関係のない項目は大きく変えない。sceneは今回分かった面が結に表れる新しい4コマにする。'],
   revise:['これは完成済みの人物の修正。revisit.requestは作者が直したい点、revisit.currentSheetは今の人物シート。answersの先頭revisit.answersBefore件は以前の回答、その後が今回の回答。requestの点について、作者が本当はどうしたいのかが選択で分かる場面を問う。今のシートの記述を前提にせず、直したい方向を決めつけない。','requestの点は、作者の指定と今回の回答を最優先して書き直す。以前の回答や今のシートと食い違う部分は、新しい方に合わせる。requestと関係のない項目はできるだけ保つ。sceneは直した後の人物で新しい4コマにする。']
 };
+// "Undecided" written into a field is not a setting. It is treated as an empty field, so the answers can fill it.
+const undecided=v=>/^(未定|未設定|未決定|未確定|(まだ)?(決めて|決まって|考えて)(い)?ない|考え中|検討中|(わ|分)からない|(あと|後)で(決める|考える)?|おまかせ|お任せ|tbd|[?？]+)[。.]?$/i.test(v.trim());
 function storySpec(d){
   if(!d||!['extract','start','ask','finish','fill','again','rewrite','script'].includes(d.action)||
     !['seed','existing','zero'].includes(d.mode)||!isText(d.idea,12000)||
@@ -58,6 +63,7 @@ function storySpec(d){
     !Array.isArray(d.images)||d.images.length>4||!d.images.every(isImage)||
     (d.images.length&&(d.mode!=='existing'||!['extract','start'].includes(d.action)))||
     !isText(d.context,1800))return null;
+  d.facts=Object.fromEntries(Object.entries(d.facts).filter(([,v])=>!undecided(v)));
   const focus=d.focus;
   if(focus!==undefined&&(!focus||!Object.hasOwn(revisitPrompt,focus.kind)||!isText(focus.text,500)||!focus.text.trim()||!isText(d.sheet,4000)||
     !['ask','finish'].includes(d.action)||!Number.isInteger(d.base)||d.base<1||d.base>28||!Number.isInteger(d.total)||d.total<3||d.total>8))return null;
@@ -86,11 +92,12 @@ function storySpec(d){
   }
   if(act==='start'||act==='ask'){
     Object.assign(sections,storyCard);prompt+=probePrompt;
+    if(keys.length){input.undecided=keys.map(k=>profileLabels[k]);prompt+='undecidedは作者がまだ決めていない項目。その項目を直接は尋ねず、答え方からそれが推し量れるような出来事を、焦点の範囲で優先して選ぶ。';}
     if(act==='start'){
       sections.total={type:'integer',minimum:8,maximum:16};
       prompt+='totalに原案の具体性から必要な質問の総数を決める。詳しいほど8〜10、断片的なら12〜16問が目安。最初は、原案の個性が出る小さな事件を起こし、初動を問う。';
     }else if(focus)prompt+=revisitPrompt[focus.kind][0]+varyRule+'今回は全'+d.total+'問の第'+(added+1)+'問。'+(added===d.total-1?'最後は、今回分かったことが行動に出る一手を問う。':'今回は'+revisitAngles[added%revisitAngles.length]+'問う。');
-    else prompt+=varyRule+'全'+d.total+'問の第'+(n+1)+'問。'+(n===d.total-1?'冒頭の場面に戻り、意外な一面や一貫性が見える最後の一手を問う。':hookRule+angleOf(n,d.total));
+    else prompt+=varyRule+'全'+d.total+'問の第'+(n+1)+'問。'+(n===d.total-1?'冒頭の場面に戻り、意外な一面や一貫性が見える最後の一手を問う。':hookRule+angleOf(n,d.total,keys));
   }
   if(act==='finish'||act==='rewrite'){
     Object.assign(sections,storySheet,{plot:storyText,scene:textList(4)});prompt+=d.mode==='zero'&&!focus?editorPrompt(true,n):finishPrompt+(focus?revisitPrompt[focus.kind][1]:'');
@@ -100,8 +107,8 @@ function storySpec(d){
     prompt+='sheetは完成した人物シート。plotとsceneだけを書く。'+sceneRule+'原案の時代・舞台を守り、作者が回答で選んだ具体的な行動と台詞を生かす。previousSceneは前に作った脚本。言い換えや手直しではなく、場所・主人公の望み・オチのどれも違う、まったく新しい4コマにする。';
   }
   if(['fill','again','finish'].includes(act)&&keys.length){
-    sections.ideas=objectOf(Object.fromEntries(keys.map(k=>[k,objectOf({value:storyText,basis:{type:'string',enum:['answer','creative']}})])));
-    prompt+='ideasには空欄それぞれについて状況に合う具体的な案を一つずつ各100字以内で。回答から直接分かる場合のみbasis=answer、推測や新たな創作はcreative。fixedを勝手に追加しない。';
+    sections.ideas=objectOf(Object.fromEntries(keys.map(k=>[k,objectOf({reason:storyText,value:storyText,basis:{type:'string',enum:['answer','creative']}})])));
+    prompt+='ideasには、作者がまだ決めていない項目それぞれについて、提案を一つずつ書く。先にreasonに、どの回答のどんな行動や言葉からそう考えたかを60字以内で書く（例「上役にどなられても言い返さず、後で一人で稽古した、という答えから」）。次にvalueに、その根拠から導いた具体的な案を100字以内で書く。当たりさわりのない一般的な設定ではなく、「この人がなぜそう振る舞うのか」の説明になる案にする。生い立ちなら、回答に表れた恐れ・欲しがるもの・人との距離の取り方が、どんな育ち方から来たのかを具体的な出来事で書く。回答から直接分かる場合のみbasis=answer、推測や新たな創作はcreative。fixedを勝手に追加しない。';
     if(act==='again'){input.previous=d.previous;prompt+='前案の言い換えではなく、異なる切り口を提案。';}
   }
   if(!Object.keys(sections).length)return null;
@@ -122,7 +129,7 @@ function checkStory(out,spec){
   for(const name of ['ideas','extracted'])if(fields[name]){
     const part=out[name];
     if(!part||Object.keys(part).length!==spec.keys.length||!spec.keys.every(k=>name==='ideas'?
-      valid(part[k]?.value,500)&&['answer','creative'].includes(part[k].basis):isText(part[k],500)))return false;
+      valid(part[k]?.value,500)&&valid(part[k].reason,300)&&['answer','creative'].includes(part[k].basis):isText(part[k],500)))return false;
   }
   return true;
 }
