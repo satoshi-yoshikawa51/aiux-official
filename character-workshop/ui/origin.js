@@ -343,9 +343,13 @@
   }
   $('fillSeed').onclick=()=>reviewCall('fill');
   $('refreshStory').onclick=()=>reviewCall('rewrite');
+  $('rescript').onclick=()=>reviewCall('script');
   async function reviewCall(action,field){
     if(workingReview||painting||busy)return;
     if(action==='rewrite'&&!confirm('今の人物シートと4コマの脚本を更新します。編集した脚本も置き換わります。続けますか？'))return;
+    const script=action==='script',status=script?'scriptStatus':'reviewStatus';
+    if(script&&(!state.portrait||!state.history.length))return;
+    if(script&&!confirm('4コマの脚本を、AIが新しく書き直します。今の脚本は置き換わります。人物シートは変わりません。続けますか？'))return;
     const s=state.seed||{...blankSeed(),mode:'zero'};
     const facts=fixedFacts();
     if(action==='fill')for(const [k,v] of Object.entries(state.ideas||{}))if(v.value.trim())facts[k]=v.value;
@@ -353,18 +357,19 @@
     const controls=document.querySelectorAll('#suggestions button,#suggestions textarea,#revise,#reset,#changeSeed,#comic button,#comic textarea,#comic input');
     const locked=[...controls].filter(el=>!el.disabled);locked.forEach(el=>el.disabled=true);
     $('cancelReview').hidden=false;
-    info('reviewStatus',field?profileLabels[field]+'の別案を考えています…':'回答と設定を照らし合わせています…');
+    info(status,script?'新しい4コマを考えています…（1分ほどかかることがあります）':field?profileLabels[field]+'の別案を考えています…':'回答と設定を照らし合わせています…');
     try{
-      const reply=await storyCall(action,s,state.history,{facts,field,previous:state.ideas?.[field]?.value});
+      const reply=await storyCall(action,s,state.history,script?{facts,sheet:sheetText(state.portrait),previous:state.portrait.scene.slice(0,4)}:{facts,field,previous:state.ideas?.[field]?.value});
       activeController.signal.throwIfAborted();
-      if(action==='rewrite'){
+      if(script)state.portrait={...state.portrait,scene:reply.scene};
+      else if(action==='rewrite'){
         const {look,dialogue,artId}=state.portrait;
         state.portrait={...reply,look,dialogue,artId};state.needsRewrite=false;
       }else state.ideas={...state.ideas,...reply.ideas};
-      save();info('reviewStatus',action==='rewrite'?'更新しました。作画済みの画像は前のままです。':'補完案を更新しました。内容を直接修正して採用できます。');
-    }catch(e){info('reviewStatus',e.message,true);}
+      save();info(status,script?'脚本を書き直しました。「4コマを描く」で絵にできます。':action==='rewrite'?'更新しました。作画済みの画像は前のままです。':'補完案を更新しました。内容を直接修正して採用できます。');
+    }catch(e){info(status,e.message,true);}
     finally{
       workingReview=false;activeController=null;$('cancelReview').hidden=true;locked.forEach(el=>el.disabled=false);
-      if(action==='rewrite')render();else paintReview();
+      if(action==='rewrite'||script)render();else paintReview();
     }
   }

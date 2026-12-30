@@ -50,7 +50,7 @@ const revisitPrompt={
   revise:['これは完成済みの人物の修正。revisit.requestは作者が直したい点、revisit.currentSheetは今の人物シート。answersの先頭revisit.answersBefore件は以前の回答、その後が今回の回答。requestの点について、作者が本当はどうしたいのかが選択で分かる場面を問う。今のシートの記述を前提にせず、直したい方向を決めつけない。','requestの点は、作者の指定と今回の回答を最優先して書き直す。以前の回答や今のシートと食い違う部分は、新しい方に合わせる。requestと関係のない項目はできるだけ保つ。sceneは直した後の人物で新しい4コマにする。']
 };
 function storySpec(d){
-  if(!d||!['extract','start','ask','finish','fill','again','rewrite'].includes(d.action)||
+  if(!d||!['extract','start','ask','finish','fill','again','rewrite','script'].includes(d.action)||
     !['seed','existing','zero'].includes(d.mode)||!isText(d.idea,12000)||
     !d.facts||typeof d.facts!=='object'||Array.isArray(d.facts)||
     !Object.entries(d.facts).every(([k,v])=>storyFields.includes(k)&&isText(v,500)&&v.trim())||
@@ -68,6 +68,8 @@ function storySpec(d){
   else if(act==='finish'&&d.mode==='zero'){if(n<23||n>28)return null;}
   else if(['ask','finish'].includes(act)&&(!Number.isInteger(d.total)||d.total<8||d.total>20||(act==='ask'?(n<1||n>=d.total):n!==d.total)))return null;
   if(['fill','again','rewrite'].includes(act)&&n<8)return null;
+  // A new strip for a finished character: only the script is written, from the sheet the author already has.
+  if(act==='script'&&(focus||n<1||!isText(d.sheet,4000)||!d.sheet.trim()||!Array.isArray(d.previous)||d.previous.length>4||!d.previous.every(t=>isText(t,1800))))return null;
   let keys=storyFields.filter(k=>k!=='fixed'&&!Object.hasOwn(d.facts,k));
   if(act==='again'){
     if(!keys.includes(d.field)||!isText(d.previous,500))return null;
@@ -92,6 +94,10 @@ function storySpec(d){
   }
   if(act==='finish'||act==='rewrite'){
     Object.assign(sections,storySheet,{plot:storyText,scene:textList(4)});prompt+=d.mode==='zero'&&!focus?editorPrompt(true,n):finishPrompt+(focus?revisitPrompt[focus.kind][1]:'');
+  }
+  if(act==='script'){
+    Object.assign(sections,{plot:storyText,scene:textList(4)});input.sheet=d.sheet;input.previousScene=d.previous;
+    prompt+='sheetは完成した人物シート。plotとsceneだけを書く。'+sceneRule+'原案の時代・舞台を守り、作者が回答で選んだ具体的な行動と台詞を生かす。previousSceneは前に作った脚本。言い換えや手直しではなく、場所・主人公の望み・オチのどれも違う、まったく新しい4コマにする。';
   }
   if(['fill','again','finish'].includes(act)&&keys.length){
     sections.ideas=objectOf(Object.fromEntries(keys.map(k=>[k,objectOf({value:storyText,basis:{type:'string',enum:['answer','creative']}})])));

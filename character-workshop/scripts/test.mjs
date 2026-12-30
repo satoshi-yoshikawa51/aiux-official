@@ -149,6 +149,12 @@ try{
   // The three parts come back joined into one plain question.
   assert.equal(started.question,'夜の橋。浪人が行く手を塞いだ。どうする？');assert(!('event' in started));assert(!('name' in started.extracted));
   assert.equal(last.input[0].content[1].image_url,image);
+  // A new strip only: needs the sheet and the previous script, returns four panels and nothing else.
+  const rescript={...finished,action:'script',sheet:'本質：強がる',previous:['a','b','c','d']};
+  assert.equal((await story({...rescript,sheet:''})).status,400);
+  const strip=await (await story(rescript)).json();
+  assert.deepEqual(Object.keys(strip),['scene']);assert.equal(strip.scene.length,4);
+  assert(last.instructions.includes('まったく新しい4コマ')&&last.input[0].content[0].text.includes('previousScene'));
   const asking={...finished,action:'ask',history:archive.slice(0,3)};
   assert.equal((await story(asking)).status,200);
   assert(last.input[0].content[0].text.includes('鞘を握る')&&!last.input[0].content[0].text.includes('未選択'));
