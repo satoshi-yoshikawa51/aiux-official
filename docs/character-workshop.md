@@ -58,6 +58,7 @@ npm run cw:test
 | `CW_SHARED_CODES` | 任意 | **全員に同じものを配る合言葉**（8文字以上）。入口を通すだけで、アカウントは端末（ブラウザ）ごとに別。変えると全員入り直しになり、それまでのキャラは開けなくなる |
 | `CW_ADMIN_CODES` | 任意 | 運営者のコード。`closed` でも入れて、「接続を確認」とデザインガイドが開ける |
 | `OPENAI_MODEL` / `OPENAI_IMAGE_MODEL` | 任意 | 既定は元版と同じ `gpt-4.1-mini` / `gpt-image-2.6-flare` |
+| `OPENAI_SCRIPT_MODEL` | 任意 | 人物シートと4コマの脚本を書くモデル（既定 `gpt-6.3-astra`）。質問づくりは `OPENAI_MODEL` のまま。アカウントで使えないモデルのときは、自動で `OPENAI_MODEL` に戻って書く |
 | `CW_GENERATION` | 任意 | `off` で生成だけ止める（閲覧・保存は生きる） |
 
 回数の上限（かっこ内は既定値）:

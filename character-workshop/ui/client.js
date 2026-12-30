@@ -163,7 +163,8 @@
     const eligible=!offline&&(state.guided||finish||n>20&&target.id!=='return');
     busy=true;failed=false;notice='';
     controller=new AbortController();
-    const timeout=setTimeout(()=>controller.abort('timeout'),95000);
+    // Writing the sheet and the script takes the strongest model a few minutes at most.
+    const timeout=setTimeout(()=>controller.abort('timeout'),finish?240000:95000);
     try {
       let body,generated=false;
       if(eligible){

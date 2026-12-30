@@ -140,12 +140,17 @@ async function storyRequest(request,env,json){
   // A slow or malformed reply is tried once more before the author sees an error. Only the reason is logged, never the content.
   // Sheets and uploaded pages are slow by nature: they keep the long limit and are not repeated.
   const long=d.images.length||!!spec.schema.properties.scene;
+  // The sheet and the four-panel script are the part readers judge, so they are written by the strongest model.
+  // If the account cannot use it, the everyday model writes them instead.
+  const base=env.OPENAI_MODEL||'gpt-4.1-mini',writesScript=!!spec.schema.properties.scene;
+  let model=writesScript?env.OPENAI_SCRIPT_MODEL||'gpt-6.3-astra':base;
   for(let attempt=0;;attempt++)try{
     const response=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{Authorization:'Bearer '+env.OPENAI_API_KEY,'Content-Type':'application/json'},
-      signal:AbortSignal.timeout(long?80000:45000),body:JSON.stringify({model:env.OPENAI_MODEL||'gpt-4.1-mini',store:false,instructions:spec.prompt,input,
-      max_output_tokens:spec.schema.properties.scene?6000:3200,text:{format:{type:'json_schema',name:'story',strict:true,schema:spec.schema}}})});
+      signal:AbortSignal.timeout(model!==base?170000:long?80000:45000),body:JSON.stringify({model,store:false,instructions:spec.prompt,input,
+      max_output_tokens:model!==base?16000:writesScript?6000:3200,text:{format:{type:'json_schema',name:'story',strict:true,schema:spec.schema}}})});
     const data=await response.json();
-    if(!response.ok)console.error('story '+d.action+' refused: '+response.status+' '+(data.error?.code||''));
+    if(!response.ok)console.error('story '+d.action+' refused: '+response.status+' '+(data.error?.code||'')+(model!==base?' (script model)':''));
+    if(!response.ok&&model!==base&&[400,403,404].includes(response.status)){model=base;continue;}
     if(!response.ok)return json({error:data.error?.code==='insufficient_quota'?'APIの利用残高または上限を確認してください。':response.status===401?'APIキーを認証できません。':response.status===429?'AIが混雑しています。少し待って再試行してください。':'AIが処理を完了できませんでした。入力は残っています。'},503);
     if(data.status!=='completed')throw Error('status '+data.status+' '+(data.incomplete_details?.reason||''));
     const reply=JSON.parse(data.output.flatMap(x=>x.content||[]).find(c=>c.type==='output_text').text);

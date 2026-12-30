@@ -154,9 +154,11 @@ try{
   assert.equal((await story({...rescript,sheet:''})).status,400);
   const strip=await (await story(rescript)).json();
   assert.deepEqual(Object.keys(strip),['scene']);assert.equal(strip.scene.length,4);
+  // The script is written by the stronger model; questions stay on the everyday one.
+  assert.equal(last.model,'gpt-6.3-astra');assert.equal(last.max_output_tokens,16000);
   assert(last.instructions.includes('まったく新しい4コマ')&&last.input[0].content[0].text.includes('previousScene'));
   const asking={...finished,action:'ask',history:archive.slice(0,3)};
-  assert.equal((await story(asking)).status,200);
+  assert.equal((await story(asking)).status,200);assert.equal(last.model,'gpt-4.1-mini');
   assert(last.input[0].content[0].text.includes('鞘を握る')&&!last.input[0].content[0].text.includes('未選択'));
   malformed=true;assert.equal((await story(asking)).status,502);
   const sheet=await (await story(finished)).json();
