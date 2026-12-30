@@ -66,14 +66,17 @@ export function config() {
         allMonth: int("CW_TEXT_ALL_MONTH", 15000),
         userMinute: 20,
       },
-      /** 作画（3コマ1ページ）。いちばん高いので枠を別にして絞る */
+      /** 作画（4コマ1ページ）。いちばん高いので枠を別にして絞る。
+       *  月の上限＝月の予算÷1枚の費用（約15円と見て月1.5万円）。1日は月の1割、1人は「描く→直す→描き直す」で2キャラ分 */
       image: {
-        userDay: int("CW_IMAGE_PER_USER_DAY", 3),
-        ipDay: int("CW_IMAGE_PER_IP_DAY", 6),
-        allDay: int("CW_IMAGE_ALL_DAY", 30),
-        allMonth: int("CW_IMAGE_ALL_MONTH", 300),
+        userDay: int("CW_IMAGE_PER_USER_DAY", 5),
+        ipDay: int("CW_IMAGE_PER_IP_DAY", 10),
+        allDay: int("CW_IMAGE_ALL_DAY", 100),
+        allMonth: int("CW_IMAGE_ALL_MONTH", 1000),
         userMinute: 2,
       },
+      /** 脚本の書き直し（「AIに別の脚本を書いてもらう」と人物シートの更新）。上位モデルで書くので、文章の枠に加えて別に絞る */
+      scriptUserDay: int("CW_SCRIPT_PER_USER_DAY", 10),
       /** 保存できるキャラ数と、1人あたりの合計容量 */
       characters: int("CW_CHARACTERS_PER_USER", 30),
       storageBytes: int("CW_STORAGE_MB_PER_USER", 150) * 1024 * 1024,

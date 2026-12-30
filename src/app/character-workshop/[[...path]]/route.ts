@@ -68,6 +68,7 @@ function quotaMessage(cfg: Config, kind: "text" | "image", hit: number): string 
       ? `本日の作画は上限（${n}回）に達しました。日本時間の0時に戻ります。`
       : `本日のAIとのやり取りは上限（${n}回）に達しました。回答はこのブラウザに残っています。日本時間の0時に戻ります。`;
   if (hit === 3) return "同じ回線からの利用が本日の上限に達しました。明日またお試しください。";
+  if (hit === 6) return `本日の脚本の書き直しは上限（${cfg.limits.scriptUserDay}回）に達しました。脚本は欄で直接直せます。日本時間の0時に戻ります。`;
   return hit === 4
     ? "本日は工房全体の利用枠が上限に達しました。明日またお試しください。"
     : "今月は工房全体の利用枠が上限に達しました。来月またお試しください。";
@@ -276,6 +277,12 @@ async function handle(request: Request): Promise<Response> {
 
   const kind = rel === "/paint" ? "image" : "text";
   const checks = quota(cfg, kind, uid, ipKey(cfg, request));
+  // 脚本の書き直しは上位モデルで書くので、文章の枠に加えて、別の枠でも数える
+  if (rel === "/story") {
+    const action = await request.clone().json().then((d) => d?.action, () => null);
+    if (action === "script" || action === "rewrite")
+      checks.push({ key: `u:${uid}:s:${today().day}`, limit: cfg.limits.scriptUserDay, ttl: 172800 });
+  }
   let hit: number;
   try {
     hit = await book.take(checks);

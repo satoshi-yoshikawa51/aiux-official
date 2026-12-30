@@ -44,6 +44,7 @@ const server = spawn(process.execPath, ["node_modules/next/dist/bin/next", "star
     CW_SHARED_CODES: CODE_SHARED,
     CW_SESSION_SECRET: "test-only-secret-test-only-secret-0000",
     CW_IMAGE_PER_USER_DAY: "2",
+    CW_SCRIPT_PER_USER_DAY: "1",
     OPENAI_API_KEY: "test-placeholder",
     VERCEL: "",
     UPSTASH_REDIS_REST_URL: "", KV_REST_API_URL: "", BLOB_READ_WRITE_TOKEN: "",
@@ -236,6 +237,12 @@ try {
   assert.equal((await paint(admin, { ...settings, refs: [{ key: "common", image: "data:image/jpeg;base64,/9j/" + "B".repeat(400) }] })).status, 200);
   assert.equal(sent(), before + 1);
   assert(lastSent().includes("/images/edits"));
+  // 脚本の書き直しは、文章の枠とは別に1人1日の回数で止まる
+  const rescript = () => b.call("/story", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "script", mode: "seed", idea: "剣士", facts: {}, history: [{ q: "どうする？", a: "黙る" }], context: "", images: [], sheet: "本質：強がる", previous: [] }) });
+  assert.notEqual((await rescript()).status, 429);
+  const tooMany = await rescript();
+  assert.equal(tooMany.status, 429);
+  assert.match((await tooMany.json()).error, /脚本の書き直しは上限（1回）/);
   // ログイン中でも入口を開けて、別のコードで入り直せる
   const again = await get("/login", { Cookie: a.cookie });
   assert.equal(again.status, 200);
