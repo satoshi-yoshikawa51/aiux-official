@@ -12,8 +12,32 @@ import type { Config } from "./config";
 const esc = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
+const OG_TITLE = "キャラクター工房｜AIの質問に答えて、キャラクターに命を宿す";
+const OG_TEXT = "AIの質問に答えていくと、キャラクターの人物シートができあがり、4コマ漫画まで描けるツールです。";
+const OG_IMAGE = "https://comixai.dev/og/character-workshop.png";
+
+/**
+ * URLをXやnoteに貼ったときに出るカード（OGP）。画面はキットが組むので、ここで head に足す。
+ * 検索エンジンには出さない設定（noindex）のままで、カードだけを出している
+ */
+export const SOCIAL = [
+  `<meta name="description" content="${OG_TEXT}">`,
+  `<meta property="og:type" content="website">`,
+  `<meta property="og:site_name" content="COMIXAI">`,
+  `<meta property="og:url" content="https://comixai.dev/character-workshop/">`,
+  `<meta property="og:title" content="${OG_TITLE}">`,
+  `<meta property="og:description" content="${OG_TEXT}">`,
+  `<meta property="og:image" content="${OG_IMAGE}">`,
+  `<meta property="og:image:width" content="1200">`,
+  `<meta property="og:image:height" content="630">`,
+  `<meta name="twitter:card" content="summary_large_image">`,
+  `<meta name="twitter:title" content="${OG_TITLE}">`,
+  `<meta name="twitter:description" content="${OG_TEXT}">`,
+  `<meta name="twitter:image" content="${OG_IMAGE}">`,
+].join("");
+
 export function page(body: string, status = 200, headers: Record<string, string> = {}): Response {
-  return new Response(gateHtml.replace("__GATE_BODY__", () => body), {
+  return new Response(gateHtml.replace("</head>", () => `${SOCIAL}</head>`).replace("__GATE_BODY__", () => body), {
     status,
     headers: {
       "Content-Type": "text/html; charset=utf-8",
