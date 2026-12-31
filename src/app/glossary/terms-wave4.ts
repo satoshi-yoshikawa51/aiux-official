@@ -4666,6 +4666,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "体験ゲーム：AIのウソを見抜け（もっともらしい間違いを見抜く全8問）", href: "/uso" },
       { label: "用語：RLHF（人の評価でAIを調整するしくみ）", href: "/glossary/rlhf" },
       { label: "用語：ハルシネーション（知らないのに作ってしまうほう）", href: "/glossary/hallucination" },
+      { label: "比較：シコファンシーとハルシネーションの違い", href: "/vs/sycophancy-vs-hallucination" },
     ],
     relatedSlugs: ["hallucination", "rlhf", "alignment", "reward-hacking", "ai-literacy", "character-ai", "system-prompt"],
     faq: [
