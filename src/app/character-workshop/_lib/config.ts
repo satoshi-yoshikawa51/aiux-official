@@ -75,8 +75,8 @@ export function config() {
         allMonth: int("CW_IMAGE_ALL_MONTH", 1000),
         userMinute: 2,
       },
-      /** 脚本の書き直し（「AIに別の脚本を書いてもらう」と人物シートの更新）。上位モデルで書くので、文章の枠に加えて別に絞る */
-      scriptUserDay: int("CW_SCRIPT_PER_USER_DAY", 10),
+      /** 上位モデルで書くもの（脚本の書き直し・人物シートの更新・設定の提案と別案・チャットでの修正）。文章の枠に加えて別に絞る */
+      scriptUserDay: int("CW_SCRIPT_PER_USER_DAY", 20),
       /** 保存できるキャラ数と、1人あたりの合計容量 */
       characters: int("CW_CHARACTERS_PER_USER", 30),
       storageBytes: int("CW_STORAGE_MB_PER_USER", 150) * 1024 * 1024,

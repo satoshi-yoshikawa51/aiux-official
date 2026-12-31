@@ -69,7 +69,7 @@ npm run cw:test
 | `CW_TEXT_PER_IP_DAY`（240）/ `CW_IMAGE_PER_IP_DAY`（10） | 1つの回線・1日 |
 | `CW_TEXT_ALL_DAY`（1500）/ `CW_IMAGE_ALL_DAY`（100） | 全体・1日 |
 | `CW_TEXT_ALL_MONTH`（15000）/ `CW_IMAGE_ALL_MONTH`（1000） | 全体・1か月。**運営の持ち出しの天井はここで決まる** |
-| `CW_SCRIPT_PER_USER_DAY`（10） | 脚本の書き直し・1人・1日。上位モデルで書くので、文章の枠に加えて別に数える |
+| `CW_SCRIPT_PER_USER_DAY`（20） | 脚本の書き直し・設定の提案と別案・チャットでの修正の合計・1人・1日。上位モデルで書くので、文章の枠に加えて別に数える |
 | `CW_CHARACTERS_PER_USER`（30）/ `CW_STORAGE_MB_PER_USER`（150） | 保存できる人数と容量 |
 
 「文章」は質問づくり・人物シート・画風の分析。1キャラで最大30回ほど使う。

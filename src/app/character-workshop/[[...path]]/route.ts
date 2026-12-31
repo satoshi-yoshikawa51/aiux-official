@@ -68,7 +68,7 @@ function quotaMessage(cfg: Config, kind: "text" | "image", hit: number): string 
       ? `本日の作画は上限（${n}回）に達しました。日本時間の0時に戻ります。`
       : `本日のAIとのやり取りは上限（${n}回）に達しました。回答はこのブラウザに残っています。日本時間の0時に戻ります。`;
   if (hit === 3) return "同じ回線からの利用が本日の上限に達しました。明日またお試しください。";
-  if (hit === 6) return `本日の脚本の書き直しとAIへの相談は、合わせて上限（${cfg.limits.scriptUserDay}回）に達しました。脚本と設定は欄で直接直せます。日本時間の0時に戻ります。`;
+  if (hit === 6) return `本日の脚本の書き直し・設定の提案・チャットでの修正は、合わせて上限（${cfg.limits.scriptUserDay}回）に達しました。脚本と設定は欄で直接直せます。日本時間の0時に戻ります。`;
   return hit === 4
     ? "本日は工房全体の利用枠が上限に達しました。明日またお試しください。"
     : "今月は工房全体の利用枠が上限に達しました。来月またお試しください。";
@@ -277,10 +277,10 @@ async function handle(request: Request): Promise<Response> {
 
   const kind = rel === "/paint" ? "image" : "text";
   const checks = quota(cfg, kind, uid, ipKey(cfg, request));
-  // 脚本の書き直しと、AIとの相談（ウェブ検索つき）は上位モデルを使うので、文章の枠に加えて別の枠でも数える
+  // 脚本の書き直し・設定の提案（別案）・チャットでの修正は上位モデルを使うので、文章の枠に加えて別の枠でも数える
   if (rel === "/story") {
     const action = await request.clone().json().then((d) => d?.action, () => null);
-    if (action === "script" || action === "rewrite" || action === "chat")
+    if (["script", "rewrite", "chat", "fill", "again"].includes(action))
       checks.push({ key: `u:${uid}:s:${today().day}`, limit: cfg.limits.scriptUserDay, ttl: 172800 });
   }
   let hit: number;
