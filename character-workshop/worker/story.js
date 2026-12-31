@@ -47,7 +47,9 @@ const revisitAngles=['いつもと違う相手との場面で','何かを失う�
 // The seed's loudest hook (a secret, a gift, a grudge) otherwise becomes the incident of every question.
 const hookRule='原案でいちばん目立つ設定（秘密・正体・特技・因縁など）を、問いの出来事にしない。その設定が疑われる・暴かれる・試される・話題にされる場面は、第1問で一度使えば足りる。今回は、同じ世界で同じ立場にいる、その設定を持たない人にも同じように起こる出来事（仕事、仲間、上役、金、食事、勝ち負け、頼まれごと、見知らぬ他人など）を起こす。その設定は消さず、答えの選択肢の中で人物の振る舞いににじむ程度にとどめる。';
 const varyRule='これまでの問い（answersの各q）と、相手・場所・起きる出来事の種類・問いの結び方を重ねない。同じ主題を言い換えて聞き直さない。これまでの回答は、矛盾を避け、人物らしい具体を選ぶためだけに使い、直前の答えの続きを聞かない。';
-const finishPrompt='採用済みの設定と回答をもとに人物像を提示。各120字以内。portrait:人物の本質と具体的回答2件の根拠。publicFace:表の顔、privateFace:裏の顔、belief:自己像と実際の差、desire:欲求と代償、fear:恐れと防衛、ethics:倫理、bonds:関係性、roots:生い立ちの意味、contrast:矛盾や例外、principle:条件別の行動、voice:口調と仕草、appeal:読者を惹きつける瞬間、change:変化の可能性、open:次に描く問い。未確定の補完候補を事実として混ぜない。scene:'+sceneRule+'原案の時代・舞台を守り、作者が回答で選んだ具体的な行動と台詞を生かす。';
+// An upbringing that only names a background explains nothing. It has to show the family and the event that made the person.
+const rootsRule='①家族：誰と誰がいて、それぞれどんな性格で、主人公をどう扱ったか。②暮らし：家の稼業と暮らし向き、その中で主人公に与えられた役目や立場。③決め手になった出来事を一つ：何歳ごろ、誰が何をし、主人公がそれをどう受け取ったか。④だから今こうする：回答に表れた行動を一つか二つ名指しし、③とのつながりを書く。「道場の娘だった」のような肩書きだけで済ませず、なぜその性格になったのかが読んで納得できるところまで書く。家族は名前や続柄と性格を具体的に書き、ぼかさない';
+const finishPrompt='採用済みの設定と回答をもとに人物像を提示。各120字以内（rootsだけは400字以内）。portrait:人物の本質と具体的回答2件の根拠。publicFace:表の顔、privateFace:裏の顔、belief:自己像と実際の差、desire:欲求と代償、fear:恐れと防衛、ethics:倫理、bonds:関係性、roots:生い立ち。作者の設定に生い立ちがあればそれを土台にして深め、なければ回答から推し量る。次の四つを順に書く。'+rootsRule+'。contrast:矛盾や例外、principle:条件別の行動、voice:口調と仕草、appeal:読者を惹きつける瞬間、change:変化の可能性、open:次に描く問い。未確定の補完候補を事実として混ぜない。scene:'+sceneRule+'原案の時代・舞台を守り、作者が回答で選んだ具体的な行動と台詞を生かす。';
 const revisitPrompt={
   deepen:['これは完成済みの人物の深掘り。revisit.requestは作者がもっと知りたい点、revisit.currentSheetは今の人物シート。answersの先頭revisit.answersBefore件は以前の回答、その後が今回の回答。requestの点について、まだ回答に表れていない面が見える場面を問う。既に分かっていることを聞き直さない。','今の人物シートを土台に、今回の回答で分かったことを加えて全項目を書き直す。requestと関係のない項目は大きく変えない。sceneは今回分かった面が結に表れる新しい4コマにする。'],
   revise:['これは完成済みの人物の修正。revisit.requestは作者が直したい点、revisit.currentSheetは今の人物シート。answersの先頭revisit.answersBefore件は以前の回答、その後が今回の回答。requestの点について、作者が本当はどうしたいのかが選択で分かる場面を問う。今のシートの記述を前提にせず、直したい方向を決めつけない。','requestの点は、作者の指定と今回の回答を最優先して書き直す。以前の回答や今のシートと食い違う部分は、新しい方に合わせる。requestと関係のない項目はできるだけ保つ。sceneは直した後の人物で新しい4コマにする。']
@@ -109,7 +111,7 @@ function storySpec(d){
   }
   if(['fill','again','finish'].includes(act)&&keys.length){
     sections.ideas=objectOf(Object.fromEntries(keys.map(k=>[k,objectOf({reason:storyText,value:storyText,basis:{type:'string',enum:['answer','creative']}})])));
-    prompt+='ideasには、作者がまだ決めていない項目それぞれについて、提案を一つずつ書く。先にreasonに、どの回答のどんな行動や言葉からそう考えたかを60字以内で書く（例「上役にどなられても言い返さず、後で一人で稽古した、という答えから」）。次にvalueに、その根拠から導いた具体的な案を100字以内で書く。当たりさわりのない一般的な設定ではなく、「この人がなぜそう振る舞うのか」の説明になる案にする。生い立ちなら、回答に表れた恐れ・欲しがるもの・人との距離の取り方が、どんな育ち方から来たのかを具体的な出来事で書く。回答から直接分かる場合のみbasis=answer、推測や新たな創作はcreative。fixedを勝手に追加しない。';
+    prompt+='ideasには、作者がまだ決めていない項目それぞれについて、提案を一つずつ書く。先にreasonに、どの回答のどんな行動や言葉からそう考えたかを60字以内で書く（例「上役にどなられても言い返さず、後で一人で稽古した、という答えから」）。次にvalueに、その根拠から導いた具体的な案を100字以内で書く。当たりさわりのない一般的な設定ではなく、「この人がなぜそう振る舞うのか」の説明になる案にする。生い立ち（past）のvalueだけは400字以内で、次の四つを順に書く。'+rootsRule+'。回答から直接分かる場合のみbasis=answer、推測や新たな創作はcreative。fixedを勝手に追加しない。';
     if(act==='again'){input.previous=d.previous;prompt+='前案の言い換えではなく、異なる切り口を提案。';}
   }
   if(!Object.keys(sections).length)return null;

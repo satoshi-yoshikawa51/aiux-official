@@ -316,8 +316,8 @@
       const accepted=state.accepted?.[k],label=element('label',profileLabels[k]);
       const badge=element('span',accepted?'採用済み':proposal.skip?'見送り':proposal.basis==='answer'?'回答から推定':'AIの創作案');
       badge.className='badge '+(accepted?'badge--success':'badge--ai');
-      const input=element('textarea','');input.className='textarea';input.rows=2;input.maxLength=500;
-      input.value=accepted||proposal.value;input.readOnly=!!accepted;input.id='proposal-'+k;
+      const input=element('textarea','');input.className='textarea';input.maxLength=500;
+      input.value=accepted||proposal.value;input.rows=Math.max(2,Math.ceil(input.value.length/38));input.readOnly=!!accepted;input.id='proposal-'+k;
       input.setAttribute('aria-label',profileLabels[k]+'の候補');
       label.append(badge,input);
       if(proposal.reason&&!accepted){const why=element('span','根拠：'+proposal.reason);why.className='small muted';label.append(why);}
@@ -332,7 +332,7 @@
         fn();save();paintReview();
         $('proposal-'+k)?.focus({preventScroll:true});
       };
-      if(accepted)action('採用を取り消す',change(()=>{delete state.accepted[k];info('reviewStatus','採用を取り消しました。');state.needsRewrite=true;}));
+      if(accepted)action('修正する',change(()=>{proposal.value=state.accepted[k];delete state.accepted[k];info('reviewStatus','文章を直せます。直したら「採用」を押してください。');state.needsRewrite=true;}));
       else{
         action('採用',change(()=>{
           if(!input.value.trim()){info('reviewStatus','候補の内容を入力してください。',true);return;}
