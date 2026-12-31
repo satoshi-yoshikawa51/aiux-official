@@ -112,8 +112,8 @@ try {
   const gateHtml = await gate.text();
   assert(gateHtml.includes("招待コード") && gateHtml.includes("kazueCanvas") && !gateHtml.includes("openShelf"));
   // URLを貼ったときのカード（OGP）は、入る前の画面にも出す。画像は実在する
-  assert(gateHtml.includes('property="og:image" content="https://comixai.dev/og/character-workshop.png"') && gateHtml.includes('summary_large_image'));
-  assert(existsSync(new URL("../public/og/character-workshop.png", import.meta.url)));
+  assert(gateHtml.includes('property="og:image" content="https://comixai.dev/og/character-workshop-v2.png"') && gateHtml.includes('summary_large_image'));
+  assert(existsSync(new URL("../public/og/character-workshop-v2.png", import.meta.url)));
   assert.equal((await get("/assets/kazue-3d.js")).status, 200);
   for (const path of ["/characters", "/connection", "/design-system/x", "/parts/x/0"]) assert.equal((await get(path)).status, 403);
   const anonymous = await fetch(base + "/paint", { method: "POST", headers: { Origin: origin, "Content-Type": "application/json" }, body: "{}" });

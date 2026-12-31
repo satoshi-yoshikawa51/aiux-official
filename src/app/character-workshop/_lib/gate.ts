@@ -14,7 +14,7 @@ const esc = (s: string) =>
 
 const OG_TITLE = "キャラクター工房｜AIの質問に答えて、キャラクターに命を宿す";
 const OG_TEXT = "AIの質問に答えていくと、キャラクターの人物シートができあがり、4コマ漫画まで描けるツールです。";
-const OG_IMAGE = "https://comixai.dev/og/character-workshop.png";
+const OG_IMAGE = "https://comixai.dev/og/character-workshop-v2.png";
 
 /**
  * URLをXやnoteに貼ったときに出るカード（OGP）。画面はキットが組むので、ここで head に足す。
