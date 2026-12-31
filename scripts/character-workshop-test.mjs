@@ -114,6 +114,8 @@ try {
   // URLを貼ったときのカード（OGP）は、入る前の画面にも出す。画像は実在する
   assert(gateHtml.includes('property="og:image" content="https://comixai.dev/og/character-workshop-v2.png"') && gateHtml.includes('summary_large_image'));
   assert(existsSync(new URL("../public/og/character-workshop-v2.png", import.meta.url)));
+  // 計測（GA）は本番だけ。手元とプレビューのデータを混ぜない
+  assert(!gateHtml.includes("googletagmanager"));
   assert.equal((await get("/assets/kazue-3d.js")).status, 200);
   for (const path of ["/characters", "/connection", "/design-system/x", "/parts/x/0"]) assert.equal((await get(path)).status, 403);
   const anonymous = await fetch(base + "/paint", { method: "POST", headers: { Origin: origin, "Content-Type": "application/json" }, body: "{}" });
@@ -250,6 +252,19 @@ try {
   const again = await get("/login", { Cookie: a.cookie });
   assert.equal(again.status, 200);
   assert((await again.text()).includes('action="./enter"'));
+  /* —— 送る前の内容チェック —— */
+  const sentBefore = sent();
+  for (let i = 0; i < 5; i++) {
+    const stopped = await paint(b, { ...settings, look: "MOCK_FLAG" });
+    assert.equal(stopped.status, 422);
+    assert.match((await stopped.json()).error, /この内容は送れません/);
+  }
+  // 5回かかった人は、ふつうの内容でもその日は止まる。ほかの人には影響しない
+  const banned = await paint(b);
+  assert.equal(banned.status, 403);
+  assert.match((await banned.json()).error, /本日の生成を止めています/);
+  assert.equal(sent(), sentBefore);
+  console.log("Passed: 規約に触れる入力はOpenAIへ送らない。5回続いた人は、その日の生成が止まる。");
   console.log("Passed: 画風を決められるのは運営者だけ。決めた画風は、だれの作画にもサーバー側で当たる。");
   console.log("Passed: 作画は1人1日2回で止まり、超えた分はOpenAIへ送られない。5.6MBの作画結果を切って受け取れる。接続確認とデザインガイドは運営者だけ。");
 

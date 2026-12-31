@@ -20,11 +20,12 @@
 import { randomUUID } from "node:crypto";
 import workshop from "../../../../character-workshop/dist/server/index.js";
 import { BASE, HOSTED, config, today, type Config } from "../_lib/config";
-import { aboutBody, gateBody, leftBody, page, SOCIAL } from "../_lib/gate";
+import { screen, textOf } from "../_lib/guard";
+import { aboutBody, gateBody, leftBody, page, ANALYTICS, SOCIAL } from "../_lib/gate";
 import { ledger, type Check, type Ledger } from "../_lib/ledger";
 import { objects } from "../_lib/objects";
 import {
-  clearCookie, ipKey, isAdmin, newAnonymousUid, readSession, scopeOf, sessionCookie, uidFromCode,
+  clearCookie, ipKey, isAdmin, newAnonymousUid, readSession, safetyId, scopeOf, sessionCookie, uidFromCode,
 } from "../_lib/session";
 import { eraseAll, shelf } from "../_lib/shelf";
 import { STYLE_ROLES, applyStyle, parseStyle, readStyle, writeStyle } from "../_lib/style";
@@ -34,6 +35,8 @@ export const dynamic = "force-dynamic";
 /** 作画は最長170秒待つ（キット側のタイマー）。それより長く関数を生かしておく */
 export const maxDuration = 300;
 
+/** 内容チェックに何回かかったら、その日の生成を止めるか */
+const FLAG_LIMIT = 5;
 const NO_STORE = { "Cache-Control": "no-store", "X-Robots-Tag": "noindex" };
 const fail = (error: string, status: number) =>
   Response.json({ error }, { status, headers: NO_STORE });
@@ -84,6 +87,7 @@ function toKit(request: Request, cfg: Config, uid: string, reserved: boolean) {
     OPENAI_API_KEY: cfg.generation ? cfg.openaiKey : undefined,
     OPENAI_MODEL: cfg.openaiModel,
     OPENAI_IMAGE_MODEL: cfg.openaiImageModel,
+    SAFETY_ID: safetyId(cfg, uid),
   });
 }
 
@@ -97,7 +101,7 @@ async function workshopPage(res: Response, uid: string, admin: boolean): Promise
   const hide = admin ? "" : "<style>.art-row:has(#checkKey){display:none}</style>";
   // 画風設定は運営者だけ。画面はこの印を見て、入口を出すかどうかを決める（守るのはサーバー側）
   const html = (await res.text())
-    .replace("</head>", () => `${SOCIAL}${hide}${tag}</head>`)
+    .replace("</head>", () => `${SOCIAL}${ANALYTICS}${hide}${tag}</head>`)
     .replace("<body>", () => `<body data-owner="${admin ? 1 : 0}">`);
   const headers = new Headers(res.headers);
   headers.set("X-Robots-Tag", "noindex");
@@ -274,6 +278,19 @@ async function handle(request: Request): Promise<Response> {
   // キーが無い／止めている間は、キットが「未接続」として入力の検証だけして返す
   if (!cfg.openaiKey || !cfg.generation) return toKit(request, cfg, uid, false);
   if (!book) return fail("利用回数の記録先が未設定のため、生成を止めています。", 503);
+
+  /* —— 送る前の内容チェック —— */
+  // 規約に触れる入力はOpenAIへ送らない。繰り返す人は、その日の生成を止める
+  const flagKey = `u:${uid}:flag:${today().day}`;
+  const [strikes] = await book.peek([flagKey]).catch(() => [0]);
+  if (strikes >= FLAG_LIMIT)
+    return fail("規約に触れる可能性のある内容が続いたため、本日の生成を止めています。日本時間の0時に戻ります。", 403);
+  const sending = await request.clone().json().catch(() => null);
+  const blocked = await screen(cfg.openaiKey, textOf(sending));
+  if (blocked) {
+    await book.take([{ key: flagKey, limit: 1000, ttl: 172800 }]).catch(() => {});
+    return fail(`この内容は送れません（${blocked}に当たる可能性があります）。表現を変えてお試しください。続く場合は、本日の生成を止めます。`, 422);
+  }
 
   const kind = rel === "/paint" ? "image" : "text";
   const checks = quota(cfg, kind, uid, ipKey(cfg, request));

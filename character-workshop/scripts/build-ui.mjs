@@ -16,7 +16,7 @@ const worker=labels+readFileSync('worker/shelf.js','utf8')+'\n'+readFileSync('wo
 mkdirSync('dist/server',{recursive:true});
 writeFileSync('dist/server/index.js',worker+'\nexport const gateHtml='+JSON.stringify(gatePage(css,turntable))+';\nexport const defaultStyle='+JSON.stringify({hand:true,...Object.fromEntries(Object.entries(roles).map(([k,r])=>[k,{notes:r[2],touch:r[3]}]))})+';\n');
 // Types for a TypeScript host. Generated with the module; do not edit.
-writeFileSync('dist/server/index.d.ts',`export interface WorkshopEnv{basePath?:string;authorize?:(request:Request)=>string|null|Promise<string|null>;reserve?:(input:{user:string;route:string})=>boolean|Promise<boolean>;BUCKET?:unknown;OPENAI_API_KEY?:string;OPENAI_MODEL?:string;OPENAI_IMAGE_MODEL?:string}
+writeFileSync('dist/server/index.d.ts',`export interface WorkshopEnv{basePath?:string;authorize?:(request:Request)=>string|null|Promise<string|null>;reserve?:(input:{user:string;route:string})=>boolean|Promise<boolean>;BUCKET?:unknown;SAFETY_ID?:string;OPENAI_API_KEY?:string;OPENAI_MODEL?:string;OPENAI_IMAGE_MODEL?:string}
 declare const workshop:{fetch(request:Request,env:WorkshopEnv):Promise<Response>};
 export default workshop;
 export const gateHtml:string;

@@ -10,6 +10,11 @@ const pngBytes = Number(process.env.CW_MOCK_PNG_BYTES ?? 2000);
 globalThis.fetch = async (input, init) => {
   const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
   if (!url.startsWith("https://api.openai.com/")) return real(input, init);
+  if (url.includes("/moderations")) {
+    // 内容チェックの偽物。本文に目印があれば「未成年に関わる性的な内容」として返す。呼び出しの回数には数えない
+    const bad = String(init?.body ?? "").includes("MOCK_FLAG");
+    return Response.json({ results: [{ flagged: bad, categories: { "sexual/minors": bad }, category_scores: { "sexual/minors": bad ? 0.9 : 0 } }] });
+  }
   if (process.env.CW_MOCK_LOG) appendFileSync(process.env.CW_MOCK_LOG, url + "\n");
   if (url.includes("/images/")) {
     // PNGの署名で始まる、指定した大きさのダミー

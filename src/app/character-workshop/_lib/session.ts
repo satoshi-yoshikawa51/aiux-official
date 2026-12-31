@@ -115,6 +115,15 @@ export function scopeOf(uid: string): string {
 }
 
 /** IPは生のまま保存せず、鍵つきで潰してから回数制限のキーに使う */
+/**
+ * OpenAIへ添える、利用者ごとの匿名の番号（safety_identifier）。
+ * 規約違反があったとき、OpenAIがアカウント全体ではなく「その利用者」を対象にできる。
+ * 会員証のIDそのものは渡さず、秘密の鍵で変換した値だけを渡す
+ */
+export function safetyId(cfg: Config, uid: string): string {
+  return "cw_" + hmac(cfg.secret || "no-secret", "safety:" + uid).slice(0, 40);
+}
+
 export function ipKey(cfg: Config, request: Request): string {
   const ip = (request.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "unknown";
   return hmac(cfg.secret || "no-secret", "ip:" + ip).slice(0, 20);

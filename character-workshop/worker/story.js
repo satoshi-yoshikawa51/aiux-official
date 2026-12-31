@@ -168,7 +168,7 @@ async function storyRequest(request,env,json){
   let search=spec.chat;
   for(let attempt=0;;attempt++)try{
     const response=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{Authorization:'Bearer '+env.OPENAI_API_KEY,'Content-Type':'application/json'},
-      signal:AbortSignal.timeout(model!==base?170000:long?80000:45000),body:JSON.stringify({model,store:false,instructions:spec.prompt,input,
+      signal:AbortSignal.timeout(model!==base?170000:long?80000:45000),body:JSON.stringify({model,store:false,...(env.SAFETY_ID?{safety_identifier:env.SAFETY_ID}:{}),instructions:spec.prompt,input,
       max_output_tokens:model!==base?16000:writesScript?6000:3200,text:{format:{type:'json_schema',name:'story',strict:true,schema:spec.schema}},...(search?{tools:[{type:'web_search'}]}:{})})});
     const data=await response.json();
     if(!response.ok)console.error('story '+d.action+' refused: '+response.status+' '+(data.error?.code||'')+(model!==base?' (script model)':''));

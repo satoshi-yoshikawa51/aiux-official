@@ -64,7 +64,7 @@ async function handle(request,env){
   const system=editorPrompt(finish,input.history.length,input.lens);
   try{
     const response=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{Authorization:'Bearer '+env.OPENAI_API_KEY,'Content-Type':'application/json'},
-      signal:AbortSignal.timeout(50000),body:JSON.stringify({model:env.OPENAI_MODEL||'gpt-4.1-mini',store:false,instructions:system,input:JSON.stringify(input.history.map(({q,a})=>({q,a}))),
+      signal:AbortSignal.timeout(50000),body:JSON.stringify({model:env.OPENAI_MODEL||'gpt-4.1-mini',store:false,...(env.SAFETY_ID?{safety_identifier:env.SAFETY_ID}:{}),instructions:system,input:JSON.stringify(input.history.map(({q,a})=>({q,a}))),
       max_output_tokens:finish?4200:1400,text:{format:{type:'json_schema',name:'interview_result',strict:true,schema:{type:'object',properties,required:fields,additionalProperties:false}}}})});
     if(!response.ok){
       const failure=await response.json().catch(()=>({}));
