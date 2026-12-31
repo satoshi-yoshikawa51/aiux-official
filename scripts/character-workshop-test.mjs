@@ -254,17 +254,17 @@ try {
   assert((await again.text()).includes('action="./enter"'));
   /* —— 送る前の内容チェック —— */
   const sentBefore = sent();
-  for (let i = 0; i < 3; i++) {
+  for (let i = 0; i < 5; i++) {
     const stopped = await paint(b, { ...settings, look: "MOCK_FLAG" });
     assert.equal(stopped.status, 422);
     assert.match((await stopped.json()).error, /この内容は送れません/);
   }
-  // 3回かかった人は、ふつうの内容でもその日は止まる。ほかの人には影響しない
+  // 5回かかった人は、ふつうの内容でもその日は止まる。ほかの人には影響しない
   const banned = await paint(b);
   assert.equal(banned.status, 403);
   assert.match((await banned.json()).error, /本日の生成を止めています/);
   assert.equal(sent(), sentBefore);
-  console.log("Passed: 規約に触れる入力はOpenAIへ送らない。3回続いた人は、その日の生成が止まる。");
+  console.log("Passed: 規約に触れる入力はOpenAIへ送らない。5回続いた人は、その日の生成が止まる。");
   console.log("Passed: 画風を決められるのは運営者だけ。決めた画風は、だれの作画にもサーバー側で当たる。");
   console.log("Passed: 作画は1人1日2回で止まり、超えた分はOpenAIへ送られない。5.6MBの作画結果を切って受け取れる。接続確認とデザインガイドは運営者だけ。");
 

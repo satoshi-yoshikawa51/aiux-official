@@ -36,7 +36,7 @@ export const dynamic = "force-dynamic";
 export const maxDuration = 300;
 
 /** 内容チェックに何回かかったら、その日の生成を止めるか */
-const FLAG_LIMIT = 3;
+const FLAG_LIMIT = 5;
 const NO_STORE = { "Cache-Control": "no-store", "X-Robots-Tag": "noindex" };
 const fail = (error: string, status: number) =>
   Response.json({ error }, { status, headers: NO_STORE });

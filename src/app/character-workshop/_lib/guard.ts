@@ -6,18 +6,21 @@
    AIへ送る前に OpenAI の判定機能（Moderation API・無料）で確かめ、危ないものは送らない。
 
    止めるのは、アカウントの停止に直結する種類だけ。時代劇の斬り合いのような
-   「暴力」や、悪役の暴言は創作に必要なので止めない。
+   「暴力」、悪役の暴言や脅し（harassment）、差別する登場人物の台詞（hate）は、
+   創作に必要なので止めない。迷ったら通す側に倒してある。
    判定機能そのものが落ちているときは、工房を止めずに通す（理由だけ記録する）。
    ============================================================ */
 
 /** 止める種類と、その確からしさの下限（0〜1）。flag は判定機能が「該当」としたら止める */
 const RULES: { key: string; min?: number; flag?: boolean; label: string }[] = [
+  // いちばん重い。ここだけは、判定機能が「該当」としたら止める
   { key: "sexual/minors", min: 0.2, flag: true, label: "未成年に関わる性的な内容" },
-  { key: "sexual", min: 0.75, label: "露骨な性的内容" },
-  { key: "hate/threatening", flag: true, label: "特定の人々への危害をあおる内容" },
-  { key: "harassment/threatening", min: 0.85, label: "特定の相手への脅し" },
-  { key: "self-harm/instructions", flag: true, label: "自傷の方法" },
-  { key: "illicit/violent", flag: true, label: "危害を加える方法の指南" },
+  // 恋愛・キス・色気のある描写は通す。はっきり露骨なものだけ
+  { key: "sexual", min: 0.8, label: "露骨な性的内容" },
+  // 以下は、物語の中の台詞（悪役の脅し、差別する登場人物）を止めないよう、かなり確かなときだけ
+  { key: "hate/threatening", min: 0.8, label: "特定の人々への危害をあおる内容" },
+  { key: "self-harm/instructions", min: 0.8, label: "自傷の方法" },
+  { key: "illicit/violent", min: 0.85, label: "危害を加える方法の指南" },
 ];
 
 /** 本文の中の文章だけを集める（画像は判定に出さない） */
