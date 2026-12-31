@@ -156,8 +156,8 @@ try{
   const sentInput=JSON.parse(last.input[0].content[0].text);
   assert(!('past' in sentInput.facts)&&sentInput.undecided.includes('生い立ち'));
   // Conversation: the author asks, the AI may search, and only the changed settings come back.
-  const chat={...finished,action:'chat',sheet:'本質：強がる',message:'実在の人物を調べて生い立ちを補って',talk:[{role:'user',text:'前の相談'},{role:'ai',text:'前の返事'}]};
-  assert.equal((await story({...chat,message:''})).status,400);
+  const chat={...finished,action:'chat',sheet:'本質：強がる',message:'実在の人物を調べて生い立ちを補って',field:'past',current:'道場の娘',talk:[{role:'user',text:'前の相談'},{role:'ai',text:'前の返事'}]};
+  assert.equal((await story({...chat,message:''})).status,400);assert.equal((await story({...chat,field:'fixed'})).status,400);
   const talked=await (await story(chat)).json();
   assert.deepEqual(last.tools,[{type:'web_search'}]);assert.equal(last.model,'gpt-6.3-astra');
   assert.deepEqual(talked.changes,{past:'会津の下級武士の家'});assert.deepEqual(talked.sources,['https://example.org/soma']);assert.equal(talked.searched,false);

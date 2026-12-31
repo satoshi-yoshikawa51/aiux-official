@@ -306,8 +306,7 @@
     if(state.seed)state.seed.facts=filled(state.seed.facts);
     const grid=$('proposalGrid');grid.replaceChildren();
     // A change proposed in the conversation may replace a setting the author already wrote.
-    const candidates=Object.entries(state.ideas||{}).filter(([k,v])=>v.chat||!state.seed?.facts[k]);
-    paintTalk();
+    const candidates=Object.entries(state.ideas||{}).filter(([k])=>!state.seed?.facts[k]);
     const missing=fieldNames.filter(k=>k!=='fixed'&&!state.seed?.facts[k]&&!state.ideas?.[k]);
     $('suggestions').hidden=!missing.length&&!candidates.length;
     $('pendingCount').textContent='採用 '+Object.keys(state.accepted||{}).length+' / '+(candidates.length+missing.length);
@@ -316,7 +315,7 @@
     for(const [k,proposal] of candidates){
       const box=element('section','');box.className='proposal';
       const accepted=state.accepted?.[k],label=element('label',profileLabels[k]);
-      const badge=element('span',accepted?'採用済み':proposal.skip?'見送り':proposal.chat?'相談からの修正案':proposal.basis==='answer'?'回答から推定':'AIの創作案');
+      const badge=element('span',accepted?'採用済み':proposal.skip?'見送り':proposal.basis==='answer'?'回答から推定':'AIの創作案');
       badge.className='badge '+(accepted?'badge--success':'badge--ai');
       const input=element('textarea','');input.className='textarea';input.maxLength=800;
       input.value=accepted||proposal.value;input.rows=Math.max(2,Math.ceil(input.value.length/38));input.readOnly=!!accepted;input.id='proposal-'+k;
@@ -341,50 +340,56 @@
           state.accepted??={};state.accepted[k]=input.value.trim();proposal.skip=false;
           state.needsRewrite=true;info('reviewStatus','採用しました。必要に応じて下のボタンで脚本も更新できます。');
         }),true);
+        action('チャットで修正',change(()=>{proposal.chatOpen=!proposal.chatOpen;}));
         action('別案を出す',()=>reviewCall('again',k));
         action(proposal.skip?'候補に戻す':'見送る',change(()=>{proposal.skip=!proposal.skip;}));
       }
-      box.append(label,actions);grid.append(box);
-    }
-  }
-  function paintTalk(){
-    const log=$('talkLog');log.replaceChildren();
-    for(const t of state.talk||[]){
-      const row=element('div','');row.className='talk talk--'+t.role;
-      row.append(element('strong',t.role==='user'?'あなた':'AI'),element('p',t.text));
-      if(t.sources?.length){
-        const list=element('p','調べたページ：');list.className='small muted';
-        t.sources.forEach((u,i)=>{const a=element('a',new URL(u).hostname);a.href=u;a.target='_blank';a.rel='noopener noreferrer';list.append(i?'、':'',a);});
-        row.append(list,Object.assign(element('p','ウェブの内容には誤りもあります。大事な点は、リンク先で確かめてください。'),{className:'small muted'}));
+      box.append(label,actions);
+      if(proposal.chatOpen&&!accepted){
+        const chat=element('div','');chat.className='talk-box';
+        for(const t of proposal.talk||[]){
+          const row=element('div','');row.className='talk talk--'+t.role;
+          row.append(element('strong',t.role==='user'?'あなた':'AI'),element('p',t.text));
+          if(t.sources?.length){
+            const list=element('p','調べたページ：');list.className='small muted';
+            t.sources.forEach((u,i)=>{const a=element('a',new URL(u).hostname);a.href=u;a.target='_blank';a.rel='noopener noreferrer';list.append(i?'、':'',a);});
+            row.append(list,Object.assign(element('p','ウェブの内容には誤りもあります。大事な点は、リンク先で確かめてください。'),{className:'small muted'}));
+          }
+          chat.append(row);
+        }
+        const say=element('textarea','');say.className='textarea';say.rows=2;say.maxLength=1000;say.id='talkInput-'+k;
+        say.placeholder='例：実在の人物を調べて、史実に沿って補って／父親をもっと厳しい人にして';
+        say.setAttribute('aria-label',profileLabels[k]+'：AIへの修正の依頼');
+        const send=element('button','AIに送る');send.className='btn';send.type='button';send.onclick=()=>talkAbout(k,say.value.trim());
+        const status=element('p','');status.className='status';status.id='talkStatus-'+k;status.setAttribute('role','status');
+        chat.append(say,send,status);box.append(chat);
       }
-      log.append(row);
+      grid.append(box);
     }
   }
-  $('talkSend').onclick=async()=>{
-    const message=$('talkInput').value.trim();
-    if(workingReview||painting||busy||!state.portrait)return;
-    if(!message)return info('talkStatus','相談したいことを書いてください。',true);
+  // Chat about one proposal: the author says what to change, the AI rewrites that one field (and may look things up).
+  async function talkAbout(k,message){
+    const proposal=state.ideas?.[k];
+    if(workingReview||painting||busy||!state.portrait||!proposal)return;
+    const status='talkStatus-'+k;
+    if(!message)return info(status,'直したいことを書いてください。',true);
     workingReview=true;activeController=new AbortController();
     const ctl=activeController,limit=setTimeout(()=>ctl.abort('timeout'),230000);
-    const controls=document.querySelectorAll('#consult button,#consult textarea,#suggestions button,#suggestions textarea,#revise,#reset,#changeSeed,#comic button,#comic textarea,#comic input');
+    const controls=document.querySelectorAll('#suggestions button,#suggestions textarea,#revise,#reset,#changeSeed,#comic button,#comic textarea,#comic input');
     const locked=[...controls].filter(el=>!el.disabled);locked.forEach(el=>el.disabled=true);
-    info('talkStatus','考えています…（調べものがあると、2〜3分かかることがあります）');
+    info(status,'考えています…（調べものがあると、2〜3分かかることがあります）');
+    let note='',bad=false;
     try{
       const s=state.seed||{...blankSeed(),mode:'zero'};
-      const talk=(state.talk||[]).slice(-8).map(({role,text})=>({role,text}));
-      const reply=await storyCall('chat',s,state.history,{facts:fixedFacts(),sheet:sheetText(state.portrait),message,talk},ctl);
-      const changed=Object.entries(reply.changes||{}).filter(([k,v])=>fieldNames.includes(k)&&k!=='fixed'&&v.trim());
-      state.talk=[...(state.talk||[]),{role:'user',text:message},{role:'ai',text:reply.reply,sources:reply.sources}].slice(-12);
-      state.ideas??={};
-      for(const [k,value] of changed){
-        state.ideas[k]={value,basis:'creative',chat:true,reason:'相談：'+excerpt(message)};
-        if(state.accepted?.[k]){delete state.accepted[k];state.needsRewrite=true;}
-      }
-      $('talkInput').value='';save();
-      info('talkStatus',changed.length?'修正案を'+changed.length+'件、下の「設定の提案」に出しました。内容を直して「採用」を押すと設定に入ります。'+(reply.searched?'':'（今回はウェブ検索をしていません）'):'返事が届きました。');
-    }catch(e){info('talkStatus',ctl.signal.reason==='timeout'?'時間がかかりすぎました。もう一度お試しください。':e.message,true);}
-    finally{clearTimeout(limit);workingReview=false;activeController=null;locked.forEach(el=>el.disabled=false);paintReview();}
-  };
+      const talk=(proposal.talk||[]).slice(-8).map(({role,text})=>({role,text}));
+      const reply=await storyCall('chat',s,state.history,{facts:fixedFacts(),sheet:sheetText(state.portrait),message,talk,field:k,current:proposal.value},ctl);
+      const next=reply.changes?.[k]?.trim();
+      proposal.talk=[...(proposal.talk||[]),{role:'user',text:message},{role:'ai',text:reply.reply,sources:reply.sources}].slice(-12);
+      if(next){proposal.value=next;proposal.reason='チャットでの修正：'+excerpt(message);}
+      save();note=(next?'案を書き直しました。よければ「採用」を押してください。':'返事が届きました。案は変えていません。')+(reply.searched?'':'（今回はウェブ検索をしていません）');
+    }catch(e){note=ctl.signal.reason==='timeout'?'時間がかかりすぎました。もう一度お試しください。':e.message;bad=true;}
+    finally{clearTimeout(limit);workingReview=false;activeController=null;locked.forEach(el=>el.disabled=false);paintReview();info(status,note,bad);}
+  }
   $('fillSeed').onclick=()=>reviewCall('fill');
   $('refreshStory').onclick=()=>reviewCall('rewrite');
   $('rescript').onclick=()=>reviewCall('script');

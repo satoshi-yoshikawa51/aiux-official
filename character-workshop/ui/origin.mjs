@@ -48,15 +48,7 @@ export function origin(){
 export function review(){
  return `<section id="review" hidden>
   <div id="facts"></div>
-  <section id="consult" class="consult">
-    <h3>AIと相談して設定を直す</h3>
-    <p class="small muted">直したいことを、ふだんの言葉で頼めます。例：「実在の相馬主計を調べて、史実に沿って生い立ちを補って」「父親をもっと厳しい人にして」「年齢を二つ下げたい」。実在の人物や土地が関わるときは、AIがウェブで調べます。</p>
-    <div id="talkLog" class="talk-log" aria-live="polite"></div>
-    <label class="detail">AIへの相談<textarea class="textarea" id="talkInput" rows="3" maxlength="1000" placeholder="直したいこと、調べてほしいことを書いてください"></textarea></label>
-    <div class="actions">${button('AIに相談する',{id:'talkSend',variant:'primary'})}</div>
-    <p class="status" id="talkStatus" role="status"></p>
-  </section>
-  <details id="suggestions" open><summary>設定の提案（空欄の補完・相談からの修正案） <span id="pendingCount" class="badge"></span></summary>
+  <details id="suggestions" open><summary>設定の提案（空欄・未定の項目） <span id="pendingCount" class="badge"></span></summary>
     <div class="seed-row"><p class="small muted">採用した設定だけが、作画と書き出しに加わります。</p>${button('AIに空欄を提案してもらう',{id:'fillSeed'})}</div>
     <div id="proposalGrid"></div>
     <div class="actions">${button('採用した設定で人物シートと4コマの脚本を更新',{id:'refreshStory',hidden:true})}</div>
