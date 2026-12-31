@@ -2,7 +2,7 @@
   const blankSeed=()=>({mode:'seed',idea:'',facts:{},parsed:{},files:[],context:''});
   const isSetup=()=>!!state.setup;
   // "Undecided" typed into a field counts as empty, so the AI proposes it from the answers.
-  const undecided=v=>/^(未定|未設定|未決定|未確定|(まだ)?(決めて|決まって|考えて)(い)?ない|考え中|検討中|(わ|分)からない|(あと|後)で(決める|考える)?|おまかせ|お任せ|tbd|[?？]+)[。.]?$/i.test(v.trim());
+  const undecided=v=>v.trim().length<=40&&/未定|未設定|未決定|未確定|(決めて|決まって|考えて)(い)?(ない|ません)|考え中|検討中|(わ|分)から(ない|ん)|(あと|後)で(決め|考え)|おまかせ|お任せ|(考えて|決めて|提案して)(ください|ほしい|欲しい|くれ)?[。.！!]*$|tbd|^[?？]+$/i.test(v.trim());
   const filled=o=>Object.fromEntries(Object.entries(o||{}).filter(([,v])=>v.trim()&&!undecided(v)));
   const typed=s=>s.idea.trim()||Object.keys(filled(s.facts)).length||s.files.length;
   // A finished character reopened for more questions: its own data, the kind of pass and what to look at.

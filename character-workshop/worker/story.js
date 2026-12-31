@@ -52,8 +52,9 @@ const revisitPrompt={
   deepen:['これは完成済みの人物の深掘り。revisit.requestは作者がもっと知りたい点、revisit.currentSheetは今の人物シート。answersの先頭revisit.answersBefore件は以前の回答、その後が今回の回答。requestの点について、まだ回答に表れていない面が見える場面を問う。既に分かっていることを聞き直さない。','今の人物シートを土台に、今回の回答で分かったことを加えて全項目を書き直す。requestと関係のない項目は大きく変えない。sceneは今回分かった面が結に表れる新しい4コマにする。'],
   revise:['これは完成済みの人物の修正。revisit.requestは作者が直したい点、revisit.currentSheetは今の人物シート。answersの先頭revisit.answersBefore件は以前の回答、その後が今回の回答。requestの点について、作者が本当はどうしたいのかが選択で分かる場面を問う。今のシートの記述を前提にせず、直したい方向を決めつけない。','requestの点は、作者の指定と今回の回答を最優先して書き直す。以前の回答や今のシートと食い違う部分は、新しい方に合わせる。requestと関係のない項目はできるだけ保つ。sceneは直した後の人物で新しい4コマにする。']
 };
+// Authors write it many ways ("まだ未定。よく考えて"), so any short value that says so counts.
 // "Undecided" written into a field is not a setting. It is treated as an empty field, so the answers can fill it.
-const undecided=v=>/^(未定|未設定|未決定|未確定|(まだ)?(決めて|決まって|考えて)(い)?ない|考え中|検討中|(わ|分)からない|(あと|後)で(決める|考える)?|おまかせ|お任せ|tbd|[?？]+)[。.]?$/i.test(v.trim());
+const undecided=v=>v.trim().length<=40&&/未定|未設定|未決定|未確定|(決めて|決まって|考えて)(い)?(ない|ません)|考え中|検討中|(わ|分)から(ない|ん)|(あと|後)で(決め|考え)|おまかせ|お任せ|(考えて|決めて|提案して)(ください|ほしい|欲しい|くれ)?[。.！!]*$|tbd|^[?？]+$/i.test(v.trim());
 function storySpec(d){
   if(!d||!['extract','start','ask','finish','fill','again','rewrite','script'].includes(d.action)||
     !['seed','existing','zero'].includes(d.mode)||!isText(d.idea,12000)||

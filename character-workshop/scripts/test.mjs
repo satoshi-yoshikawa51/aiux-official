@@ -150,7 +150,7 @@ try{
   assert.equal(started.question,'夜の橋。浪人が行く手を塞いだ。どうする？');assert(!('event' in started));assert(!('name' in started.extracted));
   assert.equal(last.input[0].content[1].image_url,image);
   // "Undecided" in a field is an empty field: it is not sent as a fact, and the answers are used to propose it.
-  const vague=await story({...finished,action:'ask',history:archive.slice(0,3),facts:{...finished.facts,past:'未定'}});
+  const vague=await story({...finished,action:'ask',history:archive.slice(0,3),facts:{...finished.facts,past:'まだ未定。よく考えて'}});
   assert.equal(vague.status,200);
   const sentInput=JSON.parse(last.input[0].content[0].text);
   assert(!('past' in sentInput.facts)&&sentInput.undecided.includes('生い立ち'));
