@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // キャラクター工房（/character-workshop/）は相対URLで通信するので、末尾スラッシュが要る。
+  // Nextの「末尾スラッシュを外す」既定を切り、下の redirects で工房以外にだけ掛け直している
+  skipTrailingSlashRedirect: true,
   async rewrites() {
     return [
       // 自己完結の3DゲームHTML（public/game/index.html）を /game で配信
@@ -12,6 +15,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // 末尾スラッシュつきのURLは、これまでどおり外した方へ恒久（308）で送る。
+      // 例外は /character-workshop/ だけ（→ src/app/character-workshop/）
+      { source: "/:path((?!character-workshop/$).+)/", destination: "/:path", permanent: true },
       // 「いぬがたり」は /cheer で公開したあとに /inugatari へ移した。
       // 旧URLで貼られたリンクが死なないよう恒久（308）で送る
       { source: "/cheer", destination: "/inugatari", permanent: true },

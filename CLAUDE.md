@@ -18,6 +18,7 @@ npm run img:optimize # 表示に使う画像を軽量化（元画像は残す）
 npm run ga:report    # GA4のデータをAPIで取ってレポート表示（要 環境変数）
 npm run yonkoma:list  # 4コマを描ける対象(slug)と入稿済みの一覧
 npm run yonkoma:video # 入稿済み4コマをショート動画(mp4)にする（要 ffmpeg-static、API不要）
+npm run cw:test       # キャラクター工房の通し確認（先に npm run build。OpenAIは偽物）
 ```
 
 4コマのネーム・ネタ作りは人間の仕事（AIに生成させない方針）。**入稿はデータ編集不要で、
@@ -137,6 +138,12 @@ GitHub Actions が外部から取得してコミットする：
 - `/news`（Prism）と `/zukan` は `robots: { index: false }`。`sitemap.ts` にも意図的に入れていない。
 - `PrismNews/` はサイト本体とは無関係の SwiftUI iPhoneアプリ（Xcodeで開くもの）。Webのビルド対象ではない。
 - `ComixaiAcademy/` は Expo製の学習アプリ。**サイトとは別プロジェクト**で、検証も別（`npm run typecheck` と `npx expo export --platform web`）。触るときは `ComixaiAcademy/CLAUDE.md` と `ComixaiAcademy/README.md` を読む。とくに**3Dアバターの手当て**は、道具の順番と「試して駄目だったやり方」がREADMEにまとまっている。
+- `character-workshop/` と `/character-workshop/` は「キャラクター工房」。ChatGPTで作った元版の移植で、
+  **ここだけ OpenAI API** を使う（Claude APIに置き換えない）。画面・設問・プロンプト・3Dモデルは
+  キット（`character-workshop/ui/` `worker/`）が持ち、本体側は受け口（`src/app/character-workshop/`）だけ。
+  見た目も本体のデザイントークンではなくキットのCSS。触るときは **`docs/character-workshop.md`** と
+  `character-workshop/CLAUDE.md` を読む。検証は `npm run build` のあと `npm run cw:test`。
+  **末尾スラッシュつきが正のURL**で、`next.config.ts` に例外がある。
 - `/academy` のメインビジュアルは、アプリのWeb版を `?demo=1` で iframe に入れている（→ `ComixaiAcademy/src/lib/demo.ts`）。体験モードの決まりごと（1本目だけ／ガチャはかんばん／記録を残さない）はそのファイル1つに集めてある。**宣伝用の別ビルドは作らない。**
 
 ## Git

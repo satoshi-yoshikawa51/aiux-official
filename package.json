@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "npm --prefix character-workshop run build",
     "dev": "next dev",
+    "prebuild": "npm --prefix character-workshop run build",
     "build": "next build",
     "start": "next start",
     "og:glossary": "node --experimental-strip-types scripts/generate-og-images.mjs",
@@ -19,7 +21,8 @@
     "guide:heroes": "node scripts/generate-guide-heroes.mjs",
     "img:optimize": "node scripts/optimize-images.mjs",
     "ga:report": "node scripts/ga-report.mjs",
-    "sc:report": "node scripts/sc-report.mjs"
+    "sc:report": "node scripts/sc-report.mjs",
+    "cw:test": "npm --prefix character-workshop test && node scripts/character-workshop-test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.111.0",
@@ -30,6 +33,7 @@
     "@next/third-parties": "^16.2.7",
     "@phosphor-icons/web": "^2.1.2",
     "@types/three": "^0.185.1",
+    "@vercel/blob": "^3.0.1",
     "gpt-tokenizer": "^3.4.0",
     "next": "16.2.1",
     "react": "19.2.4",

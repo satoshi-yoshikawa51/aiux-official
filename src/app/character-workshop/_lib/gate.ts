@@ -1,0 +1,115 @@
+/* ============================================================
+   キャラクター工房｜入口・利用案内・ログアウト後の画面。
+
+   見た目の枠（ヘッダー、青い粒子のカズエ、フッター）はキットの gatePage が持つ。
+   ここは、その中に差し込む本文だけを組み立てる。クラス名はキットの
+   ui/components.css のもの。本体サイトのデザイントークンは使わない
+   （工房は黒とグレーの制作画面で、本体とは別の見た目）。
+   ============================================================ */
+import { gateHtml } from "../../../../character-workshop/dist/server/index.js";
+import type { Config } from "./config";
+
+const esc = (s: string) =>
+  s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+
+export function page(body: string, status = 200, headers: Record<string, string> = {}): Response {
+  return new Response(gateHtml.replace("__GATE_BODY__", () => body), {
+    status,
+    headers: {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "no-store",
+      "X-Content-Type-Options": "nosniff",
+      // no-referrer にすると、フォーム送信の Origin が "null" になって自分の入口で弾かれる。
+      // 同じサイト内にだけ送り、外へのリンクには何も付けない
+      "Referrer-Policy": "same-origin",
+      "X-Robots-Tag": "noindex",
+      ...headers,
+    },
+  });
+}
+
+/** 利用にあたっての約束ごと。入口と「利用について」の両方に出す */
+function notes(cfg: Config): string {
+  const { text, image } = cfg.limits;
+  return `<section class="panel"><div class="panel-body">
+<h2>利用について</h2>
+<ul>
+  <li>入力した文章と参考画像は、質問・人物シート・作画をつくるために <strong>OpenAI のAPI</strong> へ送られます。個人情報や、外に出せない資料は入れないでください。</li>
+  <li>つくったキャラは、このサイトの非公開の保存先に置かれ、<strong>あなたのアカウントからだけ</strong>開けます。運営が中身を公開したり、宣伝に使ったりすることはありません。</li>
+  <li>書きかけの下書きと画像は、お使いのブラウザにも残ります。共用のパソコンでは、使い終わったらログアウトして「この端末のデータを消す」を押してください。</li>
+  <li>参考画像は、自分で描いたものか、使ってよいと確認できたものだけにしてください。</li>
+  <li>生成された文章と絵はAIによるものです。そのまま発表する前に、内容と権利をご自身で確かめてください。</li>
+</ul>
+<h2>1日に使える回数</h2>
+<table><tbody>
+  <tr><th>AIとのやり取り（質問・人物シート）</th><td>${text.userDay}回まで</td></tr>
+  <tr><th>脚本の書き直し・設定の提案・チャットでの修正</th><td>${cfg.limits.scriptUserDay}回まで</td></tr>
+  <tr><th>作画（4コマ1ページ）</th><td>${image.userDay}回まで</td></tr>
+  <tr><th>保存できるキャラ</th><td>${cfg.limits.characters}人まで</td></tr>
+</tbody></table>
+<p>回数は日本時間の0時に戻ります。利用が集中した日は、全体の上限で早めに止まることがあります。運営の費用でまかなっているため、ご理解ください。</p>
+</div></section>`;
+}
+
+/** 未ログインの入口 */
+export function gateBody(cfg: Config, message = ""): string {
+  const alert = message ? `<p class="notice notice--warning" role="alert">${esc(message)}</p>` : "";
+  if (!cfg.secret || cfg.access === "closed") {
+    // 運営者のコードだけは通す（準備中でも自分で確認できるように）
+    return `${alert}<section class="panel"><div class="panel-body">
+<h2>ただいま準備中です</h2>
+<p>キャラクター工房は公開の準備をしています。もうしばらくお待ちください。</p>
+${cfg.secret && cfg.adminCodes.length ? `<details><summary>運営者の方</summary>${form(cfg, "invite")}</details>` : ""}
+</div></section>`;
+  }
+  const lead =
+    cfg.access === "invite"
+      ? `<h2>招待コードを入力してください</h2><p>いまは招待制のテスト公開です。受け取ったコードを入れると、あなた専用の工房が開きます。${cfg.sharedCodes.length ? "つくったキャラは、このブラウザから続きを開けます。" : "同じコードなら、別の端末でも続きから使えます。"}</p>`
+      : `<h2>工房に入る</h2><p>登録は要りません。「はじめる」を押すと、このブラウザ専用の工房が開きます。</p>`;
+  return `${alert}<section class="panel"><div class="panel-body">${lead}${form(cfg, cfg.access)}</div></section>${notes(cfg)}`;
+}
+
+function form(cfg: Config, mode: "invite" | "open"): string {
+  const code = `<label class="detail">招待コード<input class="textarea" name="code" type="password" autocomplete="off" maxlength="100"${mode === "invite" ? " required" : ""}></label>`;
+  return `<form method="post" action="./enter">
+${mode === "invite" ? code : ""}
+<label class="agree"><input type="checkbox" name="agree" value="yes" required><span>下の「利用について」を読み、同意します。</span></label>
+<div class="actions"><button class="btn btn--primary" type="submit">${mode === "invite" ? "工房に入る" : "はじめる"}</button></div>
+${mode === "open" && (cfg.inviteCodes.length || cfg.adminCodes.length || cfg.sharedCodes.length) ? `<details><summary>招待コードをお持ちの方</summary>${code}</details>` : ""}
+</form>`;
+}
+
+/** ブラウザに残った、そのアカウントの下書きと画像DBを消すスクリプト */
+function wipeScript(scope: string, auto: boolean): string {
+  return `<script>(()=>{const s=${JSON.stringify(scope)};const wipe=()=>{try{const k='comixai-character-workshop-v1:'+s;localStorage.removeItem(k);localStorage.removeItem(k+'-previous');indexedDB.deleteDatabase('comixai-paint-v1:'+s);}catch{}const n=document.getElementById('wiped');if(n)n.hidden=false;const b=document.getElementById('wipe');if(b)b.hidden=true;};const b=document.getElementById('wipe');if(b)b.onclick=wipe;${auto ? "wipe();" : ""}})()</script>`;
+}
+
+/** ログイン中に開く「利用について」。今日の残り回数と、データの消し方 */
+export function aboutBody(cfg: Config, used: { text: number; image: number }): string {
+  const left = (limit: number, n: number) => Math.max(0, limit - n);
+  return `<section class="panel"><div class="panel-body">
+<h2>今日の残り</h2>
+<table><tbody>
+  <tr><th>AIとのやり取り</th><td>あと ${left(cfg.limits.text.userDay, used.text)}回</td></tr>
+  <tr><th>作画</th><td>あと ${left(cfg.limits.image.userDay, used.image)}回</td></tr>
+</tbody></table>
+<div class="actions"><a class="btn btn--primary" href="./">工房に戻る</a></div>
+</div></section>
+${notes(cfg)}
+<section class="panel"><div class="panel-body">
+<h2>データを消す</h2>
+<p>サーバーに保存したあなたのキャラ（文章と画像）を、すべて消します。元には戻せません。</p>
+<form method="post" action="./erase" onsubmit="return confirm('保存したキャラをすべて消します。元には戻せません。よろしいですか？')">
+<div class="actions"><button class="btn btn--danger" type="submit">保存したキャラをすべて消す</button></div>
+</form>
+</div></section>`;
+}
+
+export function leftBody(scope: string, erased: boolean): string {
+  return `<section class="panel"><div class="panel-body">
+<h2>${erased ? "保存したキャラを消しました" : "ログアウトしました"}</h2>
+<p>${erased ? "サーバーと、この端末に残っていた下書き・画像を消しました。" : "この端末のブラウザには、書きかけの下書きと画像が残っています。共用のパソコンなら、ここで消しておいてください。"}</p>
+<p id="wiped" class="notice notice--info" role="status" hidden>この端末のデータを消しました。</p>
+<div class="actions">${erased ? "" : `<button class="btn" id="wipe" type="button">この端末のデータを消す</button>`}<a class="btn btn--primary" href="./">${erased ? "工房に戻る" : "入口に戻る"}</a></div>
+</div></section>${wipeScript(scope, erased)}`;
+}
