@@ -2414,6 +2414,72 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "productivity-paradox": {
+    caption: "速くなったのは、流れの一部だけ",
+    render: () => (
+      <Svg h={330} title="作業が速くなっても全体の成果が変わらない理由の図解">
+        <T x={300} y={22} text="届くまでの日数を決めるのは、止まっている場所" size={13.5} color={INK} />
+        <B x={30} y={44} w={160} h={60} label="資料を作る" sub="2時間 → 30分" fill={YELLOW} />
+        <AH x1={194} x2={216} y={74} />
+        <B x={220} y={44} w={160} h={60} label="承認を待つ" sub="3日のまま" dashed={true} />
+        <AH x1={384} x2={406} y={74} />
+        <B x={410} y={44} w={160} h={60} label="お客さんへ" sub="ほぼ同じ日に届く" />
+        <AV x={300} y1={108} y2={140} />
+        <B x={30} y={146} w={540} h={56} label="測るのは「何分速くなったか」より「何日で届いたか」" sub="AIを使う前の数字も、先に取っておく" fill={YELLOW} />
+        <B x={30} y={218} w={540} h={56} label="いちばん長く止まっている場所から見直す" sub="必要なのは、AIではなく手順の整理かもしれない" />
+        <T x={300} y={308} text="浮いた時間の使い道は、先に決めておく" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "device-fingerprinting": {
+    caption: "消せる目印と、消せない特徴",
+    render: () => (
+      <Svg h={330} title="Cookieとデバイスフィンガープリントの違いの図解">
+        <T x={300} y={22} text="同じ人だと見分ける、2つのやり方" size={13.5} color={INK} />
+        <B x={30} y={44} w={255} h={58} label="Cookie" sub="端末にメモを置く" />
+        <B x={315} y={44} w={255} h={58} label="フィンガープリント" sub="端末の特徴を読み取る" fill={YELLOW} />
+        <AV x={157} y1={106} y2={134} />
+        <AV x={442} y1={106} y2={134} />
+        <B x={30} y={140} w={255} h={58} label="自分で消せる" sub="設定画面から見て、削除できる" />
+        <B x={315} y={140} w={255} h={58} label="消すものがない" sub="集められたと気づきにくい" dashed={true} />
+        <B x={30} y={218} w={540} h={56} label="だから、集める側の説明がいっそう大事になる" sub="何を、何のために、どうすれば止められるか" />
+        <T x={300} y={308} text="目的が正しくても、黙って集めてよい理由にはならない" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "model-weights": {
+    caption: "何が持ち出されたかで、重大さが変わる",
+    render: () => (
+      <Svg h={326} title="AIを形づくる3つのものと重みの役割の図解">
+        <T x={300} y={22} text="AIの実力が詰まっているのは、どれか" size={13.5} color={INK} />
+        <B x={30} y={44} w={160} h={60} label="コード" sub="設備や手順" />
+        <B x={220} y={44} w={160} h={60} label="学習データ" sub="食材" />
+        <B x={410} y={44} w={160} h={60} label="重み" sub="料理人の腕" fill={YELLOW} />
+        <AV x={490} y1={108} y2={140} />
+        <B x={30} y={146} w={540} h={56} label="重みがあれば、学習を飛ばして動かせる可能性がある" sub="作り手が外側に置いた安全対策も、通らずに済んでしまう" />
+        <B x={30} y={218} w={540} h={52} label="一度広まると、取り戻せない" dashed={true} />
+        <T x={300} y={304} text="流出のニュースは「重みは含まれるか」を見る" size={13} color={INK} />
+      </Svg>
+    ),
+  },
+  "cuda": {
+    caption: "乗り換えにくさは、ソフトの側にあった",
+    render: () => (
+      <Svg h={330} title="CUDAが乗り換えにくさを生むしくみの図解">
+        <T x={300} y={22} text="速い半導体があっても、すぐには移れない理由" size={13.5} color={INK} />
+        <B x={30} y={42} w={540} h={48} label="AIのソフト" sub="多くがCUDAを前提に書かれている" />
+        <AV x={157} y1={94} y2={118} />
+        <AV x={442} y1={94} y2={118} />
+        <B x={30} y={122} w={255} h={56} label="CUDA" sub="NVIDIA専用の土台" fill={YELLOW} />
+        <B x={315} y={122} w={255} h={56} label="ほかの土台" sub="書き直しと調整が必要" dashed={true} />
+        <AV x={157} y1={182} y2={206} />
+        <AV x={442} y1={182} y2={206} />
+        <B x={30} y={210} w={255} h={56} label="NVIDIAのGPU" sub="そのまま動く" fill={YELLOW} />
+        <B x={315} y={210} w={255} h={56} label="AMDやTPUなど" sub="各社の半導体" />
+        <T x={300} y={306} text="AIが書き直しを手伝えば、この堀は浅くなるかもしれない" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {

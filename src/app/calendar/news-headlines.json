@@ -1,7 +1,42 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-30T02:10:45.592Z",
+  "updatedAt": "2026-12-31T01:54:32.020Z",
   "items": [
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-30T14:28:47.000Z",
+      "titleJa": "GoogleのGemini AIコード流出、FBIが捜査開始",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-30T13:00:00.000Z",
+      "titleJa": "Nvidia、AI企業への出資を爆発的に拡大",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "lang": "en",
+      "date": "2026-12-30T11:00:48.000Z",
+      "titleJa": "Google、発表時に大々的に宣伝したPixelのAI機能をまたも削除",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+    },
+    {
+      "title": "知的障害者への侮蔑語で人間を揶揄 MetaのAI責任者が謝罪",
+      "url": "https://japan.cnet.com/article/35257162/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-30T21:42:00.000Z",
+      "image": "https://japan.cnet.com/storage/2026/12/31/930ab8a746ea10fd19412c9f57ac5ac6/large.jpg"
+    },
     {
       "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
       "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
@@ -16,26 +51,8 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-29T16:05:00.000Z",
-      "titleJa": "NVIDIAが2023年以降に投じた最大級のスタートアップ投資――AIラボからロボットまで",
+      "titleJa": "2023年以降のNvidia最大級のスタートアップ投資——AIラボからロボットまで",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-29T13:00:00.000Z",
-      "titleJa": "Claudeのオフィススイートは、職場の\"スロップ化\"へ向かう必然の一歩",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=2.5956566701138%2C0%2C94.808686659772%2C100&w=1200"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge",
-      "lang": "en",
-      "date": "2026-12-29T11:11:29.000Z",
-      "titleJa": "Anthropic、ユーザーのデバイスを密かにスキャンしていたClaudeの機能を削除",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -53,6 +70,14 @@
       "lang": "ja",
       "date": "2026-12-29T23:00:00.000Z",
       "image": "https://image.itmedia.co.jp/business/articles/2612/30/cover_news001.jpg"
+    },
+    {
+      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-29T22:29:31.000Z",
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004477/10016216/2048"
     },
     {
       "title": "設定や障害対応もAI 8割の事業者網が自律化",
@@ -79,48 +104,21 @@
       "image": "https://japan.cnet.com/storage/2026/12/30/a22be048b8a39dc350122cc3dc636ec2/large.jpg"
     },
     {
-      "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
-      "source": "日本経済新聞",
-      "lang": "ja",
-      "kind": "buzz",
-      "count": 128,
-      "date": "2026-12-29T16:55:56.000Z",
-      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101651029122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.94&fp-y=0.67&h=630&w=1200&s=ad4eae70e9ed6a8c10182b80ffe0dbd4"
-    },
-    {
-      "title": "障害福祉現場向けDXアプリ「AI支援さん」、過去の支援記録を横断検索して回答する「ナラティブAI機能（AI相談・利用者情報検索）」を提供開始",
-      "url": "https://ascii.jp/elem/000/004/465/4465141/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-29T13:00:00.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
-      "title": "A Lab、AIエージェントの実行・統制を担う「J Claw」と、AIエージェントによる業務運営プラットフォーム「J Claw Studio」を提供開始",
-      "url": "https://ascii.jp/elem/000/004/465/4465142/?rss",
-      "source": "ASCII.jp",
-      "lang": "ja",
-      "date": "2026-12-29T12:00:27.000Z",
-      "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg"
-    },
-    {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-28T20:33:01.000Z",
-      "titleJa": "OpenAIが自社のロードマップを先回りで実装したら――2027年のAI起業家への5つの教訓",
+      "titleJa": "OpenAIに自社ロードマップを先取りされたら——2027年のAI創業者への5つの教訓",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-27T19:32:22.000Z",
-      "titleJa": "Google、Geminiが暗号を弱体化させるのを防ぐガードレールを追加と発表",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+      "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+      "source": "ITmedia AI＋",
+      "lang": "ja",
+      "date": "2026-12-28T02:00:00.000Z",
+      "image": "https://image.itmedia.co.jp/mn/articles/2612/28/cover_news031.jpg"
     }
   ]
 }
