@@ -57,6 +57,7 @@ async function artRequest(request,env,json,path){
     if(d.refs.length)body.images=d.refs.map(r=>({image_url:r.image}));
   }
   if(!env.OPENAI_API_KEY)return json({error:'AI未接続です。管理者にお問い合わせください。'},503);
+  if(env.SAFETY_ID)body.safety_identifier=env.SAFETY_ID;
   const ctl=new AbortController();
   const timer=setTimeout(()=>ctl.abort(),170000);
   const stop=()=>ctl.abort();
