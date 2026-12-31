@@ -227,13 +227,34 @@
   $('back').onclick=back; $('revise').onclick=back;
   $('export').onclick=()=>download(state);
   $('oldExport').onclick=()=>download(legacy);
-  function download(data){
+  function sheetLines(data){
     const p=data.portrait;
-    const text=['COMIXAI Studio｜キャラクター工房',...seedExport(data),'作者の回答',...data.history.map(x=>x.q+'\n'+x.a),
+    return ['COMIXAI Studio｜キャラクター工房',...seedExport(data),'作者の回答',...data.history.map(x=>x.q+'\n'+x.a),
       ...(p?[p.written?'回答から組み立てた案':'AIの提案',...portraitSections(p).map(([k,v])=>k+'\n'+v)]:
-      ['下書き',data.question,data.options?.[data.choice]||'',data.draft||''])].join('\n\n');
-    const url=URL.createObjectURL(new Blob(['\uFEFF',text],{type:'text/plain;charset=utf-8'}));
-    const a=document.createElement('a');a.href=url;a.download='キャラクター工房_人物シート.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+      ['下書き',data.question,data.options?.[data.choice]||'',data.draft||''])];
+  }
+  function saveFile(parts,type,file){
+    const url=URL.createObjectURL(new Blob(parts,{type}));
+    const a=document.createElement('a');a.href=url;a.download=file;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+  }
+  const fileName=data=>'キャラクター工房_'+((data.accepted?.name||data.seed?.facts?.name||'人物シート').replace(/[\\/:*?"<>|\s]+/g,'_').slice(0,30)||'人物シート');
+  function download(data){saveFile(['\uFEFF',sheetLines(data).join('\n\n')],'text/plain;charset=utf-8',fileName(data)+'.txt');}
+  // One self-contained HTML file: the sheet and the drawn comic, readable offline in any browser.
+  $('exportAll').onclick=async()=>{
+    const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    let image=$('comicImage').getAttribute('src')||'';
+    try{
+      if(image&&!image.startsWith('data:')){
+        const blob=await (await fetch(image)).blob();
+        image=await new Promise((ok,ng)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=ng;r.readAsDataURL(blob);});
+      }
+    }catch{image='';}
+    const [title,...blocks]=sheetLines(state);
+    const body=blocks.map(b=>{const [head,...rest]=b.split('\n');return rest.length?'<h2>'+esc(head)+'</h2><p>'+esc(rest.join('\n'))+'</p>':'<p>'+esc(head)+'</p>';}).join('\n');
+    const name=fileName(state);
+    saveFile(['<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(name)+'</title>'+
+      '<style>body{font-family:sans-serif;line-height:1.8;max-width:760px;margin:0 auto;padding:24px;color:#222}h1{font-size:20px}h2{font-size:15px;margin:28px 0 4px;border-bottom:1px solid #ccc}p{white-space:pre-wrap;margin:4px 0}img{max-width:100%;height:auto;margin-top:24px}</style>'+
+      '<h1>'+esc(title)+'</h1>\n'+body+(image?'\n<h2>4コマ</h2><img alt="4コマ漫画" src="'+image+'">':'')+'</html>'],'text/html;charset=utf-8',name+'.html');
   };
   /* PAINT */
   /* SHELF */
