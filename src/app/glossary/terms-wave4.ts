@@ -4908,6 +4908,7 @@ export const TERMS_WAVE4: GlossaryTerm[] = [
       { label: "用語：NVIDIA（CUDAを育ててきた会社）", href: "/glossary/nvidia" },
       { label: "用語：AI半導体（GPU以外の選択肢も含めた全体像）", href: "/glossary/ai-chip" },
       { label: "用語：ローカルLLM（手元のパソコンで動かすAI）", href: "/glossary/local-llm" },
+      { label: "比較：CUDAとGPUの違い", href: "/vs/cuda-vs-gpu" },
     ],
     relatedSlugs: ["nvidia", "gpu", "ai-chip", "local-llm", "export-control", "data-center"],
     faq: [
