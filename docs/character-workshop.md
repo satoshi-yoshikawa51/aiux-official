@@ -151,6 +151,6 @@ SET cw:halt 1
 
 ## OGP（URLを貼ったときのカード）
 
-画像は `public/og/character-workshop.png`（1200×630）。作者が作ったnoteサムネ（1280×670）を、そのまま寸法だけ合わせたもの。
+画像は `public/og/character-workshop.png`（1200×630）。COMIXAIのロゴと「キャラクター工房」、コピー、質問カードの見本を組んだもの。粒子の侍は、作者のnoteサムネから切り出している。
 画面はキットが組むので、タグは受け口側（`_lib/gate.ts` の `SOCIAL`）で head に足している。入口と工房の両方に出る。
 検索エンジンには出さない設定（noindex）のまま。
