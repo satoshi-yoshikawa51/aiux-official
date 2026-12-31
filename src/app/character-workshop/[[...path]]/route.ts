@@ -20,7 +20,7 @@
 import { randomUUID } from "node:crypto";
 import workshop from "../../../../character-workshop/dist/server/index.js";
 import { BASE, HOSTED, config, today, type Config } from "../_lib/config";
-import { aboutBody, gateBody, leftBody, page, SOCIAL } from "../_lib/gate";
+import { aboutBody, gateBody, leftBody, page, ANALYTICS, SOCIAL } from "../_lib/gate";
 import { ledger, type Check, type Ledger } from "../_lib/ledger";
 import { objects } from "../_lib/objects";
 import {
@@ -97,7 +97,7 @@ async function workshopPage(res: Response, uid: string, admin: boolean): Promise
   const hide = admin ? "" : "<style>.art-row:has(#checkKey){display:none}</style>";
   // 画風設定は運営者だけ。画面はこの印を見て、入口を出すかどうかを決める（守るのはサーバー側）
   const html = (await res.text())
-    .replace("</head>", () => `${SOCIAL}${hide}${tag}</head>`)
+    .replace("</head>", () => `${SOCIAL}${ANALYTICS}${hide}${tag}</head>`)
     .replace("<body>", () => `<body data-owner="${admin ? 1 : 0}">`);
   const headers = new Headers(res.headers);
   headers.set("X-Robots-Tag", "noindex");

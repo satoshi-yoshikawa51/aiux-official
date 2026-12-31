@@ -155,3 +155,24 @@ SET cw:halt 1
 画面はキットが組むので、タグは受け口側（`_lib/gate.ts` の `SOCIAL`）で head に足している。入口と工房の両方に出る。
 検索エンジンには出さない設定（noindex）のまま。
 画像を替えるときは、ファイル名も変える（`-v3` など）。noteやXは画像をURLで覚えているので、同じ名前のまま中身を替えても古い画像が出続ける。
+
+## 計測（Googleアナリティクス）
+
+本体サイトと同じ計測ID。**本番（`VERCEL_ENV=production`）だけ**に入る（`_lib/gate.ts` の `ANALYTICS`）。
+送るのは回数だけで、入力した文章・選んだ答え・キャラの中身は送らない。ページのURLも `?` 以降を落とす。
+
+| イベント | いつ |
+|---|---|
+| `cw_enter` | 入口で「入る／はじめる」を押した |
+| `cw_start` / `cw_resume` | 質問を始めた／続きから再開した |
+| `cw_answer`（`step`） | 質問に答えた（その画面で何問目か） |
+| `cw_sheet_done` | 人物シートが表示された |
+| `cw_proposal_fill` / `_adopt` / `_again` / `_skip` | 設定の提案を頼んだ／採用／別案／見送り |
+| `cw_chat_open` / `cw_chat_send` | 「チャットで修正」を開いた／送った |
+| `cw_sheet_refresh` / `cw_rescript` | 人物シートと脚本を更新／脚本だけ書き直し |
+| `cw_draw` / `cw_draw_done` | 作画を始めた／絵が表示された |
+| `cw_download`（`kind`: all / text / image） | ダウンロードした |
+| `cw_revise` / `cw_new` | 最後の回答を編集／新しいキャラを作る |
+
+どこで離脱しているかは、`cw_enter → cw_start → cw_sheet_done → cw_draw_done → cw_download` の数を並べれば分かる。
+ボタンを足したら、`GA_CLICKS` に id を1行足す。
