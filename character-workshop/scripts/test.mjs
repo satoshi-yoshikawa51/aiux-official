@@ -140,6 +140,7 @@ globalThis.fetch=async (_,init)=>{
   if(fields.ideas)reply.ideas=Object.fromEntries(Object.keys(fields.ideas.properties).map(k=>[k,{reason:'黙って稽古した答えから',value:'別案',basis:'creative'}]));
   if(fields.options)Object.assign(reply,{where:'夜の橋',event:'浪人が行く手を塞いだ',ask:'どうする？',options:malformed?Array(8).fill('同じ'):options});
   if(fields.total)reply.total=8;
+  if(fields.changes){reply.changes=Object.fromEntries(Object.keys(fields.changes.properties).map(k=>[k,k==='past'?'会津の下級武士の家':'']));reply.sources=['https://example.org/soma','javascript:alert(1)'];}
   if(fields.scene)reply.scene=['出会い','ためらい','急変','別れ'];
   return Response.json({status:'completed',output:[{content:[{type:'output_text',text:JSON.stringify(reply)}]}]});
 };
@@ -154,6 +155,12 @@ try{
   assert.equal(vague.status,200);
   const sentInput=JSON.parse(last.input[0].content[0].text);
   assert(!('past' in sentInput.facts)&&sentInput.undecided.includes('生い立ち'));
+  // Conversation: the author asks, the AI may search, and only the changed settings come back.
+  const chat={...finished,action:'chat',sheet:'本質：強がる',message:'実在の人物を調べて生い立ちを補って',talk:[{role:'user',text:'前の相談'},{role:'ai',text:'前の返事'}]};
+  assert.equal((await story({...chat,message:''})).status,400);
+  const talked=await (await story(chat)).json();
+  assert.deepEqual(last.tools,[{type:'web_search'}]);assert.equal(last.model,'gpt-6.3-astra');
+  assert.deepEqual(talked.changes,{past:'会津の下級武士の家'});assert.deepEqual(talked.sources,['https://example.org/soma']);assert.equal(talked.searched,false);
   // A new strip only: needs the sheet and the previous script, returns four panels and nothing else.
   const rescript={...finished,action:'script',sheet:'本質：強がる',previous:['a','b','c','d']};
   assert.equal((await story({...rescript,sheet:''})).status,400);

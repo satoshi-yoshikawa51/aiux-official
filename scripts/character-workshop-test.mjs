@@ -242,7 +242,7 @@ try {
   assert.notEqual((await rescript()).status, 429);
   const tooMany = await rescript();
   assert.equal(tooMany.status, 429);
-  assert.match((await tooMany.json()).error, /脚本の書き直しは上限（1回）/);
+  assert.match((await tooMany.json()).error, /合わせて上限（1回）/);
   // ログイン中でも入口を開けて、別のコードで入り直せる
   const again = await get("/login", { Cookie: a.cookie });
   assert.equal(again.status, 200);
