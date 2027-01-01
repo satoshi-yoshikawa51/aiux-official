@@ -2286,6 +2286,7 @@ const TERMS_BATCH4: GlossaryTerm[] = [
     ],
     links: [
       { label: "AIの75年史をスクロールで読む「AI歴史絵巻」", href: "/history" },
+      { label: "比較：CUDAとGPUの違い", href: "/vs/cuda-vs-gpu" },
     ],
     relatedSlugs: ["deep-learning", "parameter", "edge-ai"],
     faq: [
