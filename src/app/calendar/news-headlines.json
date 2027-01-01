@@ -1,14 +1,38 @@
 {
   "_comment": "AIニュースの見出し（自動生成）。scripts/fetch-ai-news.mjs が毎朝更新する。手で編集しないこと。",
-  "updatedAt": "2026-12-31T01:54:32.020Z",
+  "updatedAt": "2027-01-01T02:05:01.334Z",
   "items": [
+    {
+      "title": "SpaceXSI、最新AI「Grok 5」発表 テスラの開発試験でAstraやFable超え",
+      "url": "https://japan.cnet.com/article/35257182/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-31T23:12:00.000Z",
+      "image": "https://japan.cnet.com/storage/2027/01/01/282ad09583bb43711a3e6da691aa500d/large.jpg"
+    },
+    {
+      "title": "AIによる侵入テストに落とし穴 新たな脆弱性を招くおそれ",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/122200202/",
+      "source": "日経クロステック",
+      "lang": "ja",
+      "date": "2026-12-31T22:00:00.000Z",
+      "image": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/122200202/topm.jpg?20220512"
+    },
+    {
+      "title": "「遠隔操作ではありません」--テスラ、同社初の人型ロボット量産モデル「Optimus Gen 3」公開",
+      "url": "https://japan.cnet.com/article/35257180/",
+      "source": "CNET Japan",
+      "lang": "ja",
+      "date": "2026-12-31T20:04:00.000Z",
+      "image": "https://japan.cnet.com/storage/2027/01/01/4be6d467c1221b8a42500e241d7dcb8f/large.jpg"
+    },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "source": "The Verge",
       "lang": "en",
       "date": "2026-12-30T14:28:47.000Z",
-      "titleJa": "GoogleのGemini AIコード流出、FBIが捜査開始",
+      "titleJa": "GoogleのGemini AIコード流出、FBIが捜査",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
@@ -17,7 +41,7 @@
       "source": "The Verge",
       "lang": "en",
       "date": "2026-12-30T13:00:00.000Z",
-      "titleJa": "Nvidia、AI企業への出資を爆発的に拡大",
+      "titleJa": "Nvidia、AI企業への出資が爆発的に拡大",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
@@ -26,7 +50,7 @@
       "source": "The Verge",
       "lang": "en",
       "date": "2026-12-30T11:00:48.000Z",
-      "titleJa": "Google、発表時に大々的に宣伝したPixelのAI機能をまたも削除",
+      "titleJa": "Google、発表時に大々的に宣伝したPixelのAI機能をまたも廃止",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
     },
     {
@@ -51,8 +75,17 @@
       "source": "TechCrunch",
       "lang": "en",
       "date": "2026-12-29T16:05:00.000Z",
-      "titleJa": "2023年以降のNvidia最大級のスタートアップ投資——AIラボからロボットまで",
+      "titleJa": "AIラボからロボットまで——Nvidiaが2023年以降に賭けた大型スタートアップ投資",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI（公式）",
+      "lang": "en",
+      "date": "2026-12-29T15:00:00.000Z",
+      "titleJa": "2026年12月に発表したAI関連の最新ニュース",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png"
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -86,39 +119,6 @@
       "lang": "ja",
       "date": "2026-12-29T22:00:00.000Z",
       "image": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700001/topm.jpg?20220512"
-    },
-    {
-      "title": "OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能",
-      "url": "https://japan.cnet.com/article/35257138/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-29T21:51:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/30/262e4fd1489e85ef86de4446fd518849/large.jpg"
-    },
-    {
-      "title": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出",
-      "url": "https://japan.cnet.com/article/35257137/",
-      "source": "CNET Japan",
-      "lang": "ja",
-      "date": "2026-12-29T21:49:00.000Z",
-      "image": "https://japan.cnet.com/storage/2026/12/30/a22be048b8a39dc350122cc3dc636ec2/large.jpg"
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "date": "2026-12-28T20:33:01.000Z",
-      "titleJa": "OpenAIに自社ロードマップを先取りされたら——2027年のAI創業者への5つの教訓",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
-    },
-    {
-      "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
-      "source": "ITmedia AI＋",
-      "lang": "ja",
-      "date": "2026-12-28T02:00:00.000Z",
-      "image": "https://image.itmedia.co.jp/mn/articles/2612/28/cover_news031.jpg"
     }
   ]
 }
