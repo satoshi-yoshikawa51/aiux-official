@@ -2480,6 +2480,21 @@ const DIAGRAMS: Record<string, { caption: string; render: () => React.ReactNode 
       </Svg>
     ),
   },
+  "grok-5": {
+    caption: "誰の試験で勝ったのかを見る",
+    render: () => (
+      <Svg h={336} title="Grok 5を使える人と成績の読み方の図解">
+        <T x={300} y={22} text="2027年1月時点で、使える人はまだ限られている" size={13.5} color={INK} />
+        <B x={30} y={42} w={255} h={58} label="使える" sub="最上位プランの契約者・招待された人" fill={YELLOW} />
+        <B x={315} y={42} w={255} h={58} label="まだ使えない" sub="無料版・そのほかのプラン" dashed={true} />
+        <T x={300} y={132} text="「他社超え」の見出しは、2つに分けて読む" size={13.5} color={INK} />
+        <B x={30} y={148} w={255} h={58} label="自社で作った試験" sub="他社の上位モデルを上回ったと発表" />
+        <B x={315} y={148} w={255} h={58} label="独立した機関の指標" sub="大きく伸びたが、上位には届かず" />
+        <B x={30} y={226} w={540} h={52} label="最後は、自分の仕事で試して比べる" fill={YELLOW} />
+        <T x={300} y={312} text="ベータ版なので、料金もふるまいも変わりうる" size={13} color={INK} />
+      </Svg>
+    ),
+  },
 };
 
 export function hasDiagram(slug: string): boolean {
